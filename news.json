@@ -1,6 +1,172 @@
 {
   "days": [
     {
+      "date": "2026-11-29",
+      "items": [
+        {
+          "category": "market",
+          "id": "20261129-market-02",
+          "time": "2026-11-28T20:33:47Z",
+          "title": {
+            "zh": "特朗普家族项目WLFI单日暴跌逾50%创历史新低，稳定币USD1短暂脱锚至0.94美元",
+            "en": "Trump-linked WLFI plunges over 50% to record low as USD1 stablecoin briefly depegs to $0.94"
+          },
+          "summary": {
+            "zh": "特朗普家族支持的World Liberty Financial治理代币WLFI在11月28日24小时内暴跌逾50%，一度跌至0.0158美元的历史低点，较2025年9月峰值下跌约95%。链上数据显示，项目战略储备钱包以约2006万美元出售12121枚以太币（ETH），账面亏损约1926万美元，用于偿还其在Dolomite平台上以WLFI为抵押的7500万美元贷款；其美元稳定币USD1一度跌至0.94美元，随后回升至接近1美元。波场（Tron）创始人孙宇晨指控项目方存在内幕操作，并呼吁交易所下架WLFI与USD1，相关指控尚未得到证实。",
+            "en": "WLFI, the governance token of the Trump family-backed World Liberty Financial, plunged more than 50% in 24 hours on November 28, hitting a record low near $0.0158, about 95% below its September 2025 peak. On-chain data shows the project's strategic reserve wallet sold 12,121 ETH for about $20.06 million, booking an estimated $19.26 million loss, to shore up a $75 million loan collateralized by WLFI on the Dolomite lending platform; its USD1 stablecoin briefly fell to $0.94 before recovering near $1. Tron founder Justin Sun accused the project of insider misconduct and urged exchanges to delist WLFI and USD1; the allegations are unproven."
+          },
+          "sources": [
+            {
+              "name": "CoinDesk",
+              "url": "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50"
+            },
+            {
+              "name": "The Block",
+              "url": "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602"
+            }
+          ]
+        },
+        {
+          "category": "solana",
+          "id": "20261129-solana-01",
+          "time": "2026-11-28T17:33:33Z",
+          "title": {
+            "zh": "Anza紧急呼吁Solana验证者立即升级至Agave v4.4.2，网络运行正常、原因未披露",
+            "en": "Anza urges Solana validators to upgrade to Agave v4.4.2 immediately; network running normally, reason undisclosed"
+          },
+          "summary": {
+            "zh": "Solana验证者客户端Agave的开发团队Anza于11月27日晚间发布紧急通知，要求所有主网节点（包括已质押与未质押节点）立即升级至Agave v4.4.2，测试网与开发网则升级至v4.5.0-rc.1。该版本主要加固了QUIC网络传输与TLS相关组件，并清理了三项依赖库的安全提示，但Anza未公开说明此次紧急升级的具体原因，也未确认存在攻击或漏洞。Anza同时表示各集群安全且运行正常，普通SOL持有者无需采取任何操作。",
+            "en": "Anza, the team behind Solana's Agave validator client, issued an urgent notice late on November 27 telling all mainnet operators, staked and unstaked, to install Agave v4.4.2 immediately, with testnet and devnet moving to v4.5.0-rc.1. The release mainly hardens QUIC networking and TLS components and clears three dependency security advisories, but Anza has not disclosed the specific reason for the urgency and has not confirmed any attack or vulnerability. Anza said clusters were safe and running normally, and ordinary SOL holders need take no action."
+          },
+          "sources": [
+            {
+              "name": "CryptoQuorum",
+              "url": "https://cryptoquorum.com/solana-agave-v4-4-2-validator-upgrade/"
+            },
+            {
+              "name": "Blockchain Reporter",
+              "url": "https://blockchainreporter.net/anza-solana-agave-urgent-upgrade/"
+            }
+          ]
+        },
+        {
+          "category": "bitcoin",
+          "id": "20261129-bitcoin-01",
+          "time": "2026-11-28T16:30:00Z",
+          "title": {
+            "zh": "巨鲸四季度逆势增持12.1万枚比特币，为2020年以来最大季度增持",
+            "en": "Whales added 121,117 BTC in Q4, the largest quarterly accumulation since 2020"
+          },
+          "summary": {
+            "zh": "CryptoQuant于11月27日发布的数据显示，持有1000至10000枚比特币的地址在9月30日至11月21日期间累计增持121117枚比特币，总持仓升至约295万枚，为2020年以来四季度最大增持规模，尽管同期币价下跌约29.5%。与此同时，持有至少1000枚比特币的地址群体的未实现利润从1247亿美元降至238亿美元，降幅达81%。巨鲸增持与现货ETF（Spot ETF）持续赎回形成鲜明对比，显示大户与机构资金在本轮调整中的分歧。",
+            "en": "Data published by CryptoQuant on November 27 shows addresses holding 1,000 to 10,000 BTC accumulated 121,117 BTC between September 30 and November 21, lifting their combined holdings to about 2.95 million BTC — the largest fourth-quarter accumulation since 2020 — even as bitcoin fell about 29.5% over the same span. Unrealized profits across addresses holding at least 1,000 BTC fell 81%, from $124.7 billion to $23.8 billion. The whale buying contrasts sharply with continued redemptions from spot Bitcoin ETFs, highlighting the split between large private holders and institutional fund flows."
+          },
+          "sources": [
+            {
+              "name": "Analytics Insight",
+              "url": "https://www.analyticsinsight.net/news/bitcoin-price-struggles-near-usd-60k-as-whales-buy-and-etf-outflows-rise"
+            },
+            {
+              "name": "Bitcoin.com News",
+              "url": "https://news.bitcoin.com/market-updates/bitcoin-price-lags-wall-street-best-week-since-2022/"
+            }
+          ]
+        },
+        {
+          "category": "ethereum",
+          "id": "20261129-ethereum-01",
+          "time": "2026-11-28T16:21:30Z",
+          "title": {
+            "zh": "以太坊跌至约1650美元、年内下跌约45%，现货ETF连续九个交易日净流出",
+            "en": "Ether falls to about $1,650, down roughly 45% in 2026, as spot ETFs log a ninth straight day of outflows"
+          },
+          "summary": {
+            "zh": "以太坊（ETH）于11月28日跌至约1650美元，2026年内累计下跌约45%，同时美国现货以太坊ETF（Spot Ether ETF）连续第九个交易日录得净流出。11月27日单日净流出6927万美元，九个交易日累计流出约5.93亿美元，其中贝莱德ETHA占约4.84亿美元。市场恐慌情绪处于极度恐惧区间，以太坊仍低于全部主要移动均线，显示机构抛压尚未缓解。",
+            "en": "Ether (ETH) fell to about $1,650 on November 28, down roughly 45% in 2026, while U.S. spot Ether ETFs recorded a ninth consecutive trading day of net outflows. The funds lost $69.27 million on November 27, bringing the nine-session total to about $593 million, with BlackRock's ETHA accounting for roughly $484 million. Market sentiment sits in extreme fear and ETH remains below all major moving averages, showing institutional selling pressure has yet to ease."
+          },
+          "sources": [
+            {
+              "name": "TradingView",
+              "url": "https://www.tradingview.com/news/bloomingbit:2516115a6094b:0-us-spot-ether-etfs-see-69-27-million-in-net-outflows/"
+            },
+            {
+              "name": "Gate",
+              "url": "https://www.gate.com/news/detail/ethereum-drops-to-1650-losing-45-of-its-value-in-2026-25930897"
+            }
+          ]
+        },
+        {
+          "category": "market",
+          "id": "20261129-market-01",
+          "time": "2026-11-28T14:05:57Z",
+          "title": {
+            "zh": "比特币再度跌破6万美元，11月现货ETF净流出创纪录达57.8亿美元",
+            "en": "Bitcoin falls below $60,000 again as November spot ETF outflows hit a record $5.78 billion"
+          },
+          "summary": {
+            "zh": "比特币11月27日冲高至62125美元后急跌至58719美元，11月28日徘徊在约59500美元附近，11月累计下跌约26%。美国现货比特币ETF（Spot Bitcoin ETF）11月27日再录得3.89亿美元净流出，连续第八个交易日赎回，11月累计净流出达57.8亿美元，超过6月创下的45.1亿美元旧纪录，成为有记录以来单月最大流出。分析师将12月8日至9日的美联储议息会议与55000至58000美元支撑区间的得失视为短期方向的关键考验。",
+            "en": "Bitcoin surged to $62,125 on November 27 before plunging to $58,719, and traded near $59,500 on November 28, leaving it down about 26% for the month. U.S. spot Bitcoin ETFs recorded another $389 million in net outflows on November 27, an eighth straight session of redemptions, taking November's total to $5.78 billion — surpassing June's $4.51 billion record for the largest monthly outflow on record. Analysts point to December's Federal Reserve meeting and the $55,000–$58,000 support zone as key tests for bitcoin's near-term direction."
+          },
+          "sources": [
+            {
+              "name": "Bitcoin.com News",
+              "url": "https://news.bitcoin.com/market-updates/bitcoin-price-faces-december-reckoning-as-analysts-warn-of-more-losses/"
+            },
+            {
+              "name": "Coinpedia",
+              "url": "https://coinpedia.org/price-analysis/bitcoin-price-crashes-below-60k-again-why-is-btc-struggling-to-sustain-its-recovery/"
+            }
+          ]
+        },
+        {
+          "category": "regulation",
+          "id": "20261129-regulation-01",
+          "time": "2026-11-28T10:00:00Z",
+          "title": {
+            "zh": "中国发布区块链数字身份新规，2027年3月1日起施行",
+            "en": "China issues blockchain digital identity rules effective March 1, 2027"
+          },
+          "summary": {
+            "zh": "中国国家互联网信息办公室联合央行、公安部等十个部门于11月27日发布《分布式数字身份互通互认应用规定》，将于2027年3月1日起施行。该规则建立基于国家区块链网络的分布式数字身份体系，个人与机构可自愿注册，并通过可验证凭证（Verifiable Credentials）按需披露部分信息，平台不得利用身份核验活动跨服务画像或投放广告。规则还鼓励数字人民币身份用于金融核验，并在税务、交通与海关等场景推广应用，但不涉及许可链之外的加密资产。",
+            "en": "The Cyberspace Administration of China, jointly with the People's Bank of China, the Ministry of Public Security and eight other government bodies, published rules for distributed digital identity on November 27, effective March 1, 2027. The framework builds a blockchain-based national digital identity system on the state-run blockchain network, with voluntary registration for individuals and organizations and verifiable credentials that let holders disclose only selected details; platforms may not use verification activity to profile users across services or target ads. The rules also encourage digital yuan identities for financial verification and use in tax, transport and customs, while not touching crypto assets outside permissioned chains."
+          },
+          "sources": [
+            {
+              "name": "crypto.news",
+              "url": "https://crypto.news/china-blockchain-digital-identity-rules-march-2027/"
+            },
+            {
+              "name": "Crypto Briefing",
+              "url": "https://cryptobriefing.com/china-blockchain-identity-rules-march-2027/"
+            }
+          ]
+        },
+        {
+          "category": "tech",
+          "id": "20261129-tech-01",
+          "time": "2026-11-27T18:06:50Z",
+          "title": {
+            "zh": "Braiins披露BGP劫持攻击：超千个比特币矿场算力被窃取，最高达1.9 EH/s",
+            "en": "Braiins discloses BGP hijack diverting up to 1.9 EH/s from more than 1,000 Bitcoin mining sites"
+          },
+          "summary": {
+            "zh": "比特币矿池与固件公司Braiins于11月25日发布取证报告称，攻击者通过伪造互联网边界网关协议（BGP）路由公告，将矿工流量引向冒牌矿池服务器，窃取其算力收益。11月20日单日四起事件共波及1000多个矿场站点，被劫持算力最高达1.9 EH/s，约占全网算力的0.18%；矿机表面运行正常，收益却记入攻击者账户。Braiins估计涉案挖矿收入不足1.7万美元，并呼吁矿工改用加密的Stratum V2协议或带证书校验的TLS连接以防范此类攻击。",
+            "en": "Bitcoin mining pool and firmware company Braiins published a forensic report on November 25 saying attackers used forged Border Gateway Protocol (BGP) routing announcements to divert miners' traffic to an impostor pool server and steal their mining rewards. Four incidents on November 20 hit more than 1,000 mining sites, with diverted hashrate peaking at 1.9 EH/s, about 0.18% of network hashrate; the rigs kept running normally while payouts went to the attacker. Braiins estimates the affected mining revenue at under $17,000 and urges miners to switch to encrypted Stratum V2 or TLS connections with certificate checks to block such attacks."
+          },
+          "sources": [
+            {
+              "name": "CoinDesk",
+              "url": "https://www.coindesk.com/markets/2026/11/26/hackers-hijacked-1-000-plus-bitcoin-mines-in-one-second-by-faking-internet-routes"
+            },
+            {
+              "name": "Gizmodo",
+              "url": "https://gizmodo.com/hackers-have-been-remotely-hijacking-bitcoin-miners-computing-power-2000846211"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-11-28",
       "items": [
         {
@@ -2502,242 +2668,7 @@
           ]
         }
       ]
-    },
-    {
-      "date": "2026-11-15",
-      "items": [
-        {
-          "id": "20261115-01",
-          "category": "tech",
-          "time": "2026-11-14T23:07:00Z",
-          "title": {
-            "zh": "Kava Lend遭黑客攻击损失约380万美元，KAVA暴跌约40%",
-            "en": "Kava Lend loses roughly $3.8 million to hack as KAVA plunges about 40%"
-          },
-          "summary": {
-            "zh": "攻击者利用Kava Lend中一个近乎闲置的BUSD (Binance USD) 稳定币市场操纵存款价值，在约一个半小时内借出约5520万枚KAVA (约376万美元)，随后将大部分代币跨链至BNB Chain (BNB Smart Chain) 并以约209万美元卖出。Kava表示事件已隔离在Kava Lend内部，并非无限增发，同时暂停了Axelar跨链桥；Upbit、Bithumb与Coinone已暂停KAVA存取款，KAVA 24小时内下跌约40%。",
-            "en": "An attacker exploited a near-dormant BUSD stablecoin market on Kava Lend to inflate deposit values and borrow about 55.2 million KAVA, worth roughly $3.76 million, in about ninety minutes, then bridged most of it to BNB Chain and sold it for around $2.1 million. Kava said the incident is isolated to Kava Lend and is not an infinite mint, and it paused its Axelar bridge as a precaution, while Upbit, Bithumb and Coinone suspended KAVA deposits and withdrawals. KAVA fell about 40% in 24 hours."
-          },
-          "sources": [
-            {
-              "name": "The Block",
-              "url": "https://www.theblock.co/news/defi/2026-11-14-kava-lend-loses-roughly-3-8-million-to-hack-sending-kava-token-down-nearly-40-440350"
-            },
-            {
-              "name": "Crypto Briefing",
-              "url": "https://cryptobriefing.com/kava-token-incident-bridge-shutdown/"
-            }
-          ]
-        },
-        {
-          "id": "20261115-02",
-          "category": "market",
-          "time": "2026-11-14T18:00:00Z",
-          "title": {
-            "zh": "比特币短暂跌破6.5万美元，以太坊与Solana跌幅更深，24小时爆仓超8.56亿美元",
-            "en": "Bitcoin briefly falls below $65,000 as ether and solana drop harder and liquidations top $856 million in 24 hours"
-          },
-          "summary": {
-            "zh": "比特币周六一度跌至约6.5万美元，为8月以来最低，周线料将连续第六周收跌；以太坊跌至约1808美元、Solana跌至约71.84美元，均为7月下旬以来最低。过去24小时全网爆仓金额超过8.56亿美元，其中多头占约7.72亿美元；加密恐惧与贪婪指数 (Crypto Fear & Greed Index) 降至12，进入极度恐惧 (Extreme Fear) 区间。",
-            "en": "Bitcoin briefly fell to about $65,000 on Saturday, its lowest since August and on course for a sixth straight weekly loss, while ether dropped to about $1,808 and solana to about $71.84, their lowest levels since late July and early August. More than $856 million in crypto positions were liquidated over 24 hours, roughly $772 million of it longs, and the Crypto Fear & Greed Index fell to 12, deep in extreme fear territory."
-          },
-          "sources": [
-            {
-              "name": "The Economic Times",
-              "url": "https://economictimes.indiatimes.com/news/international/us/why-bitcoin-price-today-crashed-to-68000-etf-outflows-weak-buying-demand-and-856-million-in-liquidations-fuel-selloff-can-btc-usd-rebound-to-90000/articleshow/135816252.cms"
-            },
-            {
-              "name": "PlainBTC",
-              "url": "https://plainbtc.com/articles/ether-solana-xrp-lead-selloff-bitcoin-65000-nov-2026"
-            }
-          ]
-        },
-        {
-          "id": "20261115-03",
-          "category": "bitcoin",
-          "time": "2026-11-14T17:50:00Z",
-          "title": {
-            "zh": "美国现货比特币ETF连续第七天净流出，七个交易日合计流失19.1亿美元",
-            "en": "US spot bitcoin ETFs post a seventh straight day of outflows, losing $1.91 billion in seven sessions"
-          },
-          "summary": {
-            "zh": "美国12只现货比特币ETF (Spot Bitcoin ETF) 周五净流出1.855亿美元，为连续第七个交易日净流出，自11月5日以来累计流出约19.1亿美元；上周净流出10.7亿美元，是连续第二周流出超过10亿美元。贝莱德IBIT占周五流出的约77%，其连亏纪录已达11个交易日；11月以来比特币ETF累计净流出已达23.5亿美元。",
-            "en": "The 12 US spot bitcoin ETFs saw $185.5 million in net outflows on Friday, a seventh consecutive daily loss that has drained about $1.91 billion since November 5, with $1.07 billion leaving last week alone — the second straight week of outflows above $1 billion. BlackRock's IBIT accounted for about 77% of Friday's outflow and is on an 11-session losing streak, while November outflows have reached $2.35 billion."
-          },
-          "sources": [
-            {
-              "name": "The Block",
-              "url": "https://www.theblock.co/news/markets/2026-11-14-bitcoin-etfs-lose-1-billion-for-the-second-week-in-a-row-as-crypto-funds-except-one-continue-bleeding-440337"
-            },
-            {
-              "name": "Coin24.news",
-              "url": "https://coin24.news/posts/crypto-etfs-bleed-institutional-cash"
-            }
-          ]
-        },
-        {
-          "id": "20261115-04",
-          "category": "solana",
-          "time": "2026-11-14T16:00:00Z",
-          "title": {
-            "zh": "Solana跌至约70美元，为8月初以来最低，现货ETF连续第五天净流出",
-            "en": "Solana falls to about $70, its lowest since early August, as spot ETFs log a fifth straight day of outflows"
-          },
-          "summary": {
-            "zh": "Solana周六24小时内下跌约11.6%至约70.55美元，盘中一度触及约69美元，为8月初以来最低，过去7天累计下跌约20.7%。美国现货Solana ETF (Spot Solana ETF) 已连续第五天净流出，累计流出约5330万美元；市场情绪极度悲观，恐惧与贪婪指数 (Fear & Greed Index) 降至12。",
-            "en": "Solana fell about 11.6% in 24 hours to roughly $70.55 on Saturday, touching about $69 intraday for its lowest price since early August and a weekly drop of about 20.7%. US spot solana ETFs recorded a fifth consecutive day of outflows, totaling about $53.3 million, while market sentiment stayed deeply bearish with the Fear & Greed Index at 12."
-          },
-          "sources": [
-            {
-              "name": "CoinStats",
-              "url": "https://coinstats.app/ai/a/latest-news-for-solana"
-            },
-            {
-              "name": "TradersUnion",
-              "url": "https://tradersunion.com/news/cryptocurrency-news/show/4243438-solana-drops-6-13percent-today-to/"
-            }
-          ]
-        },
-        {
-          "id": "20261115-05",
-          "category": "ethereum",
-          "time": "2026-11-14T14:33:00Z",
-          "title": {
-            "zh": "以太坊跌破1900美元创7月中旬以来新低，以太坊基金会关联钱包五天售出5000枚ETH",
-            "en": "Ether falls below $1,900 to its lowest since mid-July as an Ethereum Foundation-linked wallet sells 5,000 ETH in five days"
-          },
-          "summary": {
-            "zh": "以太坊周六跌至约1808美元，为7月中旬以来最低，过去7天下跌约15%。与以太坊基金会 (Ethereum Foundation) 关联的钱包在11月10日至14日五天内售出5000枚ETH (约992万美元)，最新一批1000枚ETH通过CoWSwap兑换为USDS稳定币；该钱包仍持有约1万枚ETH。",
-            "en": "Ether fell to about $1,808 on Saturday, its lowest since mid-July and down roughly 15% over seven days. A wallet linked to the Ethereum Foundation sold 5,000 ETH, worth about $9.92 million, over five days from November 10 to 14, with the latest 1,000 ETH tranche swapped for the USDS stablecoin via CoWSwap; the wallet still holds about 10,000 ETH."
-          },
-          "sources": [
-            {
-              "name": "Bitcoin.com News",
-              "url": "https://news.bitcoin.com/market-updates/ethereum-foundation-sells-5000-eth-five-days/"
-            },
-            {
-              "name": "The Coin Republic",
-              "url": "https://www.thecoinrepublic.com/2026/11/14/ethereum-news-eth-whale-dumps-16700-coins-as-two-buyers-add-20146-eth/"
-            }
-          ]
-        },
-        {
-          "id": "20261115-06",
-          "category": "solana",
-          "time": "2026-11-14T12:30:00Z",
-          "title": {
-            "zh": "Pump.fun累计已售出约8.876亿美元SOL，最新一批6.47万枚转入Kraken",
-            "en": "Pump.fun has now sold about $887.6 million in SOL, sending a fresh 64,666 SOL to Kraken"
-          },
-          "summary": {
-            "zh": "Solana迷因币发行平台Pump.fun于11月13日至14日再次向Kraken转入6.47万枚SOL (约519万美元)，其累计售出的SOL达到约562万枚，按平均价格158美元计算约合8.876亿美元。链上分析机构Arkham的数据显示，Pump.fun自2024年初以来一直在将收取的手续费收入兑换为现金；按当前约75美元的价格计算，这些已售SOL如今仅值约4.26亿美元。",
-            "en": "Memecoin launchpad Pump.fun deposited another 64,666 SOL, worth about $5.19 million, into Kraken on November 13–14, taking its cumulative sales to about 5.62 million SOL, worth roughly $887.6 million at an average price of $158. On-chain data from Arkham shows the platform has been converting fee revenue collected in SOL into cash since early 2024; at the current price of about $75, the SOL it sold would be worth only around $426 million."
-          },
-          "sources": [
-            {
-              "name": "Bitcoin.com News",
-              "url": "https://news.bitcoin.com/crypto-news/pump-fun-sold-888m-sol-kraken-deposit/"
-            },
-            {
-              "name": "BloomingBit",
-              "url": "https://en.bloomingbit.io/feed/news/124448"
-            }
-          ]
-        },
-        {
-          "id": "20261115-07",
-          "category": "ethereum",
-          "time": "2026-11-14T12:00:00Z",
-          "title": {
-            "zh": "美国现货以太坊ETF连续第六天净流出，六个交易日合计流出约5.32亿美元",
-            "en": "US spot ether ETFs log a sixth straight day of outflows, totaling about $532 million over six sessions"
-          },
-          "summary": {
-            "zh": "美国现货以太坊ETF (Spot Ether ETF) 在最新交易日净流出7050万美元，为连续第六天净流出，六个交易日累计流出约5.319亿美元。资金持续外流之际，以太坊价格已跌破2000美元关口；周一公布的最新资金流数据将显示这轮流出是否延续。",
-            "en": "US spot ether ETFs recorded $70.5 million in net outflows in the latest session, a sixth consecutive day of redemptions totaling about $531.9 million over six sessions. The sustained outflows come as ether has fallen below the $2,000 level, and Monday's flow data will show whether the streak continues."
-          },
-          "sources": [
-            {
-              "name": "CoinCentral",
-              "url": "https://coincentral.com/ethereum-eth-price-falls-below-1900-as-spot-etfs-log-sixth-straight-day-of-outflows/"
-            },
-            {
-              "name": "The Coin Republic",
-              "url": "https://www.thecoinrepublic.com/2026/11/14/ethereum-news-eth-whale-dumps-16700-coins-as-two-buyers-add-20146-eth/"
-            }
-          ]
-        },
-        {
-          "id": "20261115-08",
-          "category": "market",
-          "time": "2026-11-14T10:00:00Z",
-          "title": {
-            "zh": "美国10月PPI同比上涨6.5%创近四年新高，12月加息概率升至约88%",
-            "en": "US October PPI rises 6.5% year over year, the highest in nearly four years, as December hike odds climb to about 88%"
-          },
-          "summary": {
-            "zh": "美国10月生产者价格指数 (Producer Price Index, PPI) 同比上涨6.5%，为2022年11月以来最高，略低于6.6%的预期；数据公布后，市场对美联储 (Federal Reserve) 12月加息25个基点的预期升至约88%。10年期美债收益率 (10-Year Treasury Yield) 升至5.15%，利率走高令包括加密货币在内的风险资产承压。",
-            "en": "US producer prices rose 6.5% year over year in October, the highest reading since November 2022 and just under the 6.6% forecast, pushing market-implied odds of a 25-basis-point Federal Reserve rate hike in December to about 88%. The 10-year Treasury yield climbed to 5.15%, and higher rates are weighing on risk assets including crypto."
-          },
-          "sources": [
-            {
-              "name": "CoinCentral",
-              "url": "https://coincentral.com/ethereum-eth-price-falls-below-1900-as-spot-etfs-log-sixth-straight-day-of-outflows/"
-            },
-            {
-              "name": "MyToken",
-              "url": "https://mytoken.io/en/news/607872.html"
-            }
-          ]
-        },
-        {
-          "id": "20261115-09",
-          "category": "tech",
-          "time": "2026-11-10T17:00:00Z",
-          "title": {
-            "zh": "币安警告iOS漏洞worse_query可泄露钱包助记词，最新系统仍未修复",
-            "en": "Binance warns iOS flaw worse_query can expose wallet seed phrases, and the latest update does not fix it"
-          },
-          "summary": {
-            "zh": "币安于11月10日警告，iOS沙箱逃逸漏洞worse_query可让恶意应用读取其他应用的本地文件，可能泄露加密钱包的助记词 (Seed Phrase)、私钥与登录凭证；受影响版本包括iOS 26.7.1、27.0.1与27.2。研究人员于11月8日公开了概念验证代码 (Proof of Concept)，并表示iOS 27.2.1与27.3测试版仍未修复该漏洞；目前尚无与该漏洞相关的盗窃报告。",
-            "en": "Binance warned on November 10 that worse_query, an iOS sandbox escape, can let a malicious app read other apps' local files, potentially exposing crypto wallet seed phrases, private keys and login credentials on iOS 26.7.1, 27.0.1 and 27.2. Researchers published proof-of-concept code on November 8 and say the flaw remains unpatched in iOS 27.2.1 and the iOS 27.3 beta; no thefts tied to the flaw have been reported."
-          },
-          "sources": [
-            {
-              "name": "Bitcoin Magazine",
-              "url": "https://bitcoinmagazine.com/news/binance-warns-ios-flaw-wallet-seed-phrases"
-            },
-            {
-              "name": "CyberInsider",
-              "url": "https://cyberinsider.com/binance-ios-worse-query-sandbox-escape-crypto-wallet-secrets/"
-            }
-          ]
-        },
-        {
-          "id": "20261115-10",
-          "category": "regulation",
-          "time": "2026-11-09T16:00:00Z",
-          "title": {
-            "zh": "Coinbase获美国货币监理署最终批准，设立联邦特许国民信托公司",
-            "en": "Coinbase wins final OCC approval to operate a federally chartered national trust company"
-          },
-          "summary": {
-            "zh": "Coinbase于11月9日宣布，美国货币监理署 (Office of the Comptroller of the Currency, OCC) 已最终批准设立Coinbase National Trust Company，特许于11月6日生效；公司计划在三年内将现有托管业务迁入该联邦信托公司。获得特许并不意味着Coinbase成为传统商业银行：该信托公司不接受普通存款、不发放贷款、也不发行稳定币，且前三年须持有至少6000万美元一级资本 (Tier 1 Capital)。",
-            "en": "Coinbase announced on November 9 that the Office of the Comptroller of the Currency has given final approval for Coinbase National Trust Company, with the charter effective November 6, and plans to move its existing custody business into the federal trust company over three years. The charter does not make Coinbase a traditional bank: the trust cannot accept ordinary deposits, make loans or issue stablecoins, and must hold at least $60 million in Tier 1 capital for its first three years."
-          },
-          "sources": [
-            {
-              "name": "CoinCentral",
-              "url": "https://coincentral.com/coinbase-occ-charter-custody-migration/"
-            },
-            {
-              "name": "Unchained",
-              "url": "https://unchainedcrypto.com/coinbase-wins-final-occ-approval-to-charter-a-national-trust-company-for-crypto-custody/"
-            }
-          ]
-        }
-      ]
     }
   ],
-  "updated": "2026-11-28"
+  "updated": "2026-11-29"
 }
