@@ -1,6 +1,241 @@
 {
   "days": [
     {
+      "date": "2026-12-02",
+      "items": [
+        {
+          "id": "20261202-market-01",
+          "category": "market",
+          "time": "2026-12-01T22:00:00Z",
+          "title": {
+            "zh": "现货比特币与以太坊ETF 12月1日合计净流出5.87亿美元，连续第九个交易日失血",
+            "en": "Spot Bitcoin and Ether ETFs post $587 million in combined outflows on December 1, ninth straight day of redemptions"
+          },
+          "summary": {
+            "zh": "美国现货比特币ETF (Spot Bitcoin ETF) 12月1日净流出7,781枚BTC，约4.74亿美元；现货以太坊ETF (Spot Ether ETF) 同日净流出65,934枚ETH，约1.13亿美元，两者合计约5.87亿美元，为连续第九个交易日净流出。贝莱德旗下IBIT占当日比特币ETF流出的大部分，11月全月流出额约62亿美元创下历史纪录，机构需求疲软仍是比特币反弹的主要制约。",
+            "en": "U.S. spot Bitcoin ETFs shed 7,781 BTC, about $474 million, on December 1, while spot Ether ETFs lost 65,934 ETH, about $113 million, for combined outflows of roughly $587 million - the ninth consecutive trading day of net redemptions. BlackRock's IBIT accounted for most of the day's Bitcoin outflows, and November's total of about $6.2 billion set a monthly record, leaving weak institutional demand as the main constraint on Bitcoin's rebound."
+          },
+          "sources": [
+            {
+              "name": "TokenPost",
+              "url": "https://www.tokenpost.com/news/investing/66170"
+            },
+            {
+              "name": "Blockchain.News",
+              "url": "https://blockchain.news/flashnews/bitcoin-etfs-473-53m-daily-outflow-dec-1"
+            }
+          ]
+        },
+        {
+          "id": "20261202-solana-01",
+          "category": "solana",
+          "time": "2026-12-01T20:00:00Z",
+          "title": {
+            "zh": "Solana 11月代币化股票现货交易量达55亿美元，连续第二个月领跑所有公链",
+            "en": "Solana leads blockchains in November tokenized-equity trading with $5.5 billion in spot volume"
+          },
+          "summary": {
+            "zh": "Solana 11月代币化股票 (Tokenized Equity) 现货交易量达55亿美元，连续第二个月在所有公链中排名第一；11月16日至22日当周交易量约18.4亿美元创纪录，占跨链交易量的43%。Backpack Securities是主要发行方，约占Solana交易量的75%，代币化股票总供应量已升至12.2亿美元。",
+            "en": "Solana recorded $5.5 billion in tokenized-equity spot trading volume in November, leading all blockchains for a second consecutive month; the week of November 16-22 set a record of about $1.84 billion, or 43% of cross-chain activity. Backpack Securities drove most of the flow with roughly 75% of Solana's volume, while total tokenized-equity supply on the network rose to $1.22 billion."
+          },
+          "sources": [
+            {
+              "name": "TokenPost",
+              "url": "https://www.tokenpost.com/news/investing/65976"
+            },
+            {
+              "name": "Crypto Briefing",
+              "url": "https://cryptobriefing.com/backpack-securities-record-tokenized-equities-volume/"
+            }
+          ]
+        },
+        {
+          "id": "20261202-market-02",
+          "category": "market",
+          "time": "2026-12-01T16:50:53Z",
+          "title": {
+            "zh": "WLFI在偿还Dolomite贷款债务后反弹约30%，此前周末暴跌至历史低点",
+            "en": "WLFI rebounds about 30% as World Liberty Financial repays Dolomite-backed debt"
+          },
+          "summary": {
+            "zh": "特朗普家族支持的World Liberty Financial宣布，已全额偿还以WLFI代币为抵押的Dolomite借贷平台债务并撤回全部WLFI抵押品，承诺未来不再使用WLFI作为抵押物，WLFI代币随后反弹约30%。此前该项目周末抛售约2,000万美元以太坊 (Ether) 以降低清算风险，WLFI仍较9月上市以来下跌逾94%，其稳定币USD1曾短暂脱锚至0.96美元。",
+            "en": "Trump family-backed World Liberty Financial said it has fully repaid all debt secured by its WLFI token on the Dolomite lending platform and withdrawn all WLFI collateral, pledging not to use WLFI as collateral again, after which WLFI rebounded about 30%. The project had sold roughly $20 million of Ether over the weekend to reduce liquidation risk; WLFI remains down more than 94% since its September debut, and its USD1 stablecoin briefly depegged to $0.96."
+          },
+          "sources": [
+            {
+              "name": "CoinDesk",
+              "url": "https://www.coindesk.com/business/2026/12/01/wlfi-surges-as-trump-backed-world-liberty-financial-cuts-ties-with-dolomite-lending-pool"
+            },
+            {
+              "name": "The Block",
+              "url": "https://www.theblock.co/news/markets/2026-12-01-world-liberty-financial-clears-dolomite-loan-debt-wlfi-token-rebounds-448257"
+            }
+          ]
+        },
+        {
+          "id": "20261202-tech-01",
+          "category": "tech",
+          "time": "2026-12-01T12:55:00Z",
+          "title": {
+            "zh": "Anthropic发布格密码学研究，以太坊研究员称其证明比特币与以太坊押注哈希函数正确",
+            "en": "Anthropic's lattice cryptography papers pose no threat to Bitcoin or Ethereum, researchers say"
+          },
+          "summary": {
+            "zh": "Anthropic发布四篇由其Claude模型发现的格密码学 (Lattice Cryptography) 理论论文，其中包含针对NIST后量子标准ML-KEM与ML-DSA的量子算法，但公司与独立密码学家小组均表示，该攻击在实际部署参数下远不构成现实威胁。比特币与以太坊使用椭圆曲线签名而非格密码，因此不受影响；以太坊基金会研究员Justin Drake称这证明了两条链坚持哈希函数 (Hash Function) 路线的正确性，以太坊已将抗量子路线图提前至2028年年中。",
+            "en": "Anthropic published four theoretical papers on lattice cryptography discovered by its Claude model, including a quantum algorithm targeting the NIST post-quantum standards ML-KEM and ML-DSA, but the company and an independent panel of 21 cryptographers said the attack poses no practical threat at deployed parameters. Bitcoin and Ethereum use elliptic-curve signatures rather than lattices and are unaffected; Ethereum Foundation researcher Justin Drake said the episode vindicates both chains' hash-based roadmaps, and Ethereum has pulled its post-quantum program forward to mid-2028."
+          },
+          "sources": [
+            {
+              "name": "CoinDesk",
+              "url": "https://www.coindesk.com/tech/2026/12/01/ethereum-researcher-says-anthropic-s-ai-finding-vindicates-bitcoin-s-bet-on-hashes"
+            },
+            {
+              "name": "The Block",
+              "url": "https://www.theblock.co/news/ecosystems/2026-12-01-a-complete-nothingburger-anthropic-releases-lattice-cryptography-research-says-findings-pose-no-practical-threat-today-448218"
+            }
+          ]
+        },
+        {
+          "id": "20261202-market-03",
+          "category": "market",
+          "time": "2026-12-01T12:51:11Z",
+          "title": {
+            "zh": "比特币重返61,000美元上方，11月创2022年6月以来最差单月表现",
+            "en": "Bitcoin reclaims $61,000 after November's worst month since June 2022"
+          },
+          "summary": {
+            "zh": "比特币 (Bitcoin) 12月1日自隔夜约57,800美元的低点反弹约4%，重返61,000美元上方；11月全月下跌约23%，为2022年6月以来最差单月表现。市场在美联储12月议息会议与周五非农就业数据公布前保持谨慎，分析师认为需站稳61,300美元附近的前期买入成本区，反弹才有望延续。",
+            "en": "Bitcoin rebounded about 4% from an overnight low near $57,800 on December 1 to trade back above $61,000, after falling about 23% in November - its worst month since June 2022. Markets remain cautious ahead of the Federal Reserve's December meeting and Friday's jobs report, and analysts say holding above roughly $61,300, the cost basis of pre-rally buyers, matters for the recovery to extend."
+          },
+          "sources": [
+            {
+              "name": "CoinDesk",
+              "url": "https://www.coindesk.com/tech/2026/12/01/live-updates-bitcoin-bounces-after-disastrous-november"
+            },
+            {
+              "name": "Crypto Economy",
+              "url": "https://crypto-economy.com/bitcoin-rebounds-after-november-drop/"
+            }
+          ]
+        },
+        {
+          "id": "20261202-market-04",
+          "category": "market",
+          "time": "2026-12-01T11:00:00Z",
+          "title": {
+            "zh": "Zcash 24小时大涨12.5%至838美元，NU7.1升级投票结束且空头遭挤压",
+            "en": "Zcash jumps 12.5% to $838 as NU7.1 vote closes and shorts are squeezed"
+          },
+          "summary": {
+            "zh": "隐私币Zcash (ZEC) 12月1日24小时内上涨12.5%至约838美元，跑赢比特币与多数大盘币种；约1,922万美元ZEC仓位被清算，其中空头占84%，成为上涨的主要推手。社区投票同日结束，持币者以98.5%的支持率赞成将NU7.1升级的目标出块时间由25秒缩短至20秒，但矿工方面存在反对声音，实施仍有不确定性。",
+            "en": "Privacy coin Zcash (ZEC) rose 12.5% in 24 hours on December 1 to about $838, outperforming Bitcoin and most large caps, as $19.22 million in ZEC positions were liquidated - 84% of them shorts - adding forced buying pressure. A community vote closed the same day, with coin holders backing a cut in NU7.1's target block time from 25 to 20 seconds with 98.5% support, though miners have pushed back, leaving implementation uncertain."
+          },
+          "sources": [
+            {
+              "name": "The Crypto Times",
+              "url": "https://www.cryptotimes.io/2026/12/01/zcash-zec-price-jumps-12-5-to-838-as-swaps-to-tron-spike-4-7x-and-shorts-get-squeezed/"
+            },
+            {
+              "name": "TokenPost",
+              "url": "https://www.tokenpost.com/news/investing/65685"
+            }
+          ]
+        },
+        {
+          "id": "20261202-regulation-01",
+          "category": "regulation",
+          "time": "2026-12-01T10:46:00Z",
+          "title": {
+            "zh": "俄罗斯央行禁止“不友好”国家投资者购买加密货币，为期六个月",
+            "en": "Bank of Russia bars investors from 'unfriendly' countries from buying crypto for six months"
+          },
+          "summary": {
+            "zh": "俄罗斯央行宣布，12月1日至2027年5月31日期间，来自美国、英国、欧盟与乌克兰等“不友好”国家的非居民不得通过俄罗斯中介购买加密货币或向境外转移数字权利，理由是防止规避资本外流限制；在俄工作的上述国家公民仍可在工资入账额度内购买。该禁令生效同日，莫斯科交易所与SPB交易所启动比特币、以太坊与USDT的受监管交易。",
+            "en": "The Bank of Russia said non-residents from countries it deems 'unfriendly' - including the U.S., U.K., EU and Ukraine - may not buy cryptocurrencies through Russian intermediaries or transfer digital rights abroad from December 1 through May 31, 2027, to prevent circumvention of capital-outflow limits; foreign workers in Russia may still buy up to the wages paid into their Russian bank accounts. The ban took effect the same day the Moscow Exchange and SPB Exchange launched regulated trading in Bitcoin, Ether and USDT."
+          },
+          "sources": [
+            {
+              "name": "CoinDesk",
+              "url": "https://www.coindesk.com/policy/2026/12/01/russia-blocks-crypto-purchases-by-investors-from-unfriendly-countries-for-six-months"
+            },
+            {
+              "name": "Crypto.news",
+              "url": "https://crypto.news/russia-bitcoin-reserves-crypto-trading-launch/"
+            }
+          ]
+        },
+        {
+          "id": "20261202-ethereum-01",
+          "category": "ethereum",
+          "time": "2026-12-01T07:41:25Z",
+          "title": {
+            "zh": "Bitmine以太坊持仓达609万枚，占供应量4.98%，逼近5%目标",
+            "en": "Bitmine's Ether holdings reach 6.09 million, 4.98% of supply"
+          },
+          "summary": {
+            "zh": "以太坊财库公司Bitmine Immersion宣布，截至11月29日持有6,093,204枚以太坊 (ETH)，占总供应量的4.98%，接近其5%的目标；过去一周增持7,640枚ETH，为自2025年6月30日启动财库策略以来连续每周买入。其中522.7万枚ETH已被质押 (Staked)，价值约87亿美元，预计年化质押收入约2.25亿美元。",
+            "en": "Ethereum treasury company Bitmine Immersion said it held 6,093,204 ETH as of November 29, or 4.98% of total supply, closing in on its 5% target after adding 7,640 ETH in the past week - continuing weekly purchases since its treasury strategy began on June 30, 2025. Of the total, 5,227,037 ETH is staked, worth about $8.7 billion, with estimated annualized staking revenue of about $225 million."
+          },
+          "sources": [
+            {
+              "name": "PR Newswire",
+              "url": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-6-09-million-tokens-and-total-crypto-and-total-cash--marketable-securities-holdings-of-10-9-billion-302952312.html"
+            },
+            {
+              "name": "CryptoMeter",
+              "url": "https://www.cryptometer.io/news/bitmine-buys-7640-eth-bringing-holdings-near-5-of-ethereum-supply/"
+            }
+          ]
+        },
+        {
+          "id": "20261202-bitcoin-01",
+          "category": "bitcoin",
+          "time": "2026-12-01T04:24:06Z",
+          "title": {
+            "zh": "Trump Media以比特币抵押借款4.5亿美元，偿还8.835亿美元可转债",
+            "en": "Trump Media borrows $450 million against its Bitcoin to repay $883.5 million in convertible notes"
+          },
+          "summary": {
+            "zh": "Trump Media & Technology Group宣布，已通过比特币抵押融资获得约4.5亿美元，并动用现金全额回购8.835亿美元剩余零息可转债；该批票据原定2028年5月到期，但持有人可在11月30日要求提前偿付。公司截至9月底持有约15,649枚比特币，临时首席执行官表示将积极寻求出售未抵押比特币以支持合并后的业务运营。",
+            "en": "Trump Media & Technology Group said it raised about $450 million in Bitcoin-backed financing and used it with cash on hand to repurchase all $883.5 million of its remaining zero-coupon convertible notes; the notes were not due until May 2028, but holders could demand repayment on November 30. The company held about 15,649 BTC at the end of September, and its interim CEO said it will actively seek opportunities to sell unpledged Bitcoin to fund operations after its planned merger."
+          },
+          "sources": [
+            {
+              "name": "CoinDesk",
+              "url": "https://www.coindesk.com/markets/2026/12/01/trump-media-borrows-usd450-million-against-its-bitcoin-to-pay-off-debt-used-to-buy-btc"
+            },
+            {
+              "name": "Bitcoin Magazine",
+              "url": "https://bitcoinmagazine.com/news/trump-media-pays-off-debt-bitcoin-loan"
+            }
+          ]
+        },
+        {
+          "id": "20261202-regulation-02",
+          "category": "regulation",
+          "time": "2026-11-26T04:46:01Z",
+          "title": {
+            "zh": "美国众议院委员会推进比特币战略储备法案，储备比特币锁定20年",
+            "en": "U.S. House committee advances Strategic Bitcoin Reserve bill with 20-year lock on holdings"
+          },
+          "summary": {
+            "zh": "美国众议院金融服务委员会11月24日正式向全院提交《2026年美国储备现代化法案》(H.R. 8957)，法案要求财政部在180天内设立战略比特币储备 (Strategic Bitcoin Reserve) 与数字资产储备，储备中的比特币至少20年内不得出售、交换或质押，并须提交储备证明报告。该法案须在本届国会1月3日休会前通过众议院与参议院，时间紧迫，市场预计年内立法概率不足5%。",
+            "en": "The U.S. House Financial Services Committee formally reported the American Reserve Modernization Act of 2026 (H.R. 8957) to the full House on November 24; the bill would require the Treasury to establish a Strategic Bitcoin Reserve and a Digital Asset Stockpile within 180 days, bar any sale, swap or pledging of reserve Bitcoin for at least 20 years, and mandate proof-of-reserve reporting. It must clear both chambers before Congress adjourns on January 3, and traders price the chance of a reserve being established this year below 5%."
+          },
+          "sources": [
+            {
+              "name": "CoinDesk",
+              "url": "https://www.coindesk.com/policy/2026/11/26/strategic-bitcoin-reserve-bill-to-lock-up-u-s-government-held-bitcoin-for-20-years-goes-to-full-house"
+            },
+            {
+              "name": "Unchained",
+              "url": "https://unchainedcrypto.com/strategic-bitcoin-reserve-bill-reaches-the-house-calendar-awaiting-a-floor-vote/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-01",
       "items": [
         {
@@ -2571,219 +2806,7 @@
           ]
         }
       ]
-    },
-    {
-      "date": "2026-11-18",
-      "items": [
-        {
-          "id": "20261118-01",
-          "category": "regulation",
-          "time": "2026-11-17T18:28:00Z",
-          "title": {
-            "zh": "Kalshi在CFTC命令下暂停特朗普演讲相关押注，预测市场面临内幕交易审查",
-            "en": "Kalshi halts Trump speech bets after CFTC order as prediction markets face insider-trading scrutiny"
-          },
-          "summary": {
-            "zh": "预测市场平台Kalshi已暂停特朗普总统公开讲话中是否提及特定词汇的押注，此前美国商品期货交易委员会（CFTC）上周要求其终止这类“提及市场”（mention markets）。CFTC此前已对这类市场展开调查，因白宫一名提词员曾利用提前知晓的讲稿信息进行交易并被处以罚款；Kalshi表示不同意该决定。体育类提及市场此前已被下架，这类市场每月交易量曾达约9000万美元。",
-            "en": "Prediction-market platform Kalshi has suspended bets on whether President Donald Trump will mention specific words in his speeches, after the U.S. Commodity Futures Trading Commission (CFTC) ordered the contracts halted last week. The CFTC has been scrutinising the \"mention markets\" over insider-trading risks, after a White House teleprompter operator was found to have traded on advance knowledge of the president's remarks. Sports mention markets were already removed, and the affected markets previously generated about $90 million in monthly trading volume."
-          },
-          "sources": [
-            {
-              "name": "Reuters",
-              "url": "https://www.reuters.com/legal/government/kalshi-suspends-trump-speech-wagers-us-regulatory-order-2026-11-17/"
-            },
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/economy/2026/11/17/kalshi-halts-trump-speech-bets-after-cftc-order"
-            }
-          ]
-        },
-        {
-          "id": "20261118-02",
-          "category": "tech",
-          "time": "2026-11-17T18:00:00Z",
-          "title": {
-            "zh": "Coinbase借贷产品Coinbase Borrow登陆纽约，借Morpho完成全美50州布局",
-            "en": "Coinbase Borrow reaches New York via Morpho, completing its rollout across all 50 U.S. states"
-          },
-          "summary": {
-            "zh": "Coinbase宣布其链上借贷产品Coinbase Borrow已向纽约居民开放，在获得纽约州金融服务局（NYDFS）批准后完成全美50州布局。纽约用户可抵押比特币（Bitcoin）、以太币（Ether）或Solana借入USDC，额度上限分别为500万、100万和10万美元，借贷通过Morpho协议在Base网络上执行。该产品自2025年1月推出以来已发放逾34亿美元贷款，目前未偿余额逾17亿美元。",
-            "en": "Coinbase has opened its onchain lending product Coinbase Borrow to New York residents, completing its rollout across all 50 U.S. states after approval from the New York State Department of Financial Services (NYDFS). New York users can borrow USDC against Bitcoin, Ether or Solana, with limits of up to $5 million, $1 million and $100,000 respectively, with lending executed through the Morpho protocol on Base. The product has originated more than $3.4 billion in loans since its January 2025 launch, with over $1.7 billion outstanding."
-          },
-          "sources": [
-            {
-              "name": "The Block",
-              "url": "https://www.theblock.co/news/business/2026-11-17-coinbase-borrow-new-york-morpho-442842"
-            },
-            {
-              "name": "DC Forecasts",
-              "url": "https://www.dcforecasts.com/cryptocurrency-exchange-news/bitcoin-loan-coinbase-new-york-morpho-collateral-record/"
-            }
-          ]
-        },
-        {
-          "id": "20261118-03",
-          "category": "tech",
-          "time": "2026-11-17T15:53:00Z",
-          "title": {
-            "zh": "Anchorage与Kalshi Prime合作，机构可用托管的比特币作保证金交易",
-            "en": "Anchorage and Kalshi Prime let institutions post custodied Bitcoin as trading margin"
-          },
-          "summary": {
-            "zh": "Anchorage Digital与Kalshi Prime宣布合作，机构客户可将存放在Anchorage Digital Bank托管的比特币（Bitcoin）与稳定币（stablecoins）作为保证金，在Kalshi Prime的HODL Margining网络上交易，无需划转或出售资产。该安排采用三方模式，Anchorage负责托管并锁定质押资产，Kalshi Prime将其认可为保证金，依托Anchorage的Atlas平台运行。这是Kalshi Prime继BitGo之后的第二个托管方合作。",
-            "en": "Anchorage Digital has partnered with Kalshi Prime to let institutional clients use Bitcoin and stablecoins held in custody at Anchorage Digital Bank as margin on Kalshi Prime's HODL Margining network, without transferring or selling the assets. The tri-party arrangement sees Anchorage retain custody and lock the pledged collateral while Kalshi Prime recognises it as margin, running on Anchorage's Atlas platform. It is Kalshi Prime's second custodian integration for HODL Margining, after BitGo."
-          },
-          "sources": [
-            {
-              "name": "The Block",
-              "url": "https://www.theblock.co/news/business/2026-11-17-anchorage-digital-kalshi-prime-hodl-margining-bitcoin-collateral-442568"
-            },
-            {
-              "name": "Crypto Briefing",
-              "url": "https://cryptobriefing.com/anchorage-digital-kalshi-prime-crypto-margin/"
-            }
-          ]
-        },
-        {
-          "id": "20261118-04",
-          "category": "regulation",
-          "time": "2026-11-17T14:17:00Z",
-          "title": {
-            "zh": "CFTC批准Backpack与tZERO运营区块链衍生品交易所及清算所",
-            "en": "CFTC approves Backpack and tZERO to run blockchain-based derivatives exchanges and clearinghouses"
-          },
-          "summary": {
-            "zh": "美国商品期货交易委员会（CFTC）已批准Backpack与tZERO运营基于区块链技术的受监管衍生品交易所和清算所，两家公司均获得指定合约市场（DCM）与衍生品清算组织（DCO）牌照。Backpack计划向美国用户提供24小时杠杆加密货币永续合约（perpetual futures）交易；tZERO则将其牌照纳入面向机构的基础设施服务。CFTC主席Michael Selig称，此举为新一代区块链市场基础设施建立了受监管路径。",
-            "en": "The U.S. Commodity Futures Trading Commission (CFTC) has approved Backpack and tZERO to operate regulated derivatives exchanges and clearinghouses built on blockchain technology, with both firms holding designated contract market (DCM) and derivatives clearing organization (DCO) registrations. Backpack plans to offer U.S. users 24/7 leveraged crypto perpetual futures, while tZERO will fold its licences into an infrastructure service for institutions. CFTC Chair Michael Selig called the approvals a regulated pathway for a new generation of blockchain-based market infrastructure."
-          },
-          "sources": [
-            {
-              "name": "CoinMarketCap",
-              "url": "https://coinmarketcap.com/academy/en/article/cftc-approves-backpack-tzero-blockchain-derivatives"
-            },
-            {
-              "name": "CoinTurk",
-              "url": "https://en.coin-turk.com/cftc-approves-backpack-and-tzero-for-blockchain-based-derivatives-exchanges/"
-            }
-          ]
-        },
-        {
-          "id": "20261118-05",
-          "category": "market",
-          "time": "2026-11-17T08:12:00Z",
-          "title": {
-            "zh": "意大利最大银行Intesa三季度减持比特币与以太坊ETF，加仓Solana与XRP",
-            "en": "Italy's Intesa Sanpaolo cuts Bitcoin and Ethereum ETF stakes, adds Solana and XRP in Q3"
-          },
-          "summary": {
-            "zh": "意大利最大银行集团Intesa Sanpaolo在三季度大幅调整加密货币ETF持仓：其ARK 21Shares比特币ETF（Bitcoin ETF）持仓减少42.9%，贝莱德以太坊质押ETF（Ethereum Staking ETF）持仓减少56.6%；同时新建约1414万美元的Bitwise Solana质押ETF仓位，并将XRP相关持仓增至2721万美元。披露的加密货币ETF总持仓升至1.0856亿美元，季度增长约19.5%，比特币仍是其最大敞口。",
-            "en": "Italy's largest banking group, Intesa Sanpaolo, sharply reshuffled its crypto ETF holdings in the third quarter, cutting its ARK 21Shares Bitcoin ETF stake by 42.9% and its BlackRock Ethereum staking ETF position by 56.6%, according to its SEC Form 13F filing. It opened a roughly $14.14 million position in the Bitwise Solana Staking ETF and raised its XRP exposure to $27.21 million. Total disclosed crypto ETF holdings rose about 19.5% on the quarter to $108.56 million, with Bitcoin remaining its largest exposure."
-          },
-          "sources": [
-            {
-              "name": "KuCoin",
-              "url": "https://www.kucoin.com/news/flash/intesa-sanpaolo-cuts-bitcoin-and-ethereum-etf-holdings-boosts-solana-and-xrp-exposure"
-            },
-            {
-              "name": "yjpeox",
-              "url": "https://www.yjpeox.com/news/intesa-sanpaolo-raises-xrp-and-solana-etf-holdings-cuts-bitcoin-and-ethereum"
-            }
-          ]
-        },
-        {
-          "id": "20261118-06",
-          "category": "bitcoin",
-          "time": "2026-11-17T07:38:00Z",
-          "title": {
-            "zh": "Wintermute警告比特币或跌入5万美元区间，称熊市尚未结束",
-            "en": "Wintermute warns Bitcoin could slide into the $50,000s, saying the bear market is not over"
-          },
-          "summary": {
-            "zh": "加密货币做市商Wintermute表示，比特币（Bitcoin）跌破约6.8万美元的200周均线后，跌势可能尚未结束，预计将承压下探5万美元区间，周末约6.2万美元的低点是首个关键位置。推动因素包括市场对美联储12月加息的预期升温、现货比特币ETF（Spot ETF）今年以来约19亿美元的净流出，以及稳定币供应收缩。Wintermute称，只有比特币收复6.8万美元并伴随ETF资金回流，才会转趋谨慎乐观。",
-            "en": "Crypto market maker Wintermute has warned that Bitcoin's slide may not be over after it broke below its 200-week moving average near $68,000, with pressure expected into the $50,000s and the weekend low near $62,000 as the first level to watch. The firm pointed to rising expectations of a Federal Reserve rate hike in December, about $1.9 billion in net outflows from spot Bitcoin ETFs so far in 2026, and shrinking stablecoin supply. Wintermute said it would turn less cautious only if Bitcoin closes back above $68,000 with ETF inflows on the same day."
-          },
-          "sources": [
-            {
-              "name": "CoinDesk",
-              "url": "https://www.coindesk.com/markets/2026/11/17/bitcoin-could-slide-into-the-usd50-000s-as-fed-rate-hike-bets-build-wintermute-says"
-            },
-            {
-              "name": "MINRK",
-              "url": "https://www.minrk.com/article/bitcoin-crash-risk-60-000-test-before-nvidia"
-            }
-          ]
-        },
-        {
-          "id": "20261118-07",
-          "category": "market",
-          "time": "2026-11-17T05:53:00Z",
-          "title": {
-            "zh": "比特币在6.5万美元附近徘徊，期权交易员加大下行保护",
-            "en": "Bitcoin holds near $65,000 as options traders seek downside protection"
-          },
-          "summary": {
-            "zh": "比特币（Bitcoin）周二在约6.49万美元附近交易，周跌幅约12.7%，市场等待英伟达财报与美联储11月18日公布的会议纪要。期权市场情绪转趋防御：Deribit上行权价6万美元的看跌期权（put）以约9亿美元未平仓合约成为最大持仓，超过10万美元看涨期权。美国现货比特币ETF（Spot ETF）上周净流出约10.7亿美元，为连续第三周资金外流。",
-            "en": "Bitcoin traded near $64,900 on Tuesday, down about 12.7% on the week, as markets awaited Nvidia's earnings and the Federal Reserve's meeting minutes due on November 18. Options positioning has turned defensive, with the $60,000 put on Deribit becoming the largest open-interest position at about $900 million, overtaking the $100,000 call. U.S. spot Bitcoin ETFs recorded about $1.07 billion in net outflows last week, their third consecutive week of withdrawals."
-          },
-          "sources": [
-            {
-              "name": "Gadgets360",
-              "url": "https://www.gadgets360.com/cryptocurrency/news/bitcoin-trades-near-usd-65000-as-options-traders-seek-downside-protection-crypto-markets-prices-btc-ethereum-eth-crypto-updates-12336993/amp"
-            },
-            {
-              "name": "FXStreet",
-              "url": "https://www.fxstreet.com/cryptocurrencies/news/crypto-today-bitcoin-drops-ethereum-and-xrp-pare-losses-amid-capital-outflows-202611171016"
-            }
-          ]
-        },
-        {
-          "id": "20261118-08",
-          "category": "ethereum",
-          "time": "2026-11-17T00:00:00Z",
-          "title": {
-            "zh": "以太币守住1800美元，巨鲸逢低买入，期货未平仓合约降至2024年10月以来最低",
-            "en": "Ether holds above $1,800 as whales buy the dip and futures open interest falls to its lowest since October 2024"
-          },
-          "summary": {
-            "zh": "以太币（Ether）周二反弹至约1833美元，此前周末一度跌至约1712美元，为7月以来最低；与巨鲸（whale）钱包相关的地址据报买入约8.2万枚ETH，Bitmine同期增持7653枚ETH。与此同时，以太坊期货未平仓合约（Open Interest）降至约91.2亿美元，为2024年10月以来最低；美国现货以太坊ETF（Spot ETF）连续第七周净流出，上周流出约3.989亿美元。",
-            "en": "Ether rebounded to about $1,833 on Tuesday after sliding toward $1,712 over the weekend, its lowest since July, while wallets linked to ShapeShift founder Erik Voorhees reportedly bought about 82,277 ETH and Bitmine added 7,653 ETH. At the same time, Ethereum futures open interest fell to about $9.12 billion, its lowest since October 2024. U.S. spot Ether ETFs posted a seventh straight week of net outflows, losing about $398.9 million last week."
-          },
-          "sources": [
-            {
-              "name": "crypto.news",
-              "url": "https://crypto.news/ethereum-price-up-today-whale-buying-etf-outflows/"
-            },
-            {
-              "name": "finwire",
-              "url": "https://finwire.io/news/crypto-news/ether-etfs-lose-3989m-as-november-withdrawals-top-764m"
-            }
-          ]
-        },
-        {
-          "id": "20261118-09",
-          "category": "solana",
-          "time": "2026-11-16T19:31:00Z",
-          "title": {
-            "zh": "纽交所母公司ICE考虑运营Solana验证节点，深化与Solana的合作",
-            "en": "NYSE owner ICE considers running a Solana validator as it deepens ties with the network"
-          },
-          "summary": {
-            "zh": "纽约证券交易所母公司洲际交易所（ICE）正考虑运营Solana验证节点，其ICE Clear Europe总裁Hester Serafini在Solana Breakpoint大会上表示，公司已在研究这一可能性。ICE表示，其数字资产托管业务ICE Digital Trust已支持Solana，纽交所的数字化另类交易系统（ATS）也可接受在Solana上发行的代币化证券。不过ICE尚未作出正式决定，也未公布时间表。",
-            "en": "Intercontinental Exchange (ICE), the parent company of the New York Stock Exchange, is considering operating a Solana validator, ICE Clear Europe President Hester Serafini said at the Solana Breakpoint conference in London. ICE said its digital-asset custodian, ICE Digital Trust, already supports Solana, and the NYSE's digital alternative trading system (ATS) is set up to accept tokenised securities issued on Solana. No formal decision or timeline has been disclosed."
-          },
-          "sources": [
-            {
-              "name": "TheStreet",
-              "url": "https://www.thestreet.com/crypto/innovation/nyse-owner-deepens-solana-ties-eyes-validator-role"
-            },
-            {
-              "name": "CryptoNews",
-              "url": "https://cryptonews.com/news/solana-price-prediction-ice-validator-solana-1-0/"
-            }
-          ]
-        }
-      ]
     }
   ],
-  "updated": "2026-12-01"
+  "updated": "2026-12-02"
 }
