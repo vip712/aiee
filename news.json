@@ -1,6 +1,264 @@
 {
   "days": [
     {
+      "date": "2026-12-03",
+      "items": [
+        {
+          "id": "20261203-bitcoin-01",
+          "category": "bitcoin",
+          "time": "2026-12-02T20:30:00Z",
+          "title": {
+            "zh": "Metaplanet旗下Superplanet今日登陆纳斯达克，持仓2,155枚比特币",
+            "en": "Metaplanet's Superplanet debuts on Nasdaq today holding 2,155 Bitcoin"
+          },
+          "summary": {
+            "zh": "日本上市公司Metaplanet完成对Super League Enterprise的2,100枚比特币投资，后者更名为Superplanet，将于12月3日以代码SUPA在纳斯达克 (Nasdaq) 开始交易，资产负债表持有2,155枚比特币，平均成本约每枚63,124美元。Metaplanet持有Superplanet约92.2%的经济权益，股份锁定期为五年，Superplanet计划通过公开发行优先股 (Preferred Stock) 继续增持比特币，且目前零负债。",
+            "en": "Metaplanet has completed its 2,100-Bitcoin investment in Super League Enterprise, which has been renamed Superplanet and begins trading on Nasdaq under the ticker SUPA on December 3 with 2,155 BTC on its balance sheet. Metaplanet holds about a 92.2% economic interest, with its shares locked up for five years. Superplanet plans to keep accumulating Bitcoin through publicly listed preferred stock and currently carries no debt."
+          },
+          "sources": [
+            {
+              "name": "Bitcoin Magazine",
+              "url": "https://bitcoinmagazine.com/news/metaplanet-launches-superplanet-nasdaq"
+            },
+            {
+              "name": "CoinMarketCap Academy",
+              "url": "https://coinmarketcap.com/academy/article/metaplanet-superplanet-nasdaq-supa-2155-btc"
+            }
+          ]
+        },
+        {
+          "id": "20261203-tech-01",
+          "category": "tech",
+          "time": "2026-12-02T16:54:00Z",
+          "title": {
+            "zh": "币安联席CEO就63亿美元黑客事件道歉，用户保障基金仅剩5亿美元",
+            "en": "Binance co-CEO apologizes for $6.3 billion hack as SAFU fund sits at $500 million"
+          },
+          "summary": {
+            "zh": "币安联席首席执行官Richard Teng就10月29日63亿美元黑客事件公开道歉，称“本不该发生”，并表示交易所已全额赔付用户损失、恢复提币，并聘请外部机构审计安全系统。事件被美国联邦调查局 (FBI) 归因于朝鲜黑客组织TraderTraitor，约27亿至30亿美元被盗资产已被冻结；用户保障基金SAFU在动用后现仅剩5亿美元USDC，为10亿美元目标的一半，币安未给出补足时间表。",
+            "en": "Binance co-CEO Richard Teng apologized for the October 29 hack that drained about $6.3 billion, saying \"the hack shouldn't have happened,\" and said the exchange has fully replaced customer losses, restored withdrawals and hired outside firms to audit its security. The FBI attributed the attack to North Korea's TraderTraitor group, and $2.7-3 billion of the stolen assets have been frozen. The SAFU customer protection fund now holds $500 million in USDC, half its $1 billion target, with no timetable given for topping it up."
+          },
+          "sources": [
+            {
+              "name": "CoinDesk",
+              "url": "https://www.coindesk.com/business/2026/12/02/binance-ceo-teng-apologizes-for-usd6-3-billion-north-korea-hack-leaves-safety-fund-timeline-open"
+            },
+            {
+              "name": "CryptoNews.net",
+              "url": "https://cryptonews.net/news/security/33839576/"
+            }
+          ]
+        },
+        {
+          "id": "20261203-market-02",
+          "category": "market",
+          "time": "2026-12-02T13:57:00Z",
+          "title": {
+            "zh": "现货以太坊ETF 12月1日仅净流出50万美元，较前一日骤降99.6%",
+            "en": "Spot Ether ETF outflows shrink to $500,000 on December 1, down 99.6% from prior session"
+          },
+          "summary": {
+            "zh": "美国现货以太坊ETF (Spot Ether ETF) 12月1日仅净流出50万美元，较前一交易日的1.307亿美元骤降约99.6%，为连续12个交易日流出以来最弱的一天；其中贝莱德ETHA流出1,980万美元，富达FETH则逆势吸金1,930万美元。以太坊现货价格 (ETH) 在1,670美元附近波动，11月累计下跌约26%，当月ETF净流出约15亿美元。",
+            "en": "US spot Ether ETFs saw just $500,000 in net outflows on December 1, down about 99.6% from $130.7 million in the prior session, the smallest outflow of a 12-session losing run. BlackRock's ETHA lost $19.8 million while Fidelity's FETH drew $19.3 million in fresh capital. Ether traded near $1,670 after a roughly 26% November decline, with about $1.5 billion leaving the funds during the month."
+          },
+          "sources": [
+            {
+              "name": "Coinpaper",
+              "url": "https://coinpaper.com/39737/ethereum-price-prediction-etf-outflows-drop-99-can-eth-reclaim-2-000"
+            },
+            {
+              "name": "CoinGape",
+              "url": "https://coingape.com/markets/ethereum-price-forecast-as-whales-accumulate-35-million-in-eth-bullish-signal/"
+            }
+          ]
+        },
+        {
+          "id": "20261203-regulation-02",
+          "category": "regulation",
+          "time": "2026-12-02T12:09:00Z",
+          "title": {
+            "zh": "莫斯科交易所加密首日仅成交约50笔，USDT零成交且财长排除储备配置",
+            "en": "Moscow Exchange logs only about 50 crypto trades on day one as USDT sees zero volume"
+          },
+          "summary": {
+            "zh": "俄罗斯最大证券交易所莫斯科交易所 (Moscow Exchange) 12月1日加密交易首日主交易时段仅录得约50笔比特币与以太坊交易，另一家交易所SPB交易所首日成交额约1,025万卢布（约12.3万美元）；由于USDT被归类为“外国数字工具”并面临22%的增值税，两家交易所首日均无USDT成交。俄罗斯财政部长Siluanov同日表示，鉴于加密资产波动剧烈，不会将其纳入国家黄金与外汇储备，储备将继续以黄金与人民币为主。",
+            "en": "Moscow Exchange recorded just over 50 Bitcoin and Ether trades in its first main crypto session on December 1, while SPB Exchange turned over about 10.25 million rubles (roughly $123,000). Tether's USDT saw no trades on either venue, as it faces a 22% VAT as a \"foreign digital instrument.\" Finance Minister Anton Siluanov said the same day that crypto will not enter Russia's gold and foreign-currency reserves, which will remain in gold and yuan."
+          },
+          "sources": [
+            {
+              "name": "CoinDesk",
+              "url": "https://www.coindesk.com/business/2026/12/02/russia-s-top-stock-exchange-logs-only-50-crypto-trades-on-day-one"
+            },
+            {
+              "name": "Altcoin Buzz",
+              "url": "https://www.altcoinbuzz.io/russia-rules-out-bitcoin-for-reserves-as-legal-trading-starts"
+            }
+          ]
+        },
+        {
+          "id": "20261203-market-01",
+          "category": "market",
+          "time": "2026-12-02T11:45:00Z",
+          "title": {
+            "zh": "现货比特币ETF净流出延续至第十天，11月创纪录流出62亿美元",
+            "en": "Spot Bitcoin ETF outflow streak hits 10 days after record $6.2 billion November exodus"
+          },
+          "summary": {
+            "zh": "美国现货比特币ETF (Spot Bitcoin ETF) 12月1日净流出3.14亿美元，连续第十个交易日失血，期间累计流出约42亿美元；11月全月净流出达创纪录的62亿美元，比特币当月下跌23%。比特币在短暂站上60,400美元后回落至59,500美元附近，加密恐惧与贪婪指数 (Crypto Fear & Greed Index) 报11，连续20天处于“极度恐惧”区间。",
+            "en": "US spot Bitcoin ETFs recorded $314 million in net outflows on December 1, extending the withdrawal streak to a 10th straight session and about $4.2 billion in total. November saw a record $6.2 billion leave the funds as Bitcoin fell 23% in the month. Bitcoin slipped back toward $59,500 after briefly topping $60,400, while the Crypto Fear & Greed Index read 11, its 20th straight day in \"Extreme Fear.\""
+          },
+          "sources": [
+            {
+              "name": "CoinDesk",
+              "url": "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades"
+            },
+            {
+              "name": "QUE.com",
+              "url": "https://que.com/bitcoin-stuck-below-60000-after-record-6-2-billion-november-etf-exodus/"
+            }
+          ]
+        },
+        {
+          "id": "20261203-regulation-01",
+          "category": "regulation",
+          "time": "2026-12-02T08:32:00Z",
+          "title": {
+            "zh": "美国参议院委员会推进SEC与CFTC四名提名人，全院表决在即",
+            "en": "US Senate committees advance four SEC and CFTC nominees to full Senate votes"
+          },
+          "summary": {
+            "zh": "美国参议院农业委员会周一一致通过两名商品期货交易委员会 (CFTC) 提名人，参议院银行委员会周二以24比0一致通过两名证券交易委员会 (SEC) 提名人Kristin Johnson与Steven Levine，四人现等待参议院全院表决。两家监管机构长期人手不足，SEC主席Paul Atkins与CFTC主席Michael Selig一直以极简阵容运作；提名确认后，SEC将形成共和党3比1的多数格局。",
+            "en": "The Senate Agriculture Committee unanimously advanced two CFTC nominees on Monday, and the Senate Banking Committee voted 24-0 on Tuesday to advance SEC nominees Kristin Johnson and Steven Levine. All four now await full Senate votes. Both regulators have operated short-staffed, with SEC Chair Paul Atkins and CFTC Chair Michael Selig working with minimal commissions; confirmation would give the SEC a 3-1 Republican majority."
+          },
+          "sources": [
+            {
+              "name": "Bytes Europe",
+              "url": "https://www.byteseu.com/2562023/"
+            },
+            {
+              "name": "Pickaxe",
+              "url": "https://www.pickaxe.io/resources/news/trump-sec-picks-advance-as-crypto-regulations-evolve"
+            }
+          ]
+        },
+        {
+          "id": "20261203-tech-02",
+          "category": "tech",
+          "time": "2026-12-02T07:03:00Z",
+          "title": {
+            "zh": "币安通过23,444笔微额比特币转账向黑客送达阿布扎比法院冻结令",
+            "en": "Binance serves Abu Dhabi court freeze orders via 23,444 tiny Bitcoin payments"
+          },
+          "summary": {
+            "zh": "币安阿布扎比托管方Nest Clearing and Custody于12月1日通过比特币网络向23,444个与10月63亿美元盗窃案相关的地址发送微额转账，每笔仅294至546聪 (Satoshi)，附带英、中、韩三语法律通知链接，整轮操作花费不足0.1枚比特币。阿布扎比全球市场法院 (ADGM Courts) 11月18日签发的命令冻结全球最高65亿美元资产，并要求持有人在收到通知14天内归还被盗资产；通知本身无法冻结比特币，只有持有私钥者才能转移资金。",
+            "en": "Binance's Abu Dhabi custodian Nest Clearing and Custody sent tiny Bitcoin payments to 23,444 addresses linked to the October $6.3 billion theft on December 1, each carrying a link to court papers in English, Chinese and Korean, at a total cost of under 0.1 BTC. Orders from the Abu Dhabi Global Market Courts freeze up to $6.5 billion worldwide and require holders to return stolen assets within 14 days of being served. The notices themselves cannot freeze Bitcoin, as only the holder of an address's private key can move its funds."
+          },
+          "sources": [
+            {
+              "name": "CoinDesk",
+              "url": "https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments"
+            },
+            {
+              "name": "Unchained",
+              "url": "https://unchainedcrypto.com/binances-abu-dhabi-custodian-uses-bitcoin-blockchain-to-serve-hack-freeze-orders/"
+            }
+          ]
+        },
+        {
+          "id": "20261203-ethereum-01",
+          "category": "ethereum",
+          "time": "2026-12-02T06:00:00Z",
+          "title": {
+            "zh": "以太坊Glamsterdam升级定于12月15日在Hoodi测试网激活",
+            "en": "Ethereum's Glamsterdam upgrade set for Hoodi testnet activation on December 15"
+          },
+          "summary": {
+            "zh": "以太坊基金会 (Ethereum Foundation) 12月1日宣布，Glamsterdam网络升级将于12月15日19:12 UTC在Hoodi测试网 (Hoodi Testnet) 激活，届时测试网Gas上限将提升至2亿；核心开发者在11月26日全体核心开发者共识电话会议 (ACDC #192) 上决定维持升级规范不变。此次升级整合了执行层 (Amsterdam) 与共识层 (Gloas) 的改进，包括EIP-7732与EIP-7928，主网激活日期尚未确定。",
+            "en": "The Ethereum Foundation announced on December 1 that the Glamsterdam network upgrade will activate on the Hoodi testnet on December 15 at 19:12 UTC, raising the testnet's gas limit to 200 million. Core developers decided at the November 26 All Core Developers Consensus call (ACDC #192) to proceed without changing the specification. The upgrade combines Amsterdam execution-layer and Gloas consensus-layer changes, including EIP-7732 and EIP-7928; no mainnet date has been set."
+          },
+          "sources": [
+            {
+              "name": "CoinGabbar",
+              "url": "https://www.coingabbar.com/en/ethereum-news-today-hoodi-testnet-upgrade-japan-whale-eth-move"
+            },
+            {
+              "name": "CoinNews",
+              "url": "https://coinnews.com/news/ethereum-glamsterdam-hoodi-december-15/"
+            }
+          ]
+        },
+        {
+          "id": "20261203-tech-03",
+          "category": "tech",
+          "time": "2026-12-02T04:39:00Z",
+          "title": {
+            "zh": "XRP Ledger借贷功能上线前被紧急叫停，形式化验证发现代码问题",
+            "en": "XRP Ledger lending launch paused after formal verification flags code issues"
+          },
+          "summary": {
+            "zh": "Ripple与XRP Ledger验证者12月1日晚撤回对原生借贷协议 (Lending Protocol) 及单一资产金库 (Single Asset Vault) 修正案的支持，原因是最后一轮形式化验证 (Formal Verification) 发现了需修复并独立验证的问题，原定12月9日与11日的上线倒计时随之停止。验证者支持率一度跌至35名可信验证者中的19名，低于80%的通过门槛；主网尚未激活任何借贷功能，没有资金面临风险，修复完成后将重新投票。",
+            "en": "Ripple and XRP Ledger validators withdrew support for the native Lending Protocol and Single Asset Vault amendments late on December 1, after a final round of formal verification found issues that need fixing and independent verification, halting countdowns to December 9 and 11 launches. Support fell to 19 of 35 trusted validators, below the 80% threshold. Nothing has been activated on mainnet and no funds are at risk; voting will resume after the fixes are re-verified."
+          },
+          "sources": [
+            {
+              "name": "CoinDesk",
+              "url": "https://www.coindesk.com/tech/2026/12/02/ripple-and-xrp-ledger-validators-pause-lending-launch-after-last-minute-checks"
+            },
+            {
+              "name": "CoinMarketCap Academy",
+              "url": "https://coinmarketcap.com/academy/article/xrp-ledger-lending-protocol-votes-withdrawn"
+            }
+          ]
+        },
+        {
+          "id": "20261203-solana-01",
+          "category": "solana",
+          "time": "2026-12-01T14:26:00Z",
+          "title": {
+            "zh": "Meteora 11月代币化股票交易量创纪录达9.49亿美元，Raydium份额跌至26%",
+            "en": "Meteora posts record $949 million in tokenized-equity trading in November as Raydium's share falls to 26%"
+          },
+          "summary": {
+            "zh": "Solana生态去中心化交易所Meteora 11月代币化股票 (Tokenized Equities) 交易量达约9.49亿美元，较10月的4.5亿美元增长111%，创单月纪录；同期Raydium在该品类的现货交易份额从63%以上跌至26%。DFlow于12月1日推出代币化股票应用程序接口 (API)，将机构做市商报价接入Raydium、Meteora等六个Solana应用；Solana在11月某一周曾占据全球代币化股票现货交易量的43%。",
+            "en": "Meteora's monthly tokenized-equity trading volume reached about $949 million in November, up 111% from $450 million in October, while Raydium's share of Solana's tokenized-stock spot volume fell from over 63% to 26%. DFlow launched an equities API on December 1, connecting institutional market-maker quotes to six Solana applications including Raydium and Meteora. Solana captured up to 43% of global tokenized-equity spot volume in one week in late November."
+          },
+          "sources": [
+            {
+              "name": "Crypto Briefing",
+              "url": "https://cryptobriefing.com/raydium-market-share-drops-meteora-tokenized-equity/"
+            },
+            {
+              "name": "Crypto-Economy",
+              "url": "https://crypto-economy.com/dflow-partners-with-backpack-to-expand-stock-trading-on-solana/"
+            }
+          ]
+        },
+        {
+          "id": "20261203-bitcoin-02",
+          "category": "bitcoin",
+          "time": "2026-12-01T10:54:00Z",
+          "title": {
+            "zh": "Strategy与Metaplanet正式被剔除出MSCI指数，12月1日起生效",
+            "en": "Strategy and Metaplanet removed from MSCI indexes effective December 1"
+          },
+          "summary": {
+            "zh": "指数编制机构MSCI 11月30日收盘后执行季度调整，将Strategy剔除出MSCI美国指数 (MSCI USA) 等基准，将Metaplanet剔除出MSCI日本小盘股指数 (MSCI Japan Small Cap)，新成分自12月1日起生效，原因是两家公司被认定为“非经营性公司” (Non-Operating Company)。被动指数基金须相应卖出相关股票，但两家公司无需出售比特币；SharpLink等其他比特币财库公司仍在接受审查之列。",
+            "en": "MSCI removed Strategy from its USA index and Metaplanet from its Japan Small Cap index in the November 30 rebalance, effective December 1, under new rules for \"non-operating companies\" whose balance sheets resemble investment vehicles. Index-tracking funds must sell the stocks, but neither company is required to sell Bitcoin. Other Bitcoin treasury companies such as SharpLink remain under review."
+          },
+          "sources": [
+            {
+              "name": "MarketSpeaker",
+              "url": "https://marketspeaker.com/strategy-metaplanet-msci-index-removal-passive-funds/"
+            },
+            {
+              "name": "Brave New Coin",
+              "url": "https://bravenewcoin.com/insights/msci-drops-strategy-and-metaplanet-from-its-global-index"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-02",
       "items": [
         {
@@ -2617,196 +2875,7 @@
           ]
         }
       ]
-    },
-    {
-      "date": "2026-11-19",
-      "items": [
-        {
-          "id": "20261119-01",
-          "category": "market",
-          "time": "2026-11-18T22:25:00Z",
-          "title": {
-            "zh": "比特币短暂跌破6.3万美元，以太坊与Solana同步走低，市场抛售延续",
-            "en": "Bitcoin briefly slips below $63,000 as Ethereum and Solana fall with it"
-          },
-          "summary": {
-            "zh": "11月18日，加密货币市场延续抛售，比特币（Bitcoin）一度跌破6.3万美元，截至美东傍晚报62,387美元，日内下跌3.8%；以太坊（Ethereum）跌至1,753美元，Solana（SOL）跌至72.94美元。流动性收紧、国债收益率居高不下以及市场等待美联储（Federal Reserve）10月会议纪要，令风险偏好持续承压；比特币上周下跌12.6%后已跌破200周移动平均线（200-week moving average），该长期支撑位目前约在6.8万美元附近。",
-            "en": "Crypto markets extended their sell-off on November 18, with Bitcoin briefly slipping below $63,000 and closing the U.S. evening near $62,387, down 3.8% on the day. Ethereum fell to $1,753 and Solana to $72.94 as tightening liquidity, elevated Treasury yields and uncertainty ahead of the Federal Reserve's October meeting minutes weighed on risk appetite. Bitcoin has also fallen below its 200-week moving average, a long-term support level now near $68,000, after a 12.6% drop last week."
-          },
-          "sources": [
-            {
-              "name": "The Motley Fool",
-              "url": "https://www.fool.com/coverage/stock-market-today/2026/11/18/crypto-market-today-nov-18-bitcoin-s-12-weekly-plunge-has-triggered-a-rare-signal-with-a-surprising-history/"
-            },
-            {
-              "name": "TradingView",
-              "url": "https://www.tradingview.com/news/bloomingbit:d238e46e3094b:0-bitcoin-briefly-slips-below-63-000/"
-            }
-          ]
-        },
-        {
-          "id": "20261119-02",
-          "category": "ethereum",
-          "time": "2026-11-18T18:17:00Z",
-          "title": {
-            "zh": "CoinShares清仓全部以太坊持仓，套现1,660万美元用于股票回购",
-            "en": "CoinShares sells its entire Ethereum treasury to fund a share buyback"
-          },
-          "summary": {
-            "zh": "加密资产管理公司CoinShares在11月18日公布的三季度财报中披露，已出售全部公司以太坊（Ethereum）持仓，价值1,660万美元，同时出售一半Solana（SOL）持仓，价值270万美元，共套现1,930万美元，用于支持最高4,000万美元的股票回购（share buyback）计划。公司股价当日上涨13%；三季度净利润3,958万美元，同比增长27%，但收入同比下降近45%至2,769万美元。",
-            "en": "Crypto asset manager CoinShares disclosed in its third-quarter results on November 18 that it has sold its entire corporate Ethereum holding, worth $16.6 million, along with half of its Solana position, worth $2.7 million. The $19.3 million raised will help fund a share buyback of up to $40 million. Shares rose 13% on the day; quarterly net profit was $39.6 million, up 27% year over year, while revenue fell almost 45% to $27.7 million."
-          },
-          "sources": [
-            {
-              "name": "Coinpedia",
-              "url": "https://coinpedia.org/news/why-did-coinshares-sell-all-its-treasury-ethereum/"
-            },
-            {
-              "name": "TheStreet",
-              "url": "https://www.thestreet.com/crypto/markets/crypto-asset-managers-stock-jumps-13-after-full-ethereum-sale"
-            }
-          ]
-        },
-        {
-          "id": "20261119-03",
-          "category": "tech",
-          "time": "2026-11-18T13:24:00Z",
-          "title": {
-            "zh": "Curve披露3.82万美元手续费合约漏洞，治理投票决定是否更换合约",
-            "en": "Curve discloses $38,200 fee-contract exploit as governance votes on a replacement"
-          },
-          "summary": {
-            "zh": "去中心化金融（DeFi）协议Curve Finance披露，攻击者11月10日利用其CowSwapBurner手续费转换合约的签名验证漏洞，通过138笔伪造交易盗走约3.82万美元的DAO手续费收入。Curve表示用户存款、借贷市场和crvUSD稳定币均未受影响，紧急DAO（Emergency DAO）已暂停以太坊（Ethereum）上的手续费转换；一项以递减式拍卖（descending-price auction）机制替换该合约的治理提案正在投票，将于11月20日结束。",
-            "en": "DeFi protocol Curve Finance disclosed that an attacker stole about $38,200 in DAO fee revenue on November 10 by exploiting a signature-validation flaw in its CowSwapBurner fee-conversion contract, executing 138 forged trades. Curve said user deposits, lending markets and its crvUSD stablecoin were unaffected, and its Emergency DAO has paused fee conversion on Ethereum. A governance proposal to replace the contract with a descending-price auction mechanism is open for voting until November 20."
-          },
-          "sources": [
-            {
-              "name": "KuCoin",
-              "url": "https://www.kucoin.com/news/flash/curve-finance-exploit-steals-38k-via-cowswapburner-bug"
-            },
-            {
-              "name": "DeFiPrime",
-              "url": "https://defiprime.com/curve-cowswapburner-fee-theft-disclosure"
-            }
-          ]
-        },
-        {
-          "id": "20261119-04",
-          "category": "tech",
-          "time": "2026-11-18T10:20:00Z",
-          "title": {
-            "zh": "英伟达季度营收创纪录1,158亿美元，董事会明确不恢复黄仁勋职务",
-            "en": "Nvidia posts record $115.8 billion quarter as board rules out Huang's return"
-          },
-          "summary": {
-            "zh": "英伟达（Nvidia）公布季度营收1,158亿美元，同比增长103%，超出市场预期，数据中心（data center）业务收入达1,076亿美元；公司预计下季度营收约1,300亿美元，同样高于预期。董事会主席确认董事会无意恢复已辞职的黄仁勋（Jensen Huang）的首席执行官职务，消除了过去一周拖累AI股与比特币（Bitcoin）的领导层不确定性；英伟达股价在盘后交易中上涨约3%。",
-            "en": "Nvidia reported quarterly revenue of $115.8 billion, up 103% year over year and above expectations, with data center revenue of $107.6 billion. The company forecast about $130 billion in revenue for the current quarter, also above estimates. Board chair Harvey Jones confirmed the board does not intend to reinstate Jensen Huang, who resigned as CEO, removing the leadership uncertainty that had weighed on AI stocks and Bitcoin over the past week; shares rose about 3% in after-hours trading."
-          },
-          "sources": [
-            {
-              "name": "Bitcoin Insider",
-              "url": "https://www.bitcoininsider.org/article/nvidia-record-quarter-board-rules-out-huang-return-crypto-traders"
-            },
-            {
-              "name": "FXStreet",
-              "url": "https://www.fxstreet.com/analysis/five-market-shocks-behind-golds-slide-below-3-800-as-nvidia-posts-a-1158b-beat-202611180949"
-            }
-          ]
-        },
-        {
-          "id": "20261119-05",
-          "category": "solana",
-          "time": "2026-11-18T09:52:00Z",
-          "title": {
-            "zh": "Solana现货ETF终结24天无流入纪录，单日净流入约1,170万美元",
-            "en": "Solana spot ETFs snap 24-day inflow drought with about $11.7 million"
-          },
-          "summary": {
-            "zh": "美国现货Solana（SOL）ETF录得约1,170万美元净流入，终结连续24个交易日无流入的纪录，其中Bitwise的Solana质押ETF（BSOL）吸纳约1,080万美元。不同数据来源对流入日期的记录存在差异：独立资金流追踪机构将这笔流入计入11月16日交易日，并显示11月17日净流入为零；自推出以来，这些ETF累计净流入约14.2亿美元。",
-            "en": "U.S. spot Solana ETFs recorded about $11.7 million in net inflows, ending a 24-day stretch without a daily inflow. Bitwise's Solana Staking ETF (BSOL) drew about $10.8 million of the total. Flow trackers differ on the date, with independent trackers attributing the inflow to the November 16 session and reporting zero net flows on November 17. The funds have gathered roughly $1.42 billion in cumulative net inflows since launch."
-          },
-          "sources": [
-            {
-              "name": "Crypto Briefing",
-              "url": "https://cryptobriefing.com/solana-etfs-snap-24-day-outflow-streak/"
-            },
-            {
-              "name": "TokenPost",
-              "url": "https://www.tokenpost.com/news/investing/60082"
-            }
-          ]
-        },
-        {
-          "id": "20261119-06",
-          "category": "bitcoin",
-          "time": "2026-11-18T08:09:00Z",
-          "title": {
-            "zh": "比特币现货ETF单日净流出2.4亿美元，贝莱德IBIT占近九成",
-            "en": "Spot Bitcoin ETFs shed $240 million as IBIT leads outflows"
-          },
-          "summary": {
-            "zh": "美国现货比特币（Bitcoin）ETF在11月17日录得约2.4亿美元净流出，此前一日曾短暂净流入790万美元；贝莱德（BlackRock）的IBIT流出约2.095亿美元，占当日流出总额的近九成。现货以太坊（Ethereum）ETF同日净流出约2,900万美元，为连续第三个交易日流出；CryptoQuant表示比特币已重回看跌阶段，其分析师共识指数（Analyst Consensus Index）处于去年11月以来最悲观水平。",
-            "en": "U.S. spot Bitcoin ETFs recorded about $240 million in net outflows on November 17, reversing a modest $7.9 million inflow the previous day. BlackRock's IBIT accounted for about $209.5 million of the outflows. Spot Ethereum ETFs lost about $29 million the same day, a third straight session of redemptions. CryptoQuant said Bitcoin has returned to a bearish phase, with its Analyst Consensus Index at its most bearish since November 2025."
-          },
-          "sources": [
-            {
-              "name": "Cointelegraph",
-              "url": "https://cointelegraph.com/markets/bitcoin-etf-240-million-outflow-bearish-phase"
-            },
-            {
-              "name": "Crypto Briefing",
-              "url": "https://cryptobriefing.com/blackrock-ibit-leads-bitcoin-etf-outflow/"
-            }
-          ]
-        },
-        {
-          "id": "20261119-07",
-          "category": "ethereum",
-          "time": "2026-11-18T05:30:00Z",
-          "title": {
-            "zh": "美法官裁定MEV套利不构成电汇欺诈，2,500万美元以太坊案件无罪结案",
-            "en": "U.S. judge acquits brothers in $25 million Ethereum MEV case"
-          },
-          "summary": {
-            "zh": "美国纽约曼哈顿联邦法官杰西卡·克拉克（Jessica Clarke）裁定，Anton与James Peraire-Bueno兄弟在2023年4月通过诱饵交易与中继软件漏洞、12秒内从以太坊（Ethereum）交易机器人手中获取约2,500万美元的行为不构成电汇欺诈（wire fraud），检方未能证明存在实质性虚假陈述。法官指出以太坊是“没有使用条款的无信任、高度对抗性环境”，此案为美国首起针对最大可提取价值（MEV）操作的刑事起诉；2025年11月首次审理曾因陪审团僵持而流审。",
-            "en": "U.S. District Judge Jessica Clarke in Manhattan acquitted Anton and James Peraire-Bueno of fraud and money-laundering conspiracy charges over a $25 million Ethereum trading scheme, ruling prosecutors had not established the material misrepresentation wire fraud requires. The brothers used bait transactions and a relay software flaw in April 2023 to take about $25 million from trading bots in 12 seconds. Clarke described Ethereum as a trustless, highly adversarial environment with no terms of use; the case was the first U.S. criminal prosecution over a so-called MEV exploit, after a first trial ended in a mistrial in November 2025."
-          },
-          "sources": [
-            {
-              "name": "CoinDesk",
-              "url": "https://www.coindesk.com/policy/2026/11/18/u-s-judge-says-ethereum-has-no-terms-of-use-clears-mit-brothers-of-usd25-million-fraud"
-            },
-            {
-              "name": "Blockchain Reporter",
-              "url": "https://blockchainreporter.net/ethereum-mev-case-collapse/"
-            }
-          ]
-        },
-        {
-          "id": "20261119-08",
-          "category": "regulation",
-          "time": "2026-11-16T01:23:59Z",
-          "title": {
-            "zh": "CLARITY法案仍陷僵局，参议院转向SEC与CFTC提名人确认",
-            "en": "CLARITY Act stalls as Senate turns to SEC and CFTC confirmations"
-          },
-          "summary": {
-            "zh": "美国《数字资产市场清晰法案》（CLARITY Act）在参议院仍处于停滞状态，该法案9月15日以49比50未能通过终结辩论程序，距所需的60票还差11票；随着民主党将于2027年1月3日接管国会两院，本届国会剩余时间已不多。参议院目前将重点转向监管人事确认：特朗普总统11月12日提名了四名SEC与CFTC委员，参议院银行委员会定于11月19日上午10点就SEC提名人举行听证会。",
-            "en": "The U.S. Digital Asset Market Clarity Act remains stalled in the Senate after a September 15 motion to end debate failed 49-50, eleven votes short of the 60 needed, with little time left before Democrats take control of both chambers on January 3, 2027. Attention has shifted to regulator confirmations: President Trump nominated four SEC and CFTC commissioners on November 12, and the Senate Banking Committee has scheduled a hearing for the two SEC nominees on November 19 at 10 a.m. Eastern."
-          },
-          "sources": [
-            {
-              "name": "CryptoDispatchDaily",
-              "url": "https://cryptodispatchdaily.com/clarity-act-unlikely-to-advance-as-congress-focuses-on-sec-cftc-picks/"
-            },
-            {
-              "name": "The Currency Analytics",
-              "url": "https://thecurrencyanalytics.com/regulations/clarity-act-stalls-senate-sec-cftc-309236"
-            }
-          ]
-        }
-      ]
     }
   ],
-  "updated": "2026-12-02"
+  "updated": "2026-12-03"
 }
