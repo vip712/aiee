@@ -1,6 +1,241 @@
 {
  "days": [
   {
+   "date": "2026-12-06",
+   "items": [
+    {
+     "id": "20261206-tech-01",
+     "category": "tech",
+     "time": "2026-12-05T22:47:00Z",
+     "title": {
+      "zh": "Anthropic与OpenAI证实其AI模型发现了密码学弱点，称暂无直接威胁",
+      "en": "Anthropic and OpenAI Confirm Their AI Models Found Cryptography Weaknesses"
+     },
+     "summary": {
+      "zh": "Anthropic与OpenAI在12月5日的联合声明中证实，两家公司的未发布AI模型在测试中各自发现了部分互联网密码学底层数学中的弱点，这正是美国国家安全局（NSA）12月2日警告的来源。两家公司强调，这些弱点目前不对公众构成直接威胁，且不影响NIST的后量子密码学（Post-Quantum Cryptography）标准，但均已将自身迁移计划提前至2027年上半年。Paradigm联合创始人Matt Huang表示，弱点涉及椭圆曲线密码学（Elliptic-Curve Cryptography），并敦促加密行业加快升级。",
+      "en": "Anthropic and OpenAI confirmed in a joint statement on December 5 that their unreleased AI models each found weaknesses in the underlying mathematics of some cryptography protecting the internet — the discoveries behind the NSA's December 2 warning. Both companies said the flaws pose no immediate threat to the public and do not affect NIST's post-quantum cryptography standards, but each has pulled its own migration forward to the first half of 2027. Paradigm co-founder Matt Huang said the weaknesses affect elliptic-curve cryptography and urged the crypto industry to move quickly."
+     },
+     "sources": [
+      {
+       "name": "CoinDoo",
+       "url": "https://coindoo.com/anthropic-openai-crypto-flaws-not-an-immediate-threat/"
+      },
+      {
+       "name": "Coinpedia",
+       "url": "https://coinpedia.org/news/bitcoin-news-today-elliptic-curve-weakness-confirmed-as-expert-urges-btc-to-go-post-quantum/"
+      }
+     ]
+    },
+    {
+     "id": "20261206-ethereum-01",
+     "category": "ethereum",
+     "time": "2026-12-05T14:55:21Z",
+     "title": {
+      "zh": "以太坊跌至1,340美元附近周期新低，1,300美元成关键支撑",
+      "en": "Ether Hits New Cycle Low Near $1,340 as $1,300 Emerges as Key Support"
+     },
+     "summary": {
+      "zh": "以太坊24小时下跌13.8%，一度跌至1,340.87美元，创本轮周期新低，价格回到2023年初水平，相对历史高点下跌约71%。现货以太坊ETF（Spot Ether ETF）当周净流出3.647亿美元，14个交易日累计流出约9.57亿美元。分析师认为1,300美元是下一个关键支撑位，14日RSI已跌至23附近，处于深度超卖区间。",
+      "en": "Ether fell 13.8% in 24 hours to a daily low of $1,340.87, a new cycle low that takes the price back to early-2023 levels, about 71% below its all-time high. Spot Ether ETFs saw $364.7 million in net outflows for the week, with 14 straight sessions totaling about $957.4 million. Analysts see $1,300 as the next key support, with the 14-day RSI near 23, deep in oversold territory."
+     },
+     "sources": [
+      {
+       "name": "The Coin Republic",
+       "url": "https://www.thecoinrepublic.com/2026/12/05/ethereum-price-faces-crucial-1300-support-after-hitting-new-cycle-low/"
+      },
+      {
+       "name": "CoinCentral",
+       "url": "https://coincentral.com/ethereum-eth-price-crashes-to-1300-as-massive-selling-triggers-liquidations/"
+      }
+     ]
+    },
+    {
+     "id": "20261206-market-02",
+     "category": "market",
+     "time": "2026-12-05T13:31:20Z",
+     "title": {
+      "zh": "现货比特币ETF周五再现大额流出，IBIT占约5亿美元",
+      "en": "Spot Bitcoin ETFs See Heavy Friday Outflows as IBIT Accounts for About $500 Million"
+     },
+     "summary": {
+      "zh": "美国现货比特币ETF（Spot Bitcoin ETF）周五再度出现数亿美元净流出，其中贝莱德IBIT一家约占5亿美元，显示部分大型持有者正在重新评估持仓。现货以太坊ETF（Spot Ether ETF）同日净流出7,000万美元，为连续第14个流出交易日。ETF资金持续外流与创纪录的清算潮共同加剧了市场抛售。",
+      "en": "U.S. spot Bitcoin ETFs saw outflows in the hundreds of millions of dollars on Friday, with BlackRock's IBIT alone accounting for up to $500 million, suggesting some large holders are reassessing their exposure. Spot Ether ETFs lost $70 million the same day, their 14th straight session of net outflows. The persistent ETF withdrawals, combined with a record liquidation wave, added to the selling pressure."
+     },
+     "sources": [
+      {
+       "name": "Crypto Briefing",
+       "url": "https://cryptobriefing.com/bitcoin-falls-below-41000-first-time-since-2024/"
+      },
+      {
+       "name": "Coinpaper",
+       "url": "https://coinpaper.com/39925/ethereum-crashes-below-1-300-as-investors-brace-for-further-losses"
+      }
+     ]
+    },
+    {
+     "id": "20261206-market-01",
+     "category": "market",
+     "time": "2026-12-05T13:08:00Z",
+     "title": {
+      "zh": "比特币跌破4.2万美元，创纪录清算潮席卷市场",
+      "en": "Bitcoin Falls Below $42,000 as Record $3.9 Billion Liquidation Wave Hits"
+     },
+     "summary": {
+      "zh": "比特币周五晚间一度跌至约41,666美元（Bitstamp），为2024年1月以来最低，24小时内全市场清算约39.1亿美元（CoinGlass），其中多头占绝大部分。纳斯达克下跌2.4%、芯片股重挫加剧了抛售，恐惧与贪婪指数（Fear & Greed Index）跌至8，处于极度恐惧区间。比特币随后回升至44,600美元附近，但市场仍在关注4万美元关口能否守住。",
+      "en": "Bitcoin slid to about $41,666 on Bitstamp late Friday, its lowest since January 2024, as roughly $3.9 billion in crypto derivatives positions were liquidated within 24 hours, mostly longs. A 2.4% drop in the Nasdaq and a rout in chip stocks added to the pressure, pushing the Fear & Greed Index to 8, deep in extreme fear. Bitcoin later steadied near $44,600, with traders now watching whether the $40,000 level holds."
+     },
+     "sources": [
+      {
+       "name": "CoinDesk",
+       "url": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed"
+      },
+      {
+       "name": "The Coin Republic",
+       "url": "https://www.thecoinrepublic.com/2026/12/05/bitcoin-price-hits-lowest-since-january-2024-as-the-crypto-selloff-deepens/"
+      }
+     ]
+    },
+    {
+     "id": "20261206-tech-02",
+     "category": "tech",
+     "time": "2026-12-05T12:53:01Z",
+     "title": {
+      "zh": "币安与OKX各承诺至少1,000万美元推进后量子加密安全",
+      "en": "Binance and OKX Each Pledge at Least $10 Million for Post-Quantum Crypto Security"
+     },
+     "summary": {
+      "zh": "币安与OKX宣布各自承诺至少1,000万美元，资助主要区块链网络的后量子密码学（Post-Quantum Cryptography）研发与迁移工作。币安还将把冷钱包（Cold Wallet）资产分批转移至从未公开过公钥的新地址，并在迁移完成后更新储备证明（Proof of Reserves）。两家交易所均表示，目前没有公开证据表明量子计算机能够破解主流区块链的签名算法，用户无需自行转移资产。",
+      "en": "Binance and OKX each committed at least $10 million to fund post-quantum cryptography research and migration work across major blockchain networks. Binance will also move its cold-wallet assets in batches to new addresses whose public keys have never appeared on-chain, and update its proof of reserves once the migration is complete. Both exchanges said there is currently no public evidence that a quantum computer can break the signature schemes used by major blockchains, and users do not need to move their assets."
+     },
+     "sources": [
+      {
+       "name": "Crypto Briefing",
+       "url": "https://cryptobriefing.com/post-quantum-crypto-security-binance-okx/"
+      },
+      {
+       "name": "Cointelegraph",
+       "url": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security"
+      }
+     ]
+    },
+    {
+     "id": "20261206-solana-01",
+     "category": "solana",
+     "time": "2026-12-05T02:50:00Z",
+     "title": {
+      "zh": "SOL跌破60美元，隔夜低点52.10美元",
+      "en": "Solana Breaks Below $60, Touching $52.10 Overnight"
+     },
+     "summary": {
+      "zh": "SOL隔夜一度跌至52.10美元（Coinbase），为2023年12月以来首次跌破60美元，24小时跌幅近19%，跑输比特币和以太坊。OKX上的SOL合约持仓量（Open Interest）五小时内缩水逾21%，资金费率转为负值，显示杠杆多头被集中清算。美国现货SOL ETF近五个交易日几乎零流入，机构需求持续低迷。",
+      "en": "SOL fell as low as $52.10 on Coinbase overnight, its first trade below $60 since December 2023, losing almost 19% in 24 hours and underperforming Bitcoin and Ether. Open interest in SOL contracts on OKX shrank more than 21% within five hours and funding rates turned negative as leveraged longs were flushed out. U.S. spot SOL ETFs have seen almost no net inflows over the past five sessions, with institutional demand remaining weak."
+     },
+     "sources": [
+      {
+       "name": "CoinStats",
+       "url": "https://coinstats.app/news/9cf1a54a9acc7cc22ee443e2fe3fbaa93d095f008d56d72a1cb310626f2cd4c2_Solana-crash-liquidations-push-the-Solana-price-below-60-How-low-can-SOL-go/"
+      },
+      {
+       "name": "Crypto Times",
+       "url": "https://www.cryptotimes.io/2026/12/05/why-is-solana-price-going-down-sol-crashes-17/"
+      }
+     ]
+    },
+    {
+     "id": "20261206-bitcoin-02",
+     "category": "bitcoin",
+     "time": "2026-12-05T01:33:03Z",
+     "title": {
+      "zh": "比特币暴跌引发全行业追加保证金，特朗普媒体补缴2,500万美元",
+      "en": "Bitcoin Plunge Triggers Industry-Wide Margin Calls; Trump Media Covers $25 Million Call"
+     },
+     "summary": {
+      "zh": "比特币跌破44,000美元后，机构借贷市场出现一波追加保证金（Margin Call），Maple Finance称全行业借款人都在补缴抵押品。特朗普媒体（Trump Media）因其2亿美元比特币抵押贷款收到Blockchain.com的追加保证金要求，随后转入2,500万美元。该公司11月30日刚借入4.5亿美元比特币抵押贷款，用于回购可转债。",
+      "en": "As Bitcoin fell below $44,000, a wave of margin calls hit institutional borrowers across the industry, with Maple Finance saying borrowers are posting new collateral as calls go out. Trump Media received a margin call on its $200 million Bitcoin-backed loan from Blockchain.com and transferred $25 million to cover it. The company had borrowed $450 million in Bitcoin-backed loans on November 30 to repurchase convertible notes."
+     },
+     "sources": [
+      {
+       "name": "CoinDesk",
+       "url": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says"
+      },
+      {
+       "name": "Cointelegraph",
+       "url": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report"
+      }
+     ]
+    },
+    {
+     "id": "20261206-bitcoin-01",
+     "category": "bitcoin",
+     "time": "2026-12-04T18:38:01Z",
+     "title": {
+      "zh": "比特币持有者单日实现亏损40亿美元，创历史纪录",
+      "en": "Bitcoin Holders Realized a Record $4 Billion in Losses in One Day"
+     },
+     "summary": {
+      "zh": "Glassnode数据显示，比特币持有者周四单日实现亏损约40亿美元，超过2022年6月32亿美元的前纪录，成为有记录以来最大的单日抛售（Capitulation）日。分析指出，几乎所有亏损都来自过去两年内买入的币。这一数据表明，大量近期买家在暴跌中选择离场，而非长期持有者抛售。",
+      "en": "Bitcoin holders realized about $4 billion in losses on Thursday, surpassing the previous record of $3.2 billion set in June 2022, in what Glassnode called the largest capitulation day on record. Almost all of the losses came from coins bought within the last two years. The data suggests recent buyers, rather than long-term holders, drove the selling."
+     },
+     "sources": [
+      {
+       "name": "XTB",
+       "url": "https://www.xtb.com/int/market-analysis/news-and-research/bitcoin-falls-below-50-000-for-the-first-time-in-2-years"
+      },
+      {
+       "name": "Traders Union",
+       "url": "https://tradersunion.com/news/cryptocurrency-news/show/4554737-bitcoin-falls-below-48000/"
+      }
+     ]
+    },
+    {
+     "id": "20261206-regulation-01",
+     "category": "regulation",
+     "time": "2026-12-03T08:00:00Z",
+     "title": {
+      "zh": "美国参议院委员会推进四名SEC与CFTC提名人",
+      "en": "U.S. Senate Committees Advance Four SEC and CFTC Nominees"
+     },
+     "summary": {
+      "zh": "美国参议院农业委员会与银行委员会于11月30日和12月1日分别推进了四名市场监管机构提名人，包括CFTC的Nathan Anonick与Matthew Rowland，以及SEC的Kristin Johnson与Steven Levine。若获全体参议院确认，CFTC将从仅一名委员恢复至三名，SEC也将迎来唯一的民主党委员。与此同时，民主党参议员正推动2027年重启市场结构立法谈判。",
+      "en": "U.S. Senate committees advanced four bipartisan nominees for top market regulators on November 30 and December 1: Nathan Anonick and Matthew Rowland for the CFTC, and Kristin Johnson and Steven Levine for the SEC. If confirmed by the full Senate, the CFTC would expand from a single commissioner to three, and the SEC would gain its only Democratic commissioner. Democratic lawmakers are also pushing to reopen market-structure legislation talks in 2027."
+     },
+     "sources": [
+      {
+       "name": "Quantum Otter",
+       "url": "https://quantotter.com/articles/after-oversight-shift-committees-advance-crypto-nominees-e3d3018e/"
+      },
+      {
+       "name": "JD Supra",
+       "url": "https://www.jdsupra.com/legalnews/senators-challenge-sec-crypto-actions-6917065/"
+      }
+     ]
+    },
+    {
+     "id": "20261206-ethereum-02",
+     "category": "ethereum",
+     "time": "2026-12-01T00:00:00Z",
+     "title": {
+      "zh": "以太坊Glamsterdam升级定于12月15日上线Hoodi测试网",
+      "en": "Ethereum's Glamsterdam Upgrade Set for Hoodi Testnet on December 15"
+     },
+     "summary": {
+      "zh": "以太坊基金会确认，Glamsterdam升级将于12月15日19:12 UTC在Hoodi测试网激活，此前该升级已于10月6日在Sepolia测试网完成部署。升级包含提议者-构建者分离（ePBS）和区块级访问列表（BALs）等扩容改进，以及颇具争议的EIP-8037 gas定价调整，主网日期尚未确定，最早可能在2027年1月中旬。",
+      "en": "The Ethereum Foundation confirmed the Glamsterdam upgrade will activate on the Hoodi testnet on December 15 at 19:12 UTC, after deploying on Sepolia on October 6. The upgrade brings enshrined proposer-builder separation (ePBS), block-level access lists (BALs) and the contested EIP-8037 gas repricing, with no mainnet date set yet and mid-January 2027 the earliest possible window."
+     },
+     "sources": [
+      {
+       "name": "Ethereum Foundation Blog",
+       "url": "https://blog.ethereum.org/2026/12/01/glamsterdam-hoodi-reschedule"
+      },
+      {
+       "name": "FXStreet",
+       "url": "https://www.fxstreet.com/cryptocurrencies/news/ethereum-devs-set-glamsterdams-hoodi-rollout-for-mid-december-after-delays-202611270511"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-12-05",
    "items": [
     {
@@ -2686,219 +2921,7 @@
      ]
     }
    ]
-  },
-  {
-   "date": "2026-11-22",
-   "items": [
-    {
-     "category": "bitcoin",
-     "id": "20261122-01",
-     "time": "2026-11-21T17:51:00Z",
-     "title": {
-      "en": "Bitcoin bounces 9% from two-year low to retake $60,000",
-      "zh": "比特币自两年低点反弹9%，重回60,000美元"
-     },
-     "summary": {
-      "en": "Bitcoin climbed back above $60,000 on November 21, recovering more than 9% from an intraday low of $55,130, its weakest level since September 2024. The sell-off wiped out about $1.8 billion in leveraged crypto positions over 24 hours, about $1.3 billion of it long bets, according to CoinGlass data. Trading firm QCP Capital said a lasting recovery will likely need stabilising technology stocks, calmer rates and returning institutional flows.",
-      "zh": "11月21日，比特币（Bitcoin）自盘中低点55,130美元反弹逾9%，重回60,000美元上方，该低点为2024年9月以来最低。过去24小时内约18亿美元杠杆仓位被清算（Liquidation），其中约13亿美元为多头仓位（CoinGlass数据）。交易公司QCP Capital表示，持续反弹可能需要科技股企稳、利率波动缓和以及机构资金回流。"
-     },
-     "sources": [
-      {
-       "name": "CoinDesk",
-       "url": "https://www.coindesk.com/markets/2026/11/21/bitcoin-bounces-9-from-two-year-low-to-retake-usd60-000-as-traders-eye-monday-s-stock-open"
-      },
-      {
-       "name": "Channel News Asia",
-       "url": "https://www.channelnewsasia.com/business/bitcoin-rises-after-falling-two-year-low-6571321"
-      }
-     ]
-    },
-    {
-     "category": "tech",
-     "id": "20261122-02",
-     "time": "2026-11-21T16:41:00Z",
-     "title": {
-      "en": "Chainflip's FLIP tanks over 30% after suspected $4.86 million vault drain",
-      "zh": "Chainflip疑似遭攻击损失486万美元，FLIP代币暴跌逾30%"
-     },
-     "summary": {
-      "en": "Cross-chain protocol Chainflip halted deposits, withdrawals, swaps and quotes on November 21 after about $4.86 million in ether and stablecoins left its Ethereum vault in a single transaction. The withdrawal carried a valid signature, pointing to a possible compromise of the aggregate key its validators use to approve payouts, and nearly all the funds were sent to mixer Tornado Cash within nine minutes. FLIP fell about 34% and the protocol said it was investigating while in full safe mode.",
-      "zh": "11月21日，跨链协议Chainflip在约486万美元的以太币（Ether）与稳定币（Stablecoin）通过一笔交易流出其以太坊金库（Vault）后，暂停了存款、取款、兑换与报价。该笔提款带有有效签名，疑似验证者用于批准金库支出的聚合密钥遭到泄露，近全部资金在九分钟内被转入混币器Tornado Cash。FLIP代币下跌约34%，协议方表示正在调查并已进入全面安全模式（Safe Mode）。"
-     },
-     "sources": [
-      {
-       "name": "CoinDesk",
-       "url": "https://www.coindesk.com/business/2026/11/21/cross-chain-protocol-chainflip-s-flip-tanks-30-after-suspected-usd4-86-million-vault-drain"
-      },
-      {
-       "name": "The Block",
-       "url": "https://www.theblock.co/news/defi/2026-11-21-chainflips-flip-drops-34-after-attacker-drains-4-86-million-from-vault-with-suspected-key-compromise-444804"
-      }
-     ]
-    },
-    {
-     "category": "solana",
-     "id": "20261122-03",
-     "time": "2026-11-21T12:13:09Z",
-     "title": {
-      "en": "Solana falls more than 75% from peak as spot SOL ETFs record $5.9 million in outflows",
-      "zh": "Solana较历史高点跌逾75%，现货SOL ETF单日净流出590万美元"
-     },
-     "summary": {
-      "en": "Solana dropped to about $64.83 on November 21, nearly 78% below its January 2025 all-time high of about $293.31, and down roughly 30% in November. U.S. spot Solana ETFs recorded $5.9 million in net outflows on November 20, led by Bitwise's BSOL at $4.7 million, extending a 30-day net withdrawal of $122.7 million, according to Farside Investors and CoinPerps data. The slide came despite the Alpenglow upgrade in October, which cut transaction finality to about 150 milliseconds.",
-      "zh": "11月21日，Solana跌至约64.83美元，较2025年1月约293.31美元的历史高点（All-Time High）下跌近78%，11月累计跌幅约30%。美国现货Solana ETF（Spot ETF）11月20日净流出590万美元，其中Bitwise的BSOL占470万美元，过去30天累计净流出1.227亿美元（Farside Investors与CoinPerps数据）。尽管10月完成的Alpenglow升级将交易最终确认时间缩短至约150毫秒，价格仍未止跌。"
-     },
-     "sources": [
-      {
-       "name": "KuCoin News",
-       "url": "https://www.kucoin.com/news/flash/solana-price-falls-75-from-peak-as-etfs-record-5-9m-in-withdrawals"
-      },
-      {
-       "name": "CryptoCompass",
-       "url": "https://cryptocompass.com/articles/solana-price-at-72-55-solana-etfs-shed-122-7-million-in-30-days"
-      }
-     ]
-    },
-    {
-     "category": "tech",
-     "id": "20261122-04",
-     "time": "2026-11-21T06:16:00Z",
-     "title": {
-      "en": "Bitcoin Core fixes medium-severity node-stall bug found by Block's AI scanner",
-      "zh": "比特币核心修复中危节点停滞漏洞，该漏洞由Block的人工智能扫描工具发现"
-     },
-     "summary": {
-      "en": "Bitcoin Core disclosed CVE-2026-117348 on November 20, a medium-severity flaw that let an attacker stall a node for over a dozen seconds by repeating one orphan transaction identifier 50,000 times in a single announcement. The bug was found by an automated AI scan through Project Loupe at Spiral, Block's open-source unit, and fixed in versions 30.5 and 31.3, with version 32.1 already containing the fix. The retired 29.x branch will not receive a patch.",
-      "zh": "比特币核心（Bitcoin Core）11月20日披露编号CVE-2026-117348的中危漏洞：攻击者可通过在单次公告中重复同一孤块交易（Orphan Transaction）标识符50,000次，使节点停滞十余秒。该漏洞由Block旗下开源部门Spiral的Project Loupe人工智能自动扫描发现，已在30.5与31.3版本中修复，32.1版本已包含该修复。已停止维护的29.x分支将不再获得补丁。"
-     },
-     "sources": [
-      {
-       "name": "CoinDesk",
-       "url": "https://www.coindesk.com/markets/2026/11/21/bitcoin-nodes-could-be-stalled-by-repeating-one-id-50-000-times-ai-found-the-bug"
-      },
-      {
-       "name": "Bitcoin Core",
-       "url": "https://bitcoincore.org/en/2026/11/20/disclose-orphan-inv-stall/"
-      }
-     ]
-    },
-    {
-     "category": "market",
-     "id": "20261122-05",
-     "time": "2026-11-21T05:59:00Z",
-     "title": {
-      "en": "XRP falls to about $0.87, its lowest since November 2024, as ETF assets slip below $1 billion",
-      "zh": "XRP跌至约0.87美元，创2024年11月以来新低，ETF资产跌破10亿美元"
-     },
-     "summary": {
-      "en": "XRP fell about 9% in 24 hours to around $0.87 on November 21, its lowest price since November 2024, as a broad crypto sell-off hit large-cap tokens. About $18 million in XRP futures positions were liquidated, roughly 94% of them long bets, according to CoinGlass. U.S. spot XRP ETFs recorded about $4.97 million in net outflows on Friday, taking their combined net assets to about $990 million, below the $1 billion mark.",
-      "zh": "11月21日，XRP在24小时内下跌约9%至0.87美元左右，为2024年11月以来最低，加密货币整体抛售波及大市值代币。约1,800万美元XRP期货仓位被清算（Liquidation），其中约94%为多头仓位（CoinGlass数据）。美国现货XRP ETF（Spot ETF）周五净流出约497万美元，五只基金合计净资产降至约9.9亿美元，跌破10亿美元关口。"
-     },
-     "sources": [
-      {
-       "name": "CoinDesk",
-       "url": "https://www.coindesk.com/markets/2026/11/21/xrp-falls-10-as-long-bets-unwind-and-etf-assets-slip-below-usd1-billion"
-      },
-      {
-       "name": "Bitcoin.com News",
-       "url": "https://news.bitcoin.com/crypto-news/xrp-price-below-90-cents-xrp-etfs-worst-month/"
-      }
-     ]
-    },
-    {
-     "category": "tech",
-     "id": "20261122-06",
-     "time": "2026-11-21T00:15:37Z",
-     "title": {
-      "en": "Binance hackers move $860 million in ether as bitcoin laundering surges, Elliptic says",
-      "zh": "Elliptic称币安黑客转移8.6亿美元以太币，比特币洗钱活动激增"
-     },
-     "summary": {
-      "en": "Hackers linked to North Korea moved about $860 million in ether stolen from Binance between November 17 and 20, emptying five of the nine largest ether wallets tied to the October theft, according to blockchain analytics firm Elliptic. About $70 million was swapped into bitcoin through THORChain, and at least 2,310 BTC, worth about $149 million, has entered coinjoin mixing since November began, with roughly 90% of that in the past four days. Elliptic said about $2.35 billion remains in hacker-linked wallets while $2.85 billion has been frozen or seized.",
-      "zh": "区块链分析公司Elliptic表示，与朝鲜有关的黑客在11月17日至20日转移了约8.6亿美元从币安盗取的以太币，清空了与10月盗窃案有关的九个最大以太币钱包中的五个。约7,000万美元通过THORChain兑换为比特币，11月以来至少2,310枚比特币（约1.49亿美元）进入混币（Coinjoin）交易，其中约90%发生在过去四天。Elliptic称约23.5亿美元仍在黑客关联钱包中，另有28.5亿美元已被冻结或扣押。"
-     },
-     "sources": [
-      {
-       "name": "Bitcoin.com News",
-       "url": "https://news.bitcoin.com/security/binance-hackers-move-860-million-ether-bitcoin-laundering-surges/"
-      },
-      {
-       "name": "The Block",
-       "url": "https://www.theblock.co/news/markets/2026-11-20-binance-hack-laundering-ramps-up-149-million-bitcoin-mixed-coinjoins-elliptic-444758"
-      }
-     ]
-    },
-    {
-     "category": "regulation",
-     "id": "20261122-07",
-     "time": "2026-11-20T22:02:00Z",
-     "title": {
-      "en": "OCC gives Payoneer preliminary approval for stablecoin national trust bank",
-      "zh": "美国货币监理署初步批准Payoneer设立稳定币国家信托银行"
-     },
-     "summary": {
-      "en": "The U.S. Office of the Comptroller of the Currency granted Payoneer preliminary conditional approval on November 20 to form PAYO Digital Bank, a national trust bank for stablecoin issuance, custody and cross-border payments. Once it receives final approval, Payoneer plans to issue PAYO-USD, a fully reserved, GENIUS Act-compliant stablecoin that will circulate only inside its platform and will not be listed on exchanges. The bank must hold at least $8 million in Tier 1 capital, and the OCC noted it has recently approved similar trust-bank charters for BitGo, Paxos, Bridge and World Liberty.",
-      "zh": "美国货币监理署（OCC）11月20日给予Payoneer初步有条件批准，允许其设立PAYO Digital Bank，一家从事稳定币发行、托管与跨境支付的国家信托银行。获得最终批准后，Payoneer计划发行全额储备、符合《GENIUS法案》的稳定币PAYO-USD，该币仅在其平台内流通，不在交易所上市。该银行须持有至少800万美元一级资本（Tier 1 Capital），OCC同时指出近期已批准BitGo、Paxos、Bridge及World Liberty等类似信托银行牌照。"
-     },
-     "sources": [
-      {
-       "name": "OCC",
-       "url": "https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/cd1395.pdf"
-      },
-      {
-       "name": "PR Newswire",
-       "url": "https://www.prnewswire.com/news-releases/payoneer-receives-occ-conditional-approval-to-form-stablecoin-national-trust-bank-302947358.html"
-      }
-     ]
-    },
-    {
-     "category": "ethereum",
-     "id": "20261122-08",
-     "time": "2026-11-20T16:02:35Z",
-     "title": {
-      "en": "Spot ether ETFs log $131.2 million in outflows as redemption streak hits four sessions",
-      "zh": "现货以太币ETF单日净流出1.312亿美元，赎回潮延续至第四个交易日"
-     },
-     "summary": {
-      "en": "U.S. spot ether ETFs recorded $131.2 million in net outflows on November 19, their fourth straight session of redemptions, with BlackRock's ETHA accounting for $124.2 million, nearly 95% of the day's total. Month-to-date outflows reached about $972.6 million, close to a billion-dollar monthly drain, while ether fell to around $1,735 and tested support near $1,700. The funds have lost $208.5 million over the four sessions from November 16 to 19, according to Farside Investors data.",
-      "zh": "美国现货以太币ETF（Spot ETF）11月19日净流出1.312亿美元，为连续第四个交易日赎回，其中贝莱德ETHA占1.242亿美元，接近当日总量的95%。11月累计净流出约9.726亿美元，接近10亿美元月度关口，以太币跌至约1,735美元并测试1,700美元附近支撑。11月16日至19日四个交易日合计净流出2.085亿美元（Farside Investors数据）。"
-     },
-     "sources": [
-      {
-       "name": "Crypto Briefing",
-       "url": "https://cryptobriefing.com/spot-ethereum-etfs-outflows-four-sessions/"
-      },
-      {
-       "name": "crypto.news",
-       "url": "https://crypto.news/ethereum-price-1700-etf-outflows-nov-20/"
-      }
-     ]
-    },
-    {
-     "category": "regulation",
-     "id": "20261122-09",
-     "time": "2026-11-19T15:20:38Z",
-     "title": {
-      "en": "Binance wins $6.5 billion worldwide freezing order against hackers behind record theft",
-      "zh": "币安获得65亿美元全球冻结令，追讨创纪录盗窃案赃款"
-     },
-     "summary": {
-      "en": "An Abu Dhabi court handed Binance a worldwide freezing order covering $6.5 billion, barring the hackers behind October's record theft from moving the proceeds. The order covers 18 firms that have already frozen stolen assets, and the court will consider on December 1 whether they must hand those assets over. Binance said it has already replaced the stolen assets with its own funds, while third parties have frozen or intercepted about $2.85 billion.",
-      "zh": "阿布扎比法院向币安发出覆盖65亿美元的全球冻结令，禁止10月创纪录盗窃案的黑客转移赃款。该命令涉及18家已冻结被盗资产的公司，法院将于12月1日审议这些公司是否须移交资产。币安表示已用自有资金补足被盗资产，第三方已冻结或截获约28.5亿美元赃款。"
-     },
-     "sources": [
-      {
-       "name": "CoinDesk",
-       "url": "https://www.coindesk.com/business/2026/11/19/binance-wins-usd6-5-billion-feezing-order-against-hackers-behind-crypto-s-largest-theft"
-      },
-      {
-       "name": "The Block",
-       "url": "https://www.theblock.co/news/business/2026-11-18-binance-freezing-court-order-adgm-crypto-october-hack-443491"
-      }
-     ]
-    }
-   ]
   }
  ],
- "updated": "2026-12-05"
+ "updated": "2026-12-06"
 }
