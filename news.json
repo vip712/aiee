@@ -1,6 +1,287 @@
 {
  "days": [
   {
+   "date": "2026-12-07",
+   "items": [
+    {
+     "id": "20261207-market-01",
+     "category": "market",
+     "time": "2026-12-06T20:15:00Z",
+     "title": {
+      "zh": "比特币周日反弹至46,400美元上方，但全市场仍创年内最差一周",
+      "en": "Bitcoin Rebounds Above $46,400 on Sunday but Crypto Market Logs Worst Week of 2026"
+     },
+     "summary": {
+      "zh": "比特币周日从42,500美元反弹近10%，一度突破47,000美元后站稳46,400美元上方，终结了由量子密码担忧引发的恐慌抛售。不过全市场总市值一周仍下跌约20%，为2026年最差一周，比特币市值跌破1万亿美元，较11月29日均值下跌超过22%。渣打银行（Standard Chartered）同日将比特币年底目标价从10万美元下调至6万美元。",
+      "en": "Bitcoin rebounded nearly 10% on Sunday from $42,500 to above $46,400, briefly topping $47,000, as developer progress on quantum-safe upgrades calmed the panic selling sparked by cryptography warnings. The total crypto market capitalization still fell about 20% on the week, its worst of 2026, with Bitcoin down more than 22% from its November 29 average and its market value below $1 trillion. Standard Chartered cut its year-end Bitcoin target to $60,000 from $100,000 on the same day."
+     },
+     "sources": [
+      {
+       "name": "Bitcoin.com News",
+       "url": "https://news.bitcoin.com/market-updates/crypto-market-sheds-20-in-a-week-despite-bitcoins-sunday-rebound/"
+      },
+      {
+       "name": "Kaupr",
+       "url": "https://www.kaupr.io/en/news/bitcoin-finally-found-firmer-footing"
+      }
+     ]
+    },
+    {
+     "id": "20261207-market-02",
+     "category": "market",
+     "time": "2026-12-06T16:31:00Z",
+     "title": {
+      "zh": "比特币恐慌指数BVIV创历史新高，超过FTX崩盘时期峰值",
+      "en": "Bitcoin Fear Gauge BVIV Hits All-Time High, Topping Its FTX-Collapse Peak"
+     },
+     "summary": {
+      "zh": "比特币波动率指数BVIV（Bitcoin VIX）周六飙升至146.56%的历史新高，超过2022年11月FTX崩盘时112%的前纪录，显示期权市场对未来30天价格波动的预期达到空前水平。该指数由Volmex Labs编制，本周初仅为58%左右，随后回落至95%附近，但仍远高于43%的200日均值。Glassnode指出，比特币看跌保护的成本已达到FTX崩盘以来最高水平。",
+      "en": "The Bitcoin volatility index BVIV surged to a record 146.56% on Saturday, topping its previous peak of 112% set during the FTX collapse in November 2022, as options traders priced in the largest expected 30-day move in the gauge's history. BVIV, published by Volmex Labs, had stood near 58% at the start of the week and later eased to around 95%, still far above its 200-day average of 43%. Glassnode said downside protection on Bitcoin now costs the most since the FTX collapse."
+     },
+     "sources": [
+      {
+       "name": "CoinDesk",
+       "url": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week"
+      },
+      {
+       "name": "crypto.ro",
+       "url": "https://crypto.ro/en/news/bitcoin-volatility-index-bviv-all-time-high-above-ftx-peak/"
+      }
+     ]
+    },
+    {
+     "id": "20261207-bitcoin-01",
+     "category": "bitcoin",
+     "time": "2026-12-06T01:33:56Z",
+     "title": {
+      "zh": "比特币跌至40,833美元，创2024年1月以来新低",
+      "en": "Bitcoin Falls to $40,833, Lowest Since January 2024"
+     },
+     "summary": {
+      "zh": "比特币周六在币安（Binance）一度跌至40,833美元，为2024年1月以来最低，较10月创下的126,200美元纪录高点下跌约66%。链上数据显示，持有者周五单日实现亏损50亿美元，创历史纪录；美国现货比特币ETF（Spot Bitcoin ETF）在截至12月4日的13个交易日内累计净流出52.4亿美元。14日相对强弱指数（RSI）跌至12.6，为2018年11月以来最低，50日均线也跌破200日均线，形成死亡交叉（Death Cross）。",
+      "en": "Bitcoin fell to $40,833 on Binance on Saturday, its lowest since January 2024 and about 66% below its October record of $126,200. Holders realized a record $5 billion in losses on Friday, according to Glassnode, while U.S. spot Bitcoin ETFs lost a net $5.24 billion over the 13 trading sessions through December 4, Farside Investors data show. The 14-day RSI fell to 12.6, its lowest since November 2018, and the 50-day moving average crossed below the 200-day average."
+     },
+     "sources": [
+      {
+       "name": "CryptoNews",
+       "url": "https://cryptonews.com/exclusives/bitcoin-falls-40833-lowest-since-january-2024/"
+      },
+      {
+       "name": "FinanceFeeds",
+       "url": "https://financefeeds.com/bitcoin-price-43728-sunday-down-26-percent-week-quantum-fears-bull-50000-bear-40833/"
+      }
+     ]
+    },
+    {
+     "id": "20261207-bitcoin-02",
+     "category": "bitcoin",
+     "time": "2026-12-05T16:24:53Z",
+     "title": {
+      "zh": "超1,200个沉睡七年以上的比特币钱包转移约2.8万枚BTC",
+      "en": "More Than 1,200 Dormant Bitcoin Wallets Move About 28,000 BTC"
+     },
+     "summary": {
+      "zh": "Kairos Research为彭博社（Bloomberg）编制的数据显示，周四至周六上午，超过1,200个至少七年未动用的钱包转移了近2.8万枚比特币，价值约12亿美元，其中约9,000枚自所谓“中本聪时代”以来从未移动过。周五为单日最高峰，570个沉睡钱包转移了14,383枚比特币，12月迄今的转移量已接近11月全月的两倍。Kairos指出，转移不一定意味着抛售，新地址虽然隐藏了公钥，但其密码学本身并非抗量子（Quantum-Proof）。",
+      "en": "More than 1,200 wallets inactive for at least seven years transferred nearly 28,000 Bitcoin worth about $1.2 billion from Thursday through Saturday morning, according to data Kairos Research compiled for Bloomberg. Friday was the busiest day, with 570 dormant wallets moving 14,383 Bitcoin, and December's activity so far is nearly double November's total. About 9,000 of the coins had not moved since the Satoshi era; Kairos noted the transfers do not necessarily indicate sales and that the new addresses are not quantum-proof."
+     },
+     "sources": [
+      {
+       "name": "Briefs.co",
+       "url": "https://www.briefs.co/news/dormant-bitcoin-wake-up-reignites-security-fears-as-price-sl/"
+      },
+      {
+       "name": "KuCoin",
+       "url": "https://www.kucoin.com/news/flash/old-bitcoin-wallets-transfer-1-2-billion-amid-rising-security-fears"
+      }
+     ]
+    },
+    {
+     "id": "20261207-regulation-02",
+     "category": "regulation",
+     "time": "2026-12-05T16:10:48Z",
+     "title": {
+      "zh": "伊朗央行限制八家加密货币交易所的法币提现，里亚尔跌破300万兑1美元",
+      "en": "Iran Restricts Bank Withdrawals at Eight Crypto Exchanges as Rial Slides Past 3 Million per Dollar"
+     },
+     "summary": {
+      "zh": "伊朗央行下令八家加密货币交易所自周六起暂停三天在线法币提现，至12月8日中午，理由是违反监管规定，但未点名交易所或说明具体违规行为。当地媒体点名的平台包括AbanTether、Exonix、BitBarg等。此举正值里亚尔跌破300万兑1美元、年通胀率达74.5%之际，可能加大伊朗民众将美元挂钩稳定币（Stablecoin）兑换回法币的难度。",
+      "en": "Iran's central bank ordered eight cryptocurrency exchanges to suspend online bank withdrawals for three days starting Saturday, until noon on December 8, citing regulatory violations without naming the platforms or detailing the offenses. Local media named AbanTether, Exonix, BitBarg, ArzPlus, Ramzinex, Nipoto, Affex and Iran Exchange. The move comes as the rial has weakened past 3 million per dollar and annual inflation stands at 74.5%, potentially making it harder for Iranians to cash out dollar-pegged stablecoins."
+     },
+     "sources": [
+      {
+       "name": "CoinDesk",
+       "url": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar"
+      },
+      {
+       "name": "ETHNews",
+       "url": "https://ethnews.com/irans-crypto-withdrawal-freeze-exposes-a-dollar-liquidity-gap/"
+      }
+     ]
+    },
+    {
+     "id": "20261207-regulation-03",
+     "category": "regulation",
+     "time": "2026-12-05T14:28:51Z",
+     "title": {
+      "zh": "FinCEN将MEXC转账禁令推迟30天至2027年1月9日",
+      "en": "FinCEN Delays MEXC Transfer Ban by 30 Days to January 9, 2027"
+     },
+     "summary": {
+      "zh": "美国金融犯罪执法网络（FinCEN）将针对加密货币交易所MEXC Global的转账限制令生效日推迟30天，从12月10日延至2027年1月9日，其余条款不变。FinCEN于11月6日将MEXC列为“主要洗钱担忧”机构，指控其在2021年5月至2026年5月期间促成了至少160亿美元的非法交易，其中近15亿美元与俄罗斯制裁规避有关。MEXC表示将继续与FinCEN沟通，并计划公开其制裁合规控制措施与储备证明（Proof of Reserves）。",
+      "en": "The U.S. Financial Crimes Enforcement Network (FinCEN) delayed by 30 days an order barring U.S. financial institutions from processing certain transfers involving crypto exchange MEXC Global, moving the effective date from December 10 to January 9, 2027, with all other terms unchanged. FinCEN designated MEXC a \"primary money laundering concern\" on November 6, alleging it facilitated at least $16 billion in illicit transactions between May 2021 and May 2026, including nearly $1.5 billion tied to Russian sanctions evasion. MEXC said it will keep working with FinCEN and plans to publish its sanctions controls and proof of reserves."
+     },
+     "sources": [
+      {
+       "name": "CoinDesk",
+       "url": "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns"
+      },
+      {
+       "name": "ForkLog",
+       "url": "https://forklog.com/en/fincen-delays-ban-on-mexc-transactions-by-30-days/"
+      }
+     ]
+    },
+    {
+     "id": "20261207-tech-01",
+     "category": "tech",
+     "time": "2026-12-05T14:01:04Z",
+     "title": {
+      "zh": "各大公链加速后量子迁移，比特币开发者承诺2027年1月底前起草提案",
+      "en": "Major Chains Accelerate Post-Quantum Plans as Bitcoin Developers Commit to Draft Proposals by End of January 2027"
+     },
+     "summary": {
+      "zh": "在美国国家安全局（NSA）敦促加速迁移至后量子密码学（Post-Quantum Cryptography）后，各大区块链纷纷收紧时间表：九位比特币核心开发者承诺在2027年1月底前起草抗量子交易提案；以太坊基金会将全面后量子安全的目标从2029年12月提前至2027年底前；Ripple也在重新评估XRP Ledger原定的2028年路线图。BNB Chain提出了四阶段迁移方案BEP-713，Polygon已在其开发网络上激活了两种后量子签名方案的验证功能。",
+      "en": "Blockchains are tightening their post-quantum timelines after the NSA urged a faster migration to post-quantum cryptography: nine Bitcoin developers committed to draft proposals for quantum-resistant transactions by the end of January 2027, and the Ethereum Foundation pulled its comprehensive post-quantum target forward from December 2029 to before the end of 2027. Ripple is reconsidering the XRP Ledger's 2028 roadmap, and BNB Chain introduced a four-phase migration proposal, BEP-713. No public attack on Bitcoin's or any other major chain's cryptography has been demonstrated."
+     },
+     "sources": [
+      {
+       "name": "Decrypt",
+       "url": "https://decrypt.co/384554/from-bitcoin-to-zcash-how-crypto-projects-are-moving-to-go-quantum-safe"
+      },
+      {
+       "name": "TEX Labs",
+       "url": "https://texlabs.org/blog/quantum-computing-and-crypto-what-changed-in-2026"
+      }
+     ]
+    },
+    {
+     "id": "20261207-ethereum-02",
+     "category": "ethereum",
+     "time": "2026-12-04T19:15:00Z",
+     "title": {
+      "zh": "Vitalik称以太坊隐私抗量子化需更久，EIP-8288可将验证成本降至约4,000 gas",
+      "en": "Buterin Says Ethereum Privacy Will Take Longer to Go Quantum-Safe; EIP-8288 Would Cut Verification to About 4,000 Gas"
+     },
+     "summary": {
+      "zh": "以太坊联合创始人Vitalik Buterin表示，隐私工具的抗量子化将耗时更久，因为抗量子证明的链上验证成本极高：一个抗量子STARK约需800万 gas，而一次ECDSA签名仅需4,160 gas。他与Thomas Coratger起草的EIP-8288提议将证明批量聚合至链下验证，可把验证成本降至25,000 gas以下，最终约4,000 gas。与此同时，以太坊第二个后量子开发网（pq-devnet-2）定于12月8日启动，验证者规模从1万个扩大至65,536个。",
+      "en": "Ethereum co-founder Vitalik Buterin said privacy tools will take longer to go quantum-safe because quantum-safe proofs are far costlier to verify: a quantum-safe STARK costs about 8 million gas, against 4,160 gas for an ECDSA signature. EIP-8288, drafted by Buterin and Thomas Coratger, would batch proofs offchain and cut verification to below 25,000 gas, ultimately about 4,000 gas. Ethereum's second post-quantum devnet, pq-devnet-2, is targeted to launch December 8 with 65,536 validators, up from 10,000 in the first."
+     },
+     "sources": [
+      {
+       "name": "CoinMarketCap",
+       "url": "https://coinmarketcap.com/academy/article/vitalik-buterin-privacy-quantum-safe-eip-8288"
+      },
+      {
+       "name": "Coin360",
+       "url": "https://coin360.com/news/ethereum-quantum-safe-devnet-eip-8288"
+      }
+     ]
+    },
+    {
+     "id": "20261207-solana-01",
+     "category": "solana",
+     "time": "2026-12-04T15:22:51Z",
+     "title": {
+      "zh": "Project Harmonia纳入29只代币化基金，覆盖22家资管机构",
+      "en": "Project Harmonia Admits 29 Tokenized Funds From 22 Asset Managers"
+     },
+     "summary": {
+      "zh": "Allfunds Blockchain与Solana基金会合作的Project Harmonia于12月4日纳入了首批29只代币化基金，来自22家资产管理机构，包括富达国际（Fidelity International）、施罗德（Schroders）、道富（State Street）和富兰克林邓普顿（Franklin Templeton）。这些基金将接入Allfunds覆盖逾3,300家机构、管理1.9万亿欧元资产的分销网络，产品涵盖货币市场、固定收益、私募信贷和多资产策略。第二轮纳入计划于2027年第一季度启动。",
+      "en": "Project Harmonia, the joint initiative of Allfunds Blockchain and the Solana Foundation, admitted its first 29 tokenized funds from 22 asset managers on December 4, including Fidelity International, Schroders, State Street and Franklin Templeton. The funds gain access to Allfunds' distribution network of more than 3,300 institutions overseeing €1.9 trillion in assets, spanning money-market, fixed-income, private-credit and multi-asset strategies. A second admission round is planned for the first quarter of 2027."
+     },
+     "sources": [
+      {
+       "name": "Ledger Insights",
+       "url": "https://www.ledgerinsights.com/fidelity-schroders-state-street-among-22-managers-in-allfunds-solana-tokenized-fund-venture/"
+      },
+      {
+       "name": "Crypto Briefing",
+       "url": "https://cryptobriefing.com/solana-institutional-interest-tokenized-funds/"
+      }
+     ]
+    },
+    {
+     "id": "20261207-ethereum-01",
+     "category": "ethereum",
+     "time": "2026-12-03T19:51:00Z",
+     "title": {
+      "zh": "以太坊Glamsterdam升级主网目标定为2027年1月26日",
+      "en": "Ethereum Developers Target January 26, 2027 for Glamsterdam Mainnet"
+     },
+     "summary": {
+      "zh": "以太坊核心开发者在12月3日的全体核心开发者执行层会议（ACDE #250）上，将Glamsterdam升级的主网激活目标定为2027年1月26日（epoch 505600），前提是12月15日在Hoodi测试网的升级顺利进行。Glamsterdam的核心内容包括写入协议的提议者-构建者分离（ePBS，EIP-7732）和区块级访问列表（EIP-7928），以及 gas 计价规则的调整。截至12月3日，七个执行层客户端中已有六个发布了Hoodi版本，客户端的主网版本预计年底前推出。",
+      "en": "Ethereum's core developers set Tuesday, January 26, 2027 as the target for Glamsterdam's mainnet activation during the All Core Devs Execution call on December 3, conditional on a clean Hoodi testnet fork on December 15. The upgrade's headliners are enshrined proposer-builder separation (ePBS, EIP-7732) and block-level access lists (EIP-7928), plus revised gas pricing. Six of seven execution clients had Hoodi releases ready as of December 3, with mainnet-ready releases due before year-end."
+     },
+     "sources": [
+      {
+       "name": "Bankless",
+       "url": "https://www.bankless.com/read/news/ethereum-devs-pencil-in-jan-26th-for-glamsterdam-mainnet"
+      },
+      {
+       "name": "ad-hoc-news",
+       "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/ethereum-price-glamsterdam-scheduled-for-hoodi-testnet-on-december-15/70573251"
+      }
+     ]
+    },
+    {
+     "id": "20261207-regulation-01",
+     "category": "regulation",
+     "time": "2026-12-03T11:18:48Z",
+     "title": {
+      "zh": "韩国第四次推迟加密货币征税至2029年",
+      "en": "South Korea Delays Crypto Income Tax to 2029 in Fourth Postponement"
+     },
+     "summary": {
+      "zh": "韩国国会12月2日通过《所得税法》修正案，将原定2027年1月1日开征的加密货币收益税再次推迟两年至2029年1月1日，这是自2020年确立该税制以来的第四次推迟。新规允许投资者将2029年起产生的年度净亏损向后结转三年抵扣，2.5百万韩元（约1,900美元）的年度基本扣除额保持不变。不过，虚拟资产服务提供商的交易数据报送义务仍将从2027年1月1日起实施。",
+      "en": "South Korea's National Assembly passed an amendment to the Income Tax Act on December 2 delaying the planned 22% tax on crypto income by two years to January 1, 2029, the fourth postponement since the framework was established in 2020. A new rule lets investors carry forward annual net losses for three years once the levy begins, while the 2.5 million won (about $1,900) annual deduction stays unchanged. Reporting obligations for virtual asset service providers still take effect on January 1, 2027."
+     },
+     "sources": [
+      {
+       "name": "CoinDesk",
+       "url": "https://www.coindesk.com/business/2026/12/03/south-korea-delays-crypto-income-tax-for-fourth-time"
+      },
+      {
+       "name": "Cointelegraph",
+       "url": "https://cointelegraph.com/news/south-korean-parliament-passes-bill-delaying-crypto-tax-until-2029"
+      }
+     ]
+    },
+    {
+     "id": "20261207-solana-02",
+     "category": "solana",
+     "time": "2026-12-02T13:10:45Z",
+     "title": {
+      "zh": "Solana主网激活SIMD-0512，链上程序获得原生SHA-512哈希调用",
+      "en": "Solana Activates SIMD-0512 on Mainnet, Giving Programs a Native SHA-512 Syscall"
+     },
+     "summary": {
+      "zh": "Solana主网在epoch 1103（12月2日）激活了SIMD-0512，链上程序现可调用原生SHA-512哈希系统调用sol_sha512，无需再自带软件实现。结合已有的Curve25519系统调用，链上Ed25519签名验证的成本降至5,000计算单元（CU）以下，原型测试平均约3,809 CU。Anza表示，这是朝着将Ed25519预编译（Precompile）迁移为普通链上程序迈出的一步。",
+      "en": "Solana activated SIMD-0512 on mainnet at epoch 1103 on December 2, giving on-chain programs a native SHA-512 hash syscall, sol_sha512, so they no longer need their own software implementations. Combined with the existing Curve25519 syscalls, on-chain Ed25519 signature verification now runs under 5,000 compute units, averaging about 3,809 CU in prototype tests. Anza called it a step toward migrating the Ed25519 precompile into an ordinary on-chain program."
+     },
+     "sources": [
+      {
+       "name": "Solana Compass",
+       "url": "https://solanacompass.com/news/simd-0512-is-live-on-solana-mainnet-giving-programs-a-native-sha-512-syscall-from-epoch-1103"
+      },
+      {
+       "name": "KuCoin",
+       "url": "https://www.kucoin.com/news/flash/solana-activates-simd-0512-to-reduce-on-chain-signature-costs"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-12-06",
    "items": [
     {
@@ -2755,173 +3036,7 @@
      ]
     }
    ]
-  },
-  {
-   "date": "2026-11-23",
-   "items": [
-    {
-     "id": "20261123-01",
-     "category": "bitcoin",
-     "time": "2026-11-22T22:26:00Z",
-     "title": {
-      "zh": "比特币暴跌至55,130美元后反弹重返60,000美元，27亿美元杠杆仓位被清算",
-      "en": "Bitcoin plunges to $55,130 then rebounds above $60,000 as $2.7 billion in leverage is wiped out"
-     },
-     "summary": {
-      "zh": "比特币周六一度跌至约55,130美元，创2024年9月以来新低，随后反弹重返60,000美元上方，24小时内涨幅约9%。此次暴跌触发约27亿美元杠杆仓位清算（Liquidation），创历史第11大清算事件，其中约6.5亿美元在一小时内被平仓。分析认为，美联储加息预期、美国科技股抛售及现货ETF（Spot ETF）资金流出共同施压，而杠杆出清后市场短期抛压有所缓解。",
-      "en": "Bitcoin fell to about $55,130 on Saturday, its lowest since September 2024, before rebounding back above $60,000 for a roughly 9% intraday gain. The drop triggered about $2.7 billion in leveraged liquidations within 24 hours, the 11th-largest liquidation event on record, with roughly $650 million wiped out in a single hour. Rate-hike expectations, a sell-off in U.S. tech stocks and spot ETF outflows pressured the market, while the flush-out of leveraged longs eased near-term selling pressure."
-     },
-     "sources": [
-      {
-       "name": "Crypto.news",
-       "url": "https://crypto.news/bitcoin-price-crash-seven-market-pressures-altcoins/"
-      },
-      {
-       "name": "CryptoBriefing",
-       "url": "https://www.tradingview.com/news/cryptobriefing:ebfcc41b3094b:0-bitcoin-climbs-back-above-60k-after-leveraged-longs-get-flushed/"
-      }
-     ]
-    },
-    {
-     "id": "20261123-02",
-     "category": "market",
-     "time": "2026-11-22T18:15:00Z",
-     "title": {
-      "zh": "比特币ETF 11月净流出34.7亿美元，贝莱德IBIT创5.41亿美元单日流出纪录",
-      "en": "Bitcoin ETFs bleed $3.47 billion in November as IBIT posts record $541 million outflow"
-     },
-     "summary": {
-      "zh": "美国现货比特币ETF（Spot Bitcoin ETF）11月以来累计净流出约34.7亿美元，全月仅有两个交易日录得净流入。贝莱德IBIT于11月19日单日净流出5.41亿美元，创该基金成立以来最大单日流出纪录；当日全市场净流出5.822亿美元。比特币ETF累计净流入已从9月23日的571.8亿美元降至11月19日的535.1亿美元，机构需求持续疲软。",
-      "en": "U.S. spot Bitcoin ETFs have recorded about $3.47 billion in net outflows so far in November, with only two positive sessions all month. BlackRock's IBIT posted a record $541.1 million single-day outflow on November 19, when total daily redemptions reached $582.2 million. Cumulative net inflows into the funds have fallen from $57.18 billion on September 23 to $53.51 billion on November 19, reflecting persistently weak institutional demand."
-     },
-     "sources": [
-      {
-       "name": "CryptoPotato",
-       "url": "https://cryptopotato.com/bitcoin-and-ethereum-etf-outflows-stay-in-the-billions-for-another-week/"
-      },
-      {
-       "name": "The Block",
-       "url": "https://www.theblock.co/news/markets/2026-11-20-us-spot-bitcoin-etfs-see-582-million-in-daily-net-outflows-as-november-total-nears-3-5-billion-444217"
-      }
-     ]
-    },
-    {
-     "id": "20261123-03",
-     "category": "regulation",
-     "time": "2026-11-22T16:11:00Z",
-     "title": {
-      "zh": "俄罗斯合规加密货币交易规则生效，但尚无交易所获准开市",
-      "en": "Russia's regulated crypto trading rules take effect, but no exchange is cleared to trade yet"
-     },
-     "summary": {
-      "zh": "俄罗斯央行关于有组织加密货币交易的规定于11月22日生效，获批交易所可在央行核准其交易规则后开展比特币、以太坊及USDT交易。截至目前，央行尚未公开确认任何一家交易所获得核准，莫斯科交易所计划于12月1日启动试点。普通投资者每年通过每家中介购买加密货币的上限为30万卢布（约合3,600美元），且须通过知识测试。",
-      "en": "Russia's rules for organized cryptocurrency trading took effect on November 22, allowing approved exchanges to offer Bitcoin, Ether and USDT once the central bank signs off on their trading rulebooks. So far the Bank of Russia has not publicly confirmed a single approval, and Moscow Exchange is targeting a December 1 pilot. Ordinary investors face a purchase cap of 300,000 rubles (about $3,600) per intermediary per year and must pass a knowledge test."
-     },
-     "sources": [
-      {
-       "name": "Bitcoinist",
-       "url": "https://bitcoinist.com/russia-crypto-trading-is-now-legal-but-bitcoin-buyers-still-cant-place-an-order/"
-      },
-      {
-       "name": "CoinStats",
-       "url": "https://coinstats.app/news/20ae8bab9de80fb8bb26413168a9e3996fa977f25d70dc54fb3711f392377be9_Russian-exchanges-can-now-trade-crypto-but-the-market-isnt-ready/"
-      }
-     ]
-    },
-    {
-     "id": "20261123-04",
-     "category": "solana",
-     "time": "2026-11-22T15:00:00Z",
-     "title": {
-      "zh": "Solana反弹至70美元附近，现货SOL ETF结束连续六周资金流出",
-      "en": "Solana recovers toward $70 as spot SOL ETFs snap six-week outflow streak"
-     },
-     "summary": {
-      "zh": "SOL周末反弹至约70美元，24小时上涨约3%，但过去一个月仍下跌约33%。美国现货Solana ETF（Spot Solana ETF）当周录得约440万美元净流入，结束连续六周的资金流出，此前六周累计流出约1.974亿美元。Bitwise同期发布的估值模型预计，在乐观情形下SOL到2031年可达1,100美元。",
-      "en": "SOL recovered toward $70 over the weekend, up about 3% in 24 hours, though it remained down roughly 33% over the past month. U.S. spot Solana ETFs recorded about $4.4 million in net inflows for the week, ending six consecutive weeks of withdrawals that had totaled roughly $197.4 million. Bitwise's valuation model published in the same week projected SOL at $1,100 by 2031 in its bullish scenario."
-     },
-     "sources": [
-      {
-       "name": "Crypto.news",
-       "url": "https://crypto.news/solana-price-rebounds-70-etf-inflows-return/"
-      },
-      {
-       "name": "CoinCentral",
-       "url": "https://coincentral.com/solana-sol-price-recovers-toward-70-as-spot-etfs-snap-six-week-outflow-streak/"
-      }
-     ]
-    },
-    {
-     "id": "20261123-05",
-     "category": "ethereum",
-     "time": "2026-11-22T12:18:00Z",
-     "title": {
-      "zh": "以太坊自1,538美元低点反弹至1,680美元上方，空头回补助推反弹",
-      "en": "Ether rebounds above $1,680 from $1,538 low as short sellers fuel the bounce"
-     },
-     "summary": {
-      "zh": "以太坊周日反弹至约1,685美元，较周六1,538.60美元的低点回升逾10%，但仍受阻于1,712美元附近。24小时内约8,353万美元以太期货仓位被清算，其中空头（Short）占比约76%，空头回补成为反弹的重要推手。美国现货以太坊ETF（Spot Ether ETF）当周净流出2.217亿美元，连续第五个交易日录得资金流出。",
-      "en": "Ether rebounded to about $1,685 on Sunday, recovering more than 10% from Saturday's low of $1,538.60, but stalled near resistance at $1,712. About $83.53 million in Ether futures positions were liquidated in 24 hours, with short positions accounting for roughly 76%, making short covering a key driver of the bounce. U.S. spot Ether ETFs recorded $221.7 million in net outflows for the week, a fifth straight day of withdrawals."
-     },
-     "sources": [
-      {
-       "name": "Analytics Insight",
-       "url": "https://www.analyticsinsight.net/amp/story/news/ethereum-price-tests-support-near-usd-1650-after-five-days-of-ether-etf-outflows"
-      },
-      {
-       "name": "Coinpaper",
-       "url": "https://coinpaper.com/39216/ethereum-price-prediction-could-eth-crash-below-1-500-as-etf-selling-continues"
-      }
-     ]
-    },
-    {
-     "id": "20261123-06",
-     "category": "tech",
-     "time": "2026-11-20T19:37:00Z",
-     "title": {
-      "zh": "包装门罗币XMR1暴跌99%，疑似部署者密钥被盗致1,350万美元损失",
-      "en": "Wrapped Monero token XMR1 collapses 99% after suspected $13.5 million deployer-key hack"
-     },
-     "summary": {
-      "zh": "跨链服务Wagyu发行的包装门罗币XMR1上周五在约半小时内从约500美元暴跌至约1美元，跌幅超过99%。攻击者从XMR1部署者钱包转出520万枚代币，并向约388名买家出售约36.4万枚，套现约1,350万美元，随后将资金兑换为以太币。Wagyu创始人将事件归咎于冰岛托管商1984.hosting遭网络攻击导致部署者密钥泄露，并承诺个人赔偿受损用户；门罗币原生资产XMR未受影响。",
-      "en": "XMR1, the wrapped Monero token issued by cross-chain service Wagyu, collapsed more than 99% on Friday, falling from about $500 to around $1 in roughly half an hour. An attacker moved 5.2 million tokens out of the deployer wallet and sold about 364,000 of them to roughly 388 buyers for $13.5 million, then converted the proceeds into Ether. Wagyu's founder blamed a breach at Icelandic hosting provider 1984.hosting for exposing the deployer key and pledged personal refunds; native Monero (XMR) was unaffected."
-     },
-     "sources": [
-      {
-       "name": "Decrypt",
-       "url": "https://decrypt.co/383732/wrapped-monero-token-collapses-99-after-13-million-hack-blamed-on-web-host"
-      },
-      {
-       "name": "The Block",
-       "url": "https://www.theblock.co/news/defi/2026-11-20-wagyus-xmr1-wrapped-monero-plunges-99-after-13-million-hack-founder-promises-refunds-444747"
-      }
-     ]
-    },
-    {
-     "id": "20261123-07",
-     "category": "tech",
-     "time": "2026-11-19T15:24:00Z",
-     "title": {
-      "zh": "IOSCO警告称抗量子升级或使区块链吞吐量下降约90%",
-      "en": "IOSCO warns quantum-resistant upgrades could cut blockchain throughput by about 90%"
-     },
-     "summary": {
-      "zh": "国际证监会组织（IOSCO）在11月19日发布的报告中警告，为抵御量子计算攻击而升级区块链可能带来显著的性能、存储与治理成本。报告指出，抗量子签名比现有椭圆曲线签名大35至40倍；Solana一条抗量子测试网在替换签名方案后吞吐量下降约90%。报告称迁移可能耗时数年，呼吁金融机构立即开始准备，尽管目前尚无量子计算机能够破解现行加密技术。",
-      "en": "The International Organization of Securities Commissions (IOSCO) warned in a report published on November 19 that preparing blockchains for quantum attacks could impose significant performance, storage and governance costs. Post-quantum signatures are 35 to 40 times larger than current elliptic-curve signatures, and a quantum-resistant Solana testnet saw throughput fall about 90% after switching signature schemes. Migration could take years, the report said, urging financial firms to start preparing now even though no known quantum computer can yet break widely used cryptography."
-     },
-     "sources": [
-      {
-       "name": "Unchained",
-       "url": "https://unchainedcrypto.com/global-securities-regulators-tell-financial-firms-to-plan-for-a-surprise-quantum-zero-day/"
-      },
-      {
-       "name": "Crypto Economy",
-       "url": "https://crypto-economy.com/iosco-flags-costly-risks-of-preparing-blockchains-for-quantum-threats/"
-      }
-     ]
-    }
-   ]
   }
  ],
- "updated": "2026-12-06"
+ "updated": "2026-12-07"
 }
