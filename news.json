@@ -1,6 +1,287 @@
 {
   "days": [
     {
+      "date": "2026-12-11",
+      "items": [
+        {
+          "category": "ethereum",
+          "id": "20261211-ethereum-pq-orbit",
+          "sources": [
+            {
+              "name": "The Block",
+              "url": "https://www.theblock.co/news/ecosystems/2026-12-10-ethereum-shelves-non-critical-upgrades-race-quantum-safe-consensus-buterin-says-454252"
+            },
+            {
+              "name": "Vibe Math Lab",
+              "url": "https://vibemathlab.com/news/ethereum-pqai-consensus-fast-track-pq-orbit-ai-2026-12"
+            }
+          ],
+          "summary": {
+            "en": "Ethereum core developers agreed to remove non-critical EIPs from the Hegotá fork to fast-track post-quantum-safe consensus. The Orbit design has larger validators attest every block while smaller stakers are randomly selected, limiting quantum-resistant signature size, with a first-quarter 2027 target.",
+            "zh": "以太坊 (Ethereum) 核心开发者同意从 Hegotá 升级中移除非关键提案 (EIPs)，以加速转向抗量子共识 (Post-Quantum Consensus)。新方案 Orbit 让大额验证者 (Validators) 每块投票、小额质押者随机抽选，以控制哈希签名 (Hash-based Signatures) 的数据体积，目标为 2027 年第一季度。"
+          },
+          "time": "2026-12-10T18:41:19Z",
+          "title": {
+            "en": "Ethereum Core Developers Clear Hegotá to Fast-Track Quantum-Safe Consensus",
+            "zh": "以太坊核心开发者为抗量子共识腾出 Hegotá 升级空间"
+          }
+        },
+        {
+          "category": "market",
+          "id": "20261211-market-btc-below-48k-cpi",
+          "sources": [
+            {
+              "name": "Decrypt",
+              "url": "https://decrypt.co/384952/bitcoin-price-below-48000-sticky-us-inflation"
+            },
+            {
+              "name": "CoinDesk",
+              "url": "https://www.coindesk.com/markets/2026/12/10/bitcoin-falls-back-to-usd49-000-ahead-of-u-s-cpi-inflation-report"
+            }
+          ],
+          "summary": {
+            "en": "US November CPI rose 3.7% year over year with core inflation at 2.9%, matching forecasts but staying above the Fed's target. Bitcoin fell about 6.2% to roughly $47,660 and total crypto market capitalization shed about $67 billion to $1.72 trillion.",
+            "zh": "美国 11 月消费者物价指数 (CPI) 同比上涨 3.7%、核心 CPI 上涨 2.9%，符合预期但仍高于美联储目标。比特币 (Bitcoin) 下跌约 6.2% 至约 47,660 美元，加密市场总市值 (Market Capitalization) 缩水约 670 亿美元至 1.72 万亿美元。"
+          },
+          "time": "2026-12-10T17:06:00Z",
+          "title": {
+            "en": "Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Markets",
+            "zh": "美国通胀黏性未退，比特币跌破 4.8 万美元"
+          }
+        },
+        {
+          "category": "regulation",
+          "id": "20261211-regulation-fdic-genius",
+          "sources": [
+            {
+              "name": "FDIC",
+              "url": "https://www.fdic.gov/news/press-releases/2026/fdic-board-approves-final-rule-implementing-genius-act"
+            },
+            {
+              "name": "CoinDesk",
+              "url": "https://www.coindesk.com/policy/2026/12/10/u-s-fdic-s-approval-of-genius-act-rule-means-most-regulators-are-set-for-stablecoins"
+            }
+          ],
+          "summary": {
+            "en": "The FDIC approved its final GENIUS Act rule, letting supervised institutions issue payment stablecoins through subsidiaries under reserve, redemption and capital standards. Reserve deposits will not be insured to holders on a pass-through basis, and the rule takes effect January 18, 2027.",
+            "zh": "美国联邦存款保险公司 (FDIC) 通过实施 GENIUS 法案的最终规则，允许其监管机构通过子公司发行支付稳定币 (Payment Stablecoins)，并设定储备、赎回与资本标准。规则明确储备存款不向持币人提供穿透式存款保险 (Pass-Through Insurance)，2027 年 1 月 18 日生效。"
+          },
+          "time": "2026-12-10T16:25:10Z",
+          "title": {
+            "en": "FDIC Approves Final GENIUS Act Rule; Stablecoin Reserves Get No Pass-Through Insurance",
+            "zh": "FDIC 通过 GENIUS 法案最终规则，稳定币储备无穿透保险"
+          }
+        },
+        {
+          "category": "tech",
+          "id": "20261211-tech-nyse-clear-street",
+          "sources": [
+            {
+              "name": "CoinDesk",
+              "url": "https://www.coindesk.com/tokenization/2026/12/10/nyse-picks-clear-street-to-handle-tokenized-stock-trades-in-race-with-nasdaq"
+            },
+            {
+              "name": "The Block",
+              "url": "https://www.theblock.co/news/markets/2026-12-10-nyse-taps-clear-street-as-clearing-broker-on-upcoming-tokenized-stock-platform-avalanche-453180"
+            }
+          ],
+          "summary": {
+            "en": "The NYSE selected Clear Street as clearing broker for its tokenized equity ATS, covering clearing, settlement and custody. Pending regulatory approval, the venue plans to use an Avalanche-based settlement ledger for atomic settlement of tokenized shares against stablecoins.",
+            "zh": "纽约证券交易所 (NYSE) 选定 Clear Street 担任其代币化股票另类交易系统 (ATS) 的清算经纪商，负责清算、结算与托管。该平台仍待监管批准，计划用 Avalanche 结算账本 (Settlement Ledger) 实现代币化股票与稳定币的原子结算 (Atomic Settlement)。"
+          },
+          "time": "2026-12-10T14:00:00Z",
+          "title": {
+            "en": "NYSE Picks Clear Street to Clear Tokenized Stock Trades on Avalanche",
+            "zh": "纽交所选定 Clear Street 为代币化股票平台清算商"
+          }
+        },
+        {
+          "category": "bitcoin",
+          "id": "20261211-bitcoin-dormant-568",
+          "sources": [
+            {
+              "name": "CoinDesk",
+              "url": "https://www.coindesk.com/markets/2026/12/10/dormant-bitcoin-address-moves-usd28-million-after-15-years"
+            },
+            {
+              "name": "Decrypt",
+              "url": "https://decrypt.co/384935/og-bitcoin-miner-wakes-after-15-years-to-move-27m-in-btc"
+            }
+          ],
+          "summary": {
+            "en": "A wallet tied to an early mining pool moved about 568 BTC, worth roughly $27 million to $28 million, after more than 15 years dormant, with no funds sent to an exchange. Analysts read the transfer as a custody and address-format upgrade against quantum-computing risk rather than a prelude to selling.",
+            "zh": "一个与早期矿池相关的钱包在沉睡逾 15 年后转移约 568 枚比特币 (BTC)，价值约 2,700 万至 2,800 万美元，资金未流入交易所。分析机构称此举更像为应对量子计算 (Quantum Computing) 风险而升级托管与地址格式，而非准备出售。"
+          },
+          "time": "2026-12-10T11:48:00Z",
+          "title": {
+            "en": "Dormant Early-Miner Wallet Moves 568 BTC After 15 Years",
+            "zh": "沉睡 15 年的早期矿工钱包转移 568 枚比特币"
+          }
+        },
+        {
+          "category": "solana",
+          "id": "20261211-solana-forward-loans",
+          "sources": [
+            {
+              "name": "Cryptopolitan",
+              "url": "https://www.cryptopolitan.com/forward-industries-borrows-to-refinance-debt/"
+            },
+            {
+              "name": "RootData",
+              "url": "https://www.rootdata.com/news/863227"
+            }
+          ],
+          "summary": {
+            "en": "Forward Industries, the largest listed Solana treasury firm, disclosed about $141.4 million in zero-interest loans from Galaxy Digital and FalconX secured by roughly 2.89 million SOL. The collar-structured loans carry no margin-call exposure, and $133.1 million repaid existing debt.",
+            "zh": "Solana 最大上市财库公司 Forward Industries 披露以约 288.7 万枚 SOL 为抵押，从 Galaxy Digital 与 FalconX 借入合计约 1.414 亿美元零息贷款 (Zero-Interest Loans)。贷款采用领口结构 (Collar) 且不触发追加保证金，其中 1.331 亿美元用于偿还既有债务。"
+          },
+          "time": "2026-12-10T11:30:00Z",
+          "title": {
+            "en": "Forward Industries Borrows $141.4M Against 2.89M SOL in Zero-Interest Loans",
+            "zh": "Forward Industries 以 289 万枚 SOL 抵押借入 1.414 亿美元零息贷款"
+          }
+        },
+        {
+          "category": "tech",
+          "id": "20261211-tech-83-firms-quantum",
+          "sources": [
+            {
+              "name": "CoinDesk",
+              "url": "https://www.coindesk.com/business/2026/12/10/coinbase-paypal-among-crypto-firms-pledging-to-publish-quantum-security-roadmaps"
+            },
+            {
+              "name": "Unchained",
+              "url": "https://unchainedcrypto.com/crypto-industry-letter-commits-83-groups-including-paypal-to-publish-post-quantum-plans/"
+            }
+          ],
+          "summary": {
+            "en": "The Blockchain Association and 83 organizations signed a joint letter pledging open research, building on NIST post-quantum cryptography standards, and public post-quantum roadmaps. The letter sets no deadline for the roadmaps and names no specific signature scheme.",
+            "zh": "区块链协会 (Blockchain Association) 与 83 家机构签署联合信，承诺支持开放研究、采用美国国家标准与技术研究院 (NIST) 的后量子密码标准，并公开各自的抗量子路线图 (Post-Quantum Roadmaps)。信件未设定路线图期限，也未指定具体签名方案。"
+          },
+          "time": "2026-12-10T10:56:00Z",
+          "title": {
+            "en": "Coinbase, PayPal and 81 Other Firms Pledge Post-Quantum Security Roadmaps",
+            "zh": "Coinbase、PayPal 等 83 家机构承诺发布抗量子安全路线图"
+          }
+        },
+        {
+          "category": "bitcoin",
+          "id": "20261211-bitcoin-upbit-cold-wallets",
+          "sources": [
+            {
+              "name": "The Block",
+              "url": "https://www.theblock.co/news/business/2026-12-10-upbit-moves-bitcoin-holdings-to-new-wallets-453197"
+            },
+            {
+              "name": "crypto.news",
+              "url": "https://crypto.news/upbit-bitcoin-cold-wallet-migration-quantum-security/"
+            }
+          ],
+          "summary": {
+            "en": "South Korean exchange Upbit completed an internal transfer of its bitcoin to new cold-wallet addresses, calling it a preemptive measure against changes in the cryptographic environment, with user balances and services unaffected. Upbit said over 99% of user assets by value sit in offline cold wallets and warned against fake quantum-upgrade scams.",
+            "zh": "韩国交易所 Upbit 完成比特币 (BTC) 向新冷钱包地址 (Cold Wallets) 的内部转移，称这是针对密码技术环境变化的预防措施，用户余额与服务不受影响。Upbit 表示其用户数字资产逾 99% 以价值计存放在与互联网隔离的冷钱包中，并警告提防冒充的“量子升级”诈骗。"
+          },
+          "time": "2026-12-10T10:51:39Z",
+          "title": {
+            "en": "Upbit Moves Bitcoin to New Cold Wallets Over Cryptographic Risks",
+            "zh": "Upbit 将比特币迁往新冷钱包，应对密码学风险"
+          }
+        },
+        {
+          "category": "regulation",
+          "id": "20261211-regulation-hong-kong-tax",
+          "sources": [
+            {
+              "name": "The Block",
+              "url": "https://www.theblock.co/news/regulation/2026-12-10-hong-kong-crypto-tax-break-bill-453183"
+            },
+            {
+              "name": "AInvest",
+              "url": "https://www.ainvest.com/news/hong-kongs-crypto-tax-break-pays-fund-managers-not-coin-holders-2612/"
+            }
+          ],
+          "summary": {
+            "en": "Hong Kong's Legislative Council passed a bill extending tax exemptions for eligible private funds and family offices to profits from qualifying crypto investments, retroactive to the tax year beginning April 1, 2025. The relief carries substance requirements, with at least HK$240 million under management for the family-office route.",
+            "zh": "香港立法会通过法案，将合资格私募基金 (Private Funds) 与家族办公室 (Family Offices) 的加密投资利润纳入现有税务豁免，追溯至 2025 年 4 月 1 日开始的税年。豁免附带实质经营要求，家族办公室路径需至少 2.4 亿港元资产管理规模。"
+          },
+          "time": "2026-12-10T09:37:13Z",
+          "title": {
+            "en": "Hong Kong Passes Crypto Tax Break for Private Funds and Family Offices",
+            "zh": "香港通过法案，私募基金与家族办公室加密利润纳入免税"
+          }
+        },
+        {
+          "category": "ethereum",
+          "id": "20261211-ethereum-etf-inflow",
+          "sources": [
+            {
+              "name": "MaxBit",
+              "url": "https://maxbit.cc/news/spot-ether-etfs-6-million-inflow-ends-outflow-streak"
+            },
+            {
+              "name": "COINOTAG",
+              "url": "https://en.coinotag.com/blackrock-etha-ethereum-etf-6-1m-inflow-ends-16-day-outflow-streak"
+            }
+          ],
+          "summary": {
+            "en": "US spot ether ETFs took in a net $6.1 million on December 9, their first inflow since November 4, ending 16 straight sessions of outflows. BlackRock's ETHA added $33.7 million, outweighing roughly $13.8 million of outflows each from ETHB and Fidelity's FETH.",
+            "zh": "美国现货以太币 ETF (Spot Ether ETFs) 12 月 9 日净流入 610 万美元，为 11 月 4 日以来首次净流入，结束连续 16 个交易日的资金流出。贝莱德 ETHA 净流入 3,370 万美元，抵消了 ETHB 与富达 FETH 各约 1,380 万美元的流出。"
+          },
+          "time": "2026-12-10T07:10:02Z",
+          "title": {
+            "en": "US Spot Ether ETFs Take In $6.1M, Ending 16-Session Outflow Run",
+            "zh": "美国现货以太币 ETF 净流入 610 万美元，结束 16 个交易日流出"
+          }
+        },
+        {
+          "category": "regulation",
+          "id": "20261211-regulation-digital-euro",
+          "sources": [
+            {
+              "name": "CoinDesk",
+              "url": "https://www.coindesk.com/policy/2026/12/10/eu-announces-digital-euro-deal-laying-groundwork-for-future-offline-payments"
+            },
+            {
+              "name": "PYMNTS",
+              "url": "https://www.pymnts.com/cbdc/2026/eu-lawmakers-back-digital-euro-and-mandate-cash-acceptance/"
+            }
+          ],
+          "summary": {
+            "en": "The European Council and Parliament reached a political agreement on a digital euro CBDC supporting online and offline payments, with a public pilot expected in 2027. The package also safeguards cash by requiring shops to accept euro notes and coins in principle, pending formal endorsement of the legal texts.",
+            "zh": "欧盟理事会与欧洲议会就数字欧元 (Digital Euro) 达成政治协议，该央行数字货币 (CBDC) 将支持线上与离线支付，公众试点预计 2027 年进行。协议同时保障现金地位，要求商家原则上接受欧元纸币与硬币，法律文本仍需正式批准。"
+          },
+          "time": "2026-12-10T06:15:00Z",
+          "title": {
+            "en": "EU Reaches Digital Euro Deal, Paving Way for 2027 Pilot",
+            "zh": "欧盟就数字欧元达成政治协议，2027 年试点"
+          }
+        },
+        {
+          "category": "solana",
+          "id": "20261211-solana-rent-cut",
+          "sources": [
+            {
+              "name": "crypto.news",
+              "url": "https://crypto.news/solana-cuts-account-storage-costs-by-63-as-third-rent-reduction-goes-live/"
+            },
+            {
+              "name": "Solana Compass",
+              "url": "https://solanacompass.com/news/solana-rent-reduction-step-3-is-live-on-mainnet-nearly-halving-new-account-deposits"
+            }
+          ],
+          "summary": {
+            "en": "Solana activated SIMD-0437 step three, cutting account rent from 5,080 to 2,575 lamports per byte, 63% below the original rate. A standard token account now needs a refundable deposit of about 0.00075 SOL, with two further steps targeting a 90% total reduction.",
+            "zh": "Solana 激活 SIMD-0437 第三阶段，账户租金 (Rent) 从每字节 5,080 lamports 降至 2,575 lamports，较初始费率低 63%。标准代币账户 (Token Account) 所需可退还存款降至约 0.00075 SOL，后续两阶段最终目标为累计下调 90%。"
+          },
+          "time": "2026-12-09T19:48:00Z",
+          "title": {
+            "en": "Solana's Third Rent Cut Goes Live, Account Deposits Down 63% From Original Rate",
+            "zh": "Solana 第三阶段租金下调上线，账户存款较初始费率降 63%"
+          }
+        }
+      ]
+    },
+    {
       "date": "2026-12-10",
       "items": [
         {
@@ -2870,196 +3151,7 @@
           ]
         }
       ]
-    },
-    {
-      "date": "2026-11-27",
-      "items": [
-        {
-          "category": "market",
-          "id": "20261127-market-01",
-          "sources": [
-            {
-              "name": "CoinTelegraph",
-              "url": "https://cointelegraph.com/markets/morgan-stanley-bitcoin-etf-trend-outflows-november"
-            },
-            {
-              "name": "Bitcoin Insider",
-              "url": "https://www.bitcoininsider.org/article/bitcoin-steadies-near-60800-record-5-39-billion-etf-outflows-7-billion-options-expiry-thin-thanksgiving-market-update"
-            }
-          ],
-          "summary": {
-            "en": "US spot Bitcoin ETFs have shed $5.39 billion in November, surpassing June's $4.51 billion monthly record for the largest outflow since the funds launched in January 2024. Wednesday alone brought $453 million of outflows, the seventh straight negative session, with BlackRock's IBIT accounting for $329.7 million. Morgan Stanley's Bitcoin Trust was one of only two funds with net inflows for the month, drawing $114.1 million.",
-            "zh": "美国现货比特币ETF（Spot Bitcoin ETF）11月迄今净流出53.9亿美元，已超过6月创下的45.1亿美元单月纪录，成为产品2024年1月推出以来流出最多的一个月。11月25日单日净流出4.53亿美元，为连续第七个流出交易日，其中贝莱德（BlackRock）IBIT占3.30亿美元；摩根士丹利（Morgan Stanley）的比特币信托是当月仅有的两只净流入基金之一，吸金1.14亿美元。"
-          },
-          "time": "2026-11-26T23:16:00Z",
-          "title": {
-            "en": "US spot Bitcoin ETFs post record $5.39 billion November outflow",
-            "zh": "美国现货比特币ETF 11月净流出53.9亿美元，创单月纪录"
-          }
-        },
-        {
-          "category": "ethereum",
-          "id": "20261127-ethereum-01",
-          "sources": [
-            {
-              "name": "Crypto.news",
-              "url": "https://crypto.news/ethereum-price-falls-29-percent/"
-            },
-            {
-              "name": "Blockchain Reporter",
-              "url": "https://blockchainreporter.net/crypto-etf-flows/"
-            }
-          ],
-          "summary": {
-            "en": "Ethereum traded near $1,672 on November 26 after touching $1,730 intraday, down about 29% from its October 28 close. US spot Ether ETFs recorded $68.51 million in net outflows on November 25, all from BlackRock's ETHA, extending the streak to eight straight sessions. November outflows now stand at $1.29 billion.",
-            "zh": "以太坊（ETH）11月26日盘中触及1730美元后回落至约1670美元，较10月28日收盘下跌约29%。美国现货以太币ETF（Spot Ether ETF）11月25日净流出6851万美元，全部来自贝莱德（BlackRock）ETHA，为连续第八个流出交易日，11月累计流出已达12.9亿美元。"
-          },
-          "time": "2026-11-26T20:38:00Z",
-          "title": {
-            "en": "Ethereum reclaims $1,700 as spot Ether ETFs extend outflow streak to eight sessions",
-            "zh": "以太坊重回1700美元附近，现货以太币ETF连续第八天净流出"
-          }
-        },
-        {
-          "category": "regulation",
-          "id": "20261127-regulation-01",
-          "sources": [
-            {
-              "name": "Unchained",
-              "url": "https://unchainedcrypto.com/senate-democrats-press-atkins-to-reverse-secs-tokenized-stock-order-regulation-crypto-assets/"
-            },
-            {
-              "name": "CoinMarketCap Academy",
-              "url": "https://coinmarketcap.com/academy/en/article/warren-van-hollen-sec-regulation-crypto-assets-letters"
-            }
-          ],
-          "summary": {
-            "en": "Senators Elizabeth Warren and Chris Van Hollen led two letters to SEC Chair Paul Atkins urging the agency to rescind its proposed Regulation Crypto Assets rule and withdraw a September order granting tokenized securities venues a five-year exemption from exchange registration. The senators warned the order could create a \"shadow stock market\" outside longstanding regulatory protections, and noted it was issued without a public notice-and-comment process.",
-            "zh": "参议员伊丽莎白·沃伦（Elizabeth Warren）与克里斯·范霍伦（Chris Van Hollen）牵头致信美国证券交易委员会（SEC）主席保罗·阿特金斯（Paul Atkins），要求撤销拟议的《加密资产监管规则》（Regulation Crypto Assets），并撤回9月给予代币化证券交易场所（Tokenized Securities Venues）五年注册豁免的命令。议员们警告，后者可能催生一个缺乏监管保护的“影子股市”，并指出该命令未经公开征求意见程序。"
-          },
-          "time": "2026-11-26T20:15:00Z",
-          "title": {
-            "en": "Senate Democrats press SEC to scrap crypto offering rule and tokenized-stock exemption",
-            "zh": "参议院民主党人致信SEC，要求撤销加密募资规则与代币化股票豁免"
-          }
-        },
-        {
-          "category": "bitcoin",
-          "id": "20261127-bitcoin-01",
-          "sources": [
-            {
-              "name": "CryptoNews.net",
-              "url": "https://cryptonews.net/news/bitcoin/33812286/"
-            },
-            {
-              "name": "FXStreet",
-              "url": "https://www.fxstreet.com/cryptocurrencies/news/bitcoin-and-gold-price-forecast-why-daily-technicals-flash-sell-amid-hawkish-fed-and-thanksgiving-liquidity-202611261718"
-            }
-          ],
-          "summary": {
-            "en": "Bitcoin dipped to about $57,300 on November 25 after US October PCE inflation rose 3.8% year on year, then rebounded to around $60,300. Galaxy Digital has withdrawn its October view that Bitcoin's bear market ended in June, saying a daily close below $58,525, the June 30 closing low, would confirm a move toward a lower low.",
-            "zh": "比特币（BTC）11月25日在美国10月个人消费支出（PCE）物价指数同比上涨3.8%后一度跌至约5.73万美元，随后反弹至约6.03万美元。Galaxy Digital已撤回其10月关于比特币熊市已于6月结束的判断，认为若日收盘跌破6月30日收盘低点58525美元，将确认新的下行趋势。"
-          },
-          "time": "2026-11-26T17:18:00Z",
-          "title": {
-            "en": "Bitcoin rebounds to about $60,300 after PCE shock as Galaxy withdraws bullish call",
-            "zh": "比特币在PCE数据冲击后反弹至约6.03万美元，Galaxy撤回看涨判断"
-          }
-        },
-        {
-          "category": "regulation",
-          "id": "20261127-regulation-02",
-          "sources": [
-            {
-              "name": "Crypto.news",
-              "url": "https://crypto.news/three-major-crypto-policy-battles-take-shape/"
-            },
-            {
-              "name": "BigGo Finance",
-              "url": "https://finance.biggo.com/news/4041ee8c-c12b-4e4c-bec3-b1b2e8115518"
-            }
-          ],
-          "summary": {
-            "en": "The House Financial Services Committee formally reported the American Reserve Modernization Act (H.R. 8957) on November 24, sending it to the House Union Calendar. The bill would require the Treasury to establish a Strategic Bitcoin Reserve within 180 days, with reserve Bitcoin subject to a minimum 20-year holding period. Meanwhile, Representative Maxine Waters pledged to investigate President Donald Trump's cryptocurrency businesses and prioritize the Stop TRUMP in Crypto Act.",
-            "zh": "众议院金融服务委员会已于11月24日正式上报《美国储备现代化法案》（American Reserve Modernization Act，H.R. 8957），该法案要求财政部在180天内设立战略比特币储备（Strategic Bitcoin Reserve），储备比特币至少锁定20年。与此同时，众议院金融服务委员会民主党领袖玛克辛·沃特斯（Maxine Waters）表示，将调查特朗普总统的加密资产业务，并优先推动《停止特朗普加密法案》（Stop TRUMP in Crypto Act）。"
-          },
-          "time": "2026-11-26T12:00:00Z",
-          "title": {
-            "en": "Strategic Bitcoin Reserve bill reaches House calendar as Democrats pledge probe of Trump memecoin business",
-            "zh": "美国战略比特币储备法案进入众议院议程，民主党拟调查特朗普迷因币业务"
-          }
-        },
-        {
-          "category": "tech",
-          "id": "20261127-tech-01",
-          "sources": [
-            {
-              "name": "CoinDesk",
-              "url": "https://www.coindesk.com/markets/2026/11/26/major-crypto-trading-firm-auros-is-winding-down-operations-sources"
-            },
-            {
-              "name": "Crypto Briefing",
-              "url": "https://cryptobriefing.com/auros-winds-down-crypto-market-maker/"
-            }
-          ],
-          "summary": {
-            "en": "Hong Kong-based crypto trading and market-making firm Auros is winding down operations, according to two people familiar with the situation, though the reason and timetable remain unclear. The firm once estimated it handled roughly 4% of global cryptocurrency trading volume on exchanges. Auros survived a court-supervised restructuring after the FTX collapse, raised $17 million in March 2023, and launched its institutional trading portal Aurora on September 29.",
-            "zh": "据知情人士透露，香港加密交易与做市公司Auros正在逐步结束运营，原因与时间表暂未明确。Auros曾估计其处理了约4%的全球加密货币交易所交易量；该公司在FTX崩盘后经历法院监督重组，并于2023年3月完成1700万美元融资，今年9月29日刚推出机构交易平台Aurora。"
-          },
-          "time": "2026-11-26T11:27:00Z",
-          "title": {
-            "en": "Crypto market maker Auros reportedly winding down after handling about 4% of global exchange volume",
-            "zh": "加密做市商Auros据报逐步结束运营，曾处理约4%的全球交易所交易量"
-          }
-        },
-        {
-          "category": "regulation",
-          "id": "20261127-regulation-03",
-          "sources": [
-            {
-              "name": "CoinDesk",
-              "url": "https://www.coindesk.com/policy/2026/11/26/new-york-attorney-general-wins-usd1-4-billion-ruling-against-founders-of-crypto-trading-firm-novatech"
-            },
-            {
-              "name": "NY Attorney General",
-              "url": "https://ag.ny.gov/press-release/2026/attorney-general-james-wins-13-billion-judgment-against-crypto-scammers-who"
-            }
-          ],
-          "summary": {
-            "en": "New York Attorney General Letitia James won a court judgment ordering NovaTechFx founders Cynthia and Eddy Petion to pay $1,367,023,585 for defrauding hundreds of thousands of investors worldwide, including about 11,000 New Yorkers, through a cryptocurrency Ponzi scheme. The award comprises $1,134,549,691 in disgorgement and $232,473,894 in prejudgment interest.",
-            "zh": "纽约州总检察长莱蒂希娅·詹姆斯（Letitia James）赢得法院判决，要求加密交易公司NovaTechFx创始人辛西娅·佩蒂翁（Cynthia Petion）与埃迪·佩蒂翁（Eddy Petion）支付13.67亿美元，原因是该公司通过庞氏骗局（Ponzi scheme）欺诈全球数十万投资者，包括约1.1万名纽约人。判决包括11.35亿美元非法所得返还与2.32亿美元判决前利息。"
-          },
-          "time": "2026-11-26T10:40:00Z",
-          "title": {
-            "en": "New York AG wins $1.37 billion judgment against NovaTech founders over crypto Ponzi scheme",
-            "zh": "纽约总检察长赢得13.7亿美元判决，NovaTech创始人涉加密庞氏骗局"
-          }
-        },
-        {
-          "category": "solana",
-          "id": "20261127-solana-01",
-          "sources": [
-            {
-              "name": "CryptoCompass",
-              "url": "https://cryptocompass.com/articles/inside-sbi-and-smbc-s-plan-to-put-japanese-finance-on-solana"
-            },
-            {
-              "name": "Briefly",
-              "url": "https://briefly.co/anchor/Cryptocurrency/story/japans-biggest-banks-chose-solana-is-it-a-bigger-deal-than-ripples-bank-wins"
-            }
-          ],
-          "summary": {
-            "en": "SBI Solana Global, a joint venture of SBI Holdings, Sumitomo Mitsui Financial Group and the Solana Foundation, began operating on November 25. The venture covers stablecoin payments, tokenization of financial and real-world assets, and on-chain asset management. According to Solana, the two financial groups hold $2.3 trillion in combined assets and serve more than 80 million customers.",
-            "zh": "SBI Holdings、三井住友金融集团（SMFG）与Solana基金会（Solana Foundation）合作的SBI Solana Global于11月25日开始运营，业务涵盖稳定币（Stablecoin）支付、金融资产与现实世界资产代币化（Tokenization）以及链上资产管理。据Solana方面介绍，两家金融机构合计资产达2.3万亿美元，服务客户超过8000万人。"
-          },
-          "time": "2026-11-25T09:08:00Z",
-          "title": {
-            "en": "SBI Solana Global launches in Japan as SBI and SMFG push on-chain finance",
-            "zh": "SBI Solana Global在日本启动，SBI与三井住友携手推进链上金融"
-          }
-        }
-      ]
     }
   ],
-  "updated": "2026-12-10"
+  "updated": "2026-12-11"
 }
