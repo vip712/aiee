@@ -1,6 +1,264 @@
 {
   "days": [
     {
+      "date": "2026-12-12",
+      "items": [
+        {
+          "id": "20261212-goldman-bitcoin-etf-withdrawal",
+          "category": "bitcoin",
+          "time": "2026-12-11T17:51:22Z",
+          "title": {
+            "zh": "高盛撤回比特币收益ETF申请，未售出任何份额",
+            "en": "Goldman Sachs Withdraws Bitcoin Premium Income ETF Filing Before Any Shares Sold"
+          },
+          "summary": {
+            "zh": "高盛（Goldman Sachs）已请求美国证券交易委员会（SEC）撤回其比特币溢价收益ETF（Bitcoin Premium Income ETF）的注册修订文件，该基金原计划通过持有比特币的交易所交易产品（ETP）及期权获得敞口。文件称相关修订从未生效、未售出任何证券；撤回发生在高盛完成收购期权收益ETF发行商NEOS Investments之后不久，该公司已运营一只比特币收益基金。",
+            "en": "Goldman Sachs asked the SEC to withdraw registration amendments for its proposed Bitcoin Premium Income ETF, which would have gained exposure through bitcoin-holding exchange-traded products and options. The filing said the amendments never became effective and no shares were sold; the withdrawal came shortly after Goldman closed its acquisition of NEOS Investments, which already runs a bitcoin income fund."
+          },
+          "sources": [
+            {
+              "name": "The Block",
+              "url": "https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762"
+            },
+            {
+              "name": "Crypto Briefing",
+              "url": "https://cryptobriefing.com/goldman-bitcoin-etf-withdrawal/"
+            }
+          ]
+        },
+        {
+          "id": "20261212-baltimore-crypto-kiosk-lawsuit",
+          "category": "regulation",
+          "time": "2026-12-11T14:37:31Z",
+          "title": {
+            "zh": "巴尔的摩起诉两家加密自助机公司，称45%现金与诈骗有关",
+            "en": "Baltimore Sues Two Crypto Kiosk Firms, Alleging 45% of Cash Was Fraud-Linked"
+          },
+          "summary": {
+            "zh": "巴尔的摩市长与市议会于12月10日起诉Bitstop运营方ATM Ops及Express BTM，指控其违反市消费者保护条例（Consumer Protection Ordinance），未设置足够防诈骗措施。市政府称两年调查发现，Bitstop品牌机器投入现金中至少45%与诈骗有关，并寻求民事处罚、法院禁令及陪审团审判；相关指控尚未经法院认定。",
+            "en": "Baltimore's mayor and City Council sued ATM Ops, which does business as Bitstop, and Express BTM on Dec. 10, alleging unfair and deceptive practices and inadequate anti-fraud safeguards under the city's Consumer Protection Ordinance. The city says a two-year investigation linked at least 45% of cash inserted into Bitstop-branded kiosks to fraud, and it seeks civil penalties, a court order and a jury trial; the allegations have not been proven in court."
+          },
+          "sources": [
+            {
+              "name": "Decrypt",
+              "url": "https://decrypt.co/384997/baltimore-sues-two-bitcoin-atm-firms-as-crypto-kiosk-crackdown-spreads"
+            },
+            {
+              "name": "TheStreet",
+              "url": "https://www.thestreet.com/crypto/markets/major-u-s-city-sues-atm-firms-for-failing-to-stop-scams"
+            }
+          ]
+        },
+        {
+          "id": "20261212-ledger-taproot-flaw",
+          "category": "tech",
+          "time": "2026-12-11T13:14:57Z",
+          "title": {
+            "zh": "Ledger确认旧版比特币应用Taproot漏洞，敦促受影响用户转移资金",
+            "en": "Ledger Confirms Taproot Flaw in Older Bitcoin App, Urges Affected Users to Move Funds"
+          },
+          "summary": {
+            "zh": "Ledger确认，旧版比特币应用（Bitcoin app）中Taproot（bc1p）签名实现存在可被利用的途径，11月发布的2.6.0版已关闭该漏洞；曾用低于2.6.0版本从Taproot地址发送比特币的用户被敦促更新并转移资金。Galaxy Research估计约52,000个高频签名地址持有1,211 BTC潜在敞口，并发现22个地址在12月1日至10日被清空、合计约1.1 BTC；恢复短语（recovery phrase）及其他地址类型不受影响。",
+            "en": "Ledger confirmed an exploitable avenue in the Taproot (bc1p) signing implementation of older Bitcoin app versions, closed by version 2.6.0 in November, and urged anyone who sent bitcoin from a Taproot address with an older app to update and move funds. Galaxy Research estimated about 52,000 heavily signed addresses holding 1,211 BTC of potential exposure and found 22 addresses emptied Dec. 1–10 totaling about 1.1 BTC; recovery phrases and other address types are not affected."
+          },
+          "sources": [
+            {
+              "name": "Decrypt",
+              "url": "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw"
+            },
+            {
+              "name": "The Block",
+              "url": "https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711"
+            }
+          ]
+        },
+        {
+          "id": "20261212-bitcoin-etf-outflow-41m",
+          "category": "bitcoin",
+          "time": "2026-12-11T13:12:30Z",
+          "title": {
+            "zh": "美国比特币现货ETF净流出4105万美元，三日流入终结",
+            "en": "US Spot Bitcoin ETFs Post $41.05 Million Outflow, Ending Three-Day Inflow Streak"
+          },
+          "summary": {
+            "zh": "SoSoValue数据显示，美国比特币现货ETF（Spot Bitcoin ETF）12月10日净流出4,105万美元，终结此前连续三个交易日的净流入。贝莱德IBIT当日仍流入4,080万美元，但富达FBTC流出4,123万美元、灰度GBTC流出3,134万美元；同期以太坊与Solana基金则录得净流入。",
+            "en": "US spot Bitcoin ETFs recorded $41.05 million in net outflows on Dec. 10, ending a three-session inflow streak, according to SoSoValue. BlackRock's IBIT still took in $40.8 million, while Fidelity's FBTC lost $41.23 million and Grayscale's GBTC lost $31.34 million; Ether and Solana funds posted inflows the same day."
+          },
+          "sources": [
+            {
+              "name": "U.Today",
+              "url": "https://u.today/bitcoin-etfs-bleed-ethereum-solana-xrp-ride-40-billion-rwa-boom-main-crypto-news-this-morning"
+            },
+            {
+              "name": "CoinNess",
+              "url": "https://coinness.com/en/news/1178992"
+            }
+          ]
+        },
+        {
+          "id": "20261212-dormant-ethereum-wallets",
+          "category": "ethereum",
+          "time": "2026-12-11T12:06:24Z",
+          "title": {
+            "zh": "三个沉睡逾十年以太坊地址转移约9万ETH，价值约1.33亿美元",
+            "en": "Three Dormant Ethereum Addresses Move About 90,293 ETH After More Than a Decade"
+          },
+          "summary": {
+            "zh": "链上数据显示，三个长期沉睡的以太坊地址在12月10日晚至11日早转移约90,293 ETH，价值约1.33亿美元，资金进入未标注的新地址。其中两个地址2016年1月曾从同一Poloniex热钱包接收资金，第三个为以太坊2015年上线时的预挖（pre-mine）地址；所有者身份与转移原因不明，转移本身不证明已出售。",
+            "en": "Three long-dormant Ethereum addresses moved about 90,293 ETH, worth roughly $133 million, late Dec. 10 into Dec. 11, sending funds to new unlabeled addresses, onchain data show. Two had received funds from the same Poloniex hot wallet in January 2016 and the third was a pre-mine address from Ethereum's 2015 launch; the owners and reasons remain unknown, and the transfers alone do not prove a sale."
+          },
+          "sources": [
+            {
+              "name": "The Block",
+              "url": "https://www.theblock.co/news/markets/2026-12-11-three-dormant-ethereum-addresses-wake-up-to-move-133-million-in-eth-after-more-than-10-years-454704"
+            },
+            {
+              "name": "CoinTicker",
+              "url": "https://cointicker.com/dormant-ethereum-wallets-transfer-133-million-amid-broader-cryptographic-security-shift/"
+            }
+          ]
+        },
+        {
+          "id": "20261212-pancakeswap-solana-app",
+          "category": "solana",
+          "time": "2026-12-11T08:17:47Z",
+          "title": {
+            "zh": "PancakeSwap应用上线Solana支持，应用费为0%",
+            "en": "PancakeSwap App Adds Solana Support With 0% App Fee"
+          },
+          "summary": {
+            "zh": "去中心化交易所（DEX）PancakeSwap宣布，其Pancake应用现已支持Solana网络，用户可在应用内兑换Solana代币。该集成以0%应用费（app fee）推广；报道未披露使用量数据。",
+            "en": "Decentralized exchange PancakeSwap said its Pancake app now supports the Solana network, letting users swap Solana tokens inside the app. The integration is promoted with a 0% app fee; the reports did not disclose usage figures."
+          },
+          "sources": [
+            {
+              "name": "CoinNess",
+              "url": "https://coinness.com/en/news/1179019"
+            },
+            {
+              "name": "BloFin",
+              "url": "https://blofin.com/news/699856913340281794"
+            }
+          ]
+        },
+        {
+          "id": "20261212-blockchaincom-nigeria-registration",
+          "category": "regulation",
+          "time": "2026-12-11T08:00:00Z",
+          "title": {
+            "zh": "Blockchain.com获尼日利亚SEC完整交易所注册",
+            "en": "Blockchain.com Secures Full Nigerian SEC Exchange Registration"
+          },
+          "summary": {
+            "zh": "Blockchain.com宣布，其尼日利亚运营公司BC Access (Nigeria) Limited已获尼日利亚证券交易委员会（SEC）完整数字资产交易所注册，可在当地监管下提供买卖与交易服务。该注册在其8月加入SEC加速监管孵化计划（ARIP）之后获得；Blockchain.com与Luno、Quidax成为首批获完整注册的加密交易所。",
+            "en": "Blockchain.com said its Nigerian operating company, BC Access (Nigeria) Limited, received full registration as a digital assets exchange from Nigeria's Securities and Exchange Commission, allowing regulated buying, selling and trading locally. The registration followed its August admission to the SEC's Accelerated Regulatory Incubation Programme; Blockchain.com joins Luno and Quidax among the first fully registered crypto exchanges in Nigeria."
+          },
+          "sources": [
+            {
+              "name": "Cointelegraph",
+              "url": "https://cointelegraph.com/news/blockchaincom-secures-nigerian-sec-registration"
+            },
+            {
+              "name": "PR Newswire",
+              "url": "https://www.prnewswire.com/news-releases/blockchaincom-secures-full-nigerian-sec-registration-302964090.html"
+            }
+          ]
+        },
+        {
+          "id": "20261212-zcash-nu8-testnet",
+          "category": "tech",
+          "time": "2026-12-11T06:52:00Z",
+          "title": {
+            "zh": "Zcash NU8在测试网上线后量子签名，主网日期未定",
+            "en": "Zcash NU8 Brings Post-Quantum Signatures to Testnet; Mainnet Date Unset"
+          },
+          "summary": {
+            "zh": "Zcash第八次网络升级NU8于12月11日在公开测试网（testnet）区块4,726,000激活，引入基于哈希的Bonsai后量子签名（post-quantum signatures），用于透明地址交易，并停止向旧Sapling隐私池新增存款。持币者须将资金转入兼容新地址才能获得保护；主网激活日期尚未确定，Cointelegraph与CoinDesk对时间表的表述存在差异。",
+            "en": "Zcash's NU8 upgrade activated on the public testnet at block 4,726,000 on Dec. 11, introducing hash-based Bonsai post-quantum signatures for transparent transactions and disabling new deposits into the older Sapling shielded pool. Holders would need to move coins to compatible new addresses for protection; no mainnet activation date has been set, and reports differ on the expected timing."
+          },
+          "sources": [
+            {
+              "name": "CoinDesk",
+              "url": "https://www.coindesk.com/tech/2026/12/11/zcash-s-quantum-resistant-payment-upgrade-goes-live-on-official-testnet"
+            },
+            {
+              "name": "Cointelegraph",
+              "url": "https://cointelegraph.com/news/zcash-post-quantum-addresses-testnet-freezes-sapling-deposits"
+            }
+          ]
+        },
+        {
+          "id": "20261212-bitcoin-below-46700-ai-selloff",
+          "category": "market",
+          "time": "2026-12-11T05:50:00Z",
+          "title": {
+            "zh": "比特币跌逾4%至46,700美元下方，AI担忧拖累亚洲科技股",
+            "en": "Bitcoin Falls More Than 4% Below $46,700 as AI Fears Hit Asian Tech Stocks"
+          },
+          "summary": {
+            "zh": "比特币周五亚洲时段跌逾4%、至46,700美元下方，延续两日跌势，此前科技股抛售从华尔街蔓延至亚洲，市场担忧人工智能（AI）繁荣与美联储进一步紧缩。SOL跌近5%至58美元附近，ETH在1,447美元附近相对抗跌；美国11月整体消费者价格小幅下降，但年通胀率仍为3.7%。",
+            "en": "Bitcoin fell more than 4% to just under $46,700 in Friday Asian trading, extending a two-day slide as a technology-stock selloff spread from Wall Street to Asia on doubts about the AI boom and further Federal Reserve tightening. SOL shed almost 5% to near $58 while ether held near $1,447; US consumer prices fell slightly in November, but annual inflation remained 3.7%."
+          },
+          "sources": [
+            {
+              "name": "CoinDesk",
+              "url": "https://www.coindesk.com/markets/2026/12/11/bitcoin-drops-nearly-5-to-usd46-700-as-ai-fears-hammer-asian-tech-stocks"
+            },
+            {
+              "name": "Analytics Insight",
+              "url": "https://www.analyticsinsight.net/news/bitcoin-drops-below-us47000-as-ai-funding-fears-deepen-crypto-sell-off"
+            }
+          ]
+        },
+        {
+          "id": "20261212-ethereum-staking-exit-queue",
+          "category": "ethereum",
+          "time": "2026-12-11T00:00:00Z",
+          "title": {
+            "zh": "以太坊质押退出队列突破150万ETH，等待逾26天",
+            "en": "Ethereum Staking Exit Queue Tops 1.5 Million ETH, Wait Exceeds 26 Days"
+          },
+          "summary": {
+            "zh": "12月11日数据显示，约151万ETH排队退出以太坊质押（staking），约为等待进入的49万ETH三倍，退出等待估计逾26天。网络当前每日每方向最多处理约57,600 ETH；退出请求不等于出售意图，队列约占全部质押ETH的3.4%。",
+            "en": "About 1.51 million ETH was queued to exit Ethereum staking on Dec. 11, roughly three times the approximately 490,000 ETH waiting to enter, with an estimated exit wait of more than 26 days. The network currently processes about 57,600 ETH per day in each direction; exit requests do not by themselves prove selling intent, and the queue is about 3.4% of all staked ETH."
+          },
+          "sources": [
+            {
+              "name": "NewsBTC",
+              "url": "https://www.newsbtc.com/altcoin-news/ethereum-staking-exit-queue/"
+            },
+            {
+              "name": "Crypto Briefing",
+              "url": "https://cryptobriefing.com/ethereum-staking-exit-queue-tops-1-5m-eth/"
+            }
+          ]
+        },
+        {
+          "id": "20261212-nasdaq-latitude-ats",
+          "category": "tech",
+          "time": "2026-12-10T23:04:47Z",
+          "title": {
+            "zh": "纳斯达克计划2027年二季度推出发行人支持的代币化股票场所Latitude",
+            "en": "Nasdaq Plans Issuer-Sponsored Tokenized Stock Venue Latitude for Q2 2027"
+          },
+          "summary": {
+            "zh": "纳斯达克12月10日宣布，子公司LeveL Markets计划运营Latitude另类交易系统（ATS），交易发行人自愿支持的Nasdaq Equity Tokens（NETs）及其他代币化股票，目标2027年第二季度上线、仍待监管批准。BNY与Kraken母公司Payward预计为首批结算对手方，目标实现当日结算（same-day settlement）；公告未点名参与发行人。",
+            "en": "Nasdaq said on Dec. 10 that subsidiary LeveL Markets plans to operate Latitude, an alternative trading system for issuer-sponsored Nasdaq Equity Tokens and other tokenized shares, targeting Q2 2027 subject to regulatory approval. BNY and Kraken parent Payward are expected to be the first settlement counterparties, aiming for same-day settlement; the announcement named no participating issuers."
+          },
+          "sources": [
+            {
+              "name": "AInvest",
+              "url": "https://www.ainvest.com/news/nasdaqs-365-day-tokenized-venue-arrives-just-as-its-own-market-goes-23-hours-2612/"
+            },
+            {
+              "name": "CryptoOnions",
+              "url": "https://cryptoonions.com/2026/12/10/nasdaqs-latitude-plan-gives-issuers-the-choice-to-trade-shares-in-token-form/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-11",
       "items": [
         {
@@ -3008,150 +3266,7 @@
           ]
         }
       ]
-    },
-    {
-      "date": "2026-11-28",
-      "items": [
-        {
-          "category": "bitcoin",
-          "id": "20261128-bitcoin-01",
-          "time": "2026-11-27T17:30:00Z",
-          "title": {
-            "zh": "约70亿美元比特币期权周五到期，BTC盘中从62125美元急跌至58719美元",
-            "en": "About $7 billion in Bitcoin options expire Friday as BTC swings from $62,125 to $58,719"
-          },
-          "summary": {
-            "zh": "约70亿美元比特币期权（Bitcoin Options）于11月27日在Deribit到期，另有约6亿美元以太坊期权同期结算，合计约占该平台未平仓合约的四分之一。期权到期前后比特币剧烈波动，盘中一度冲高至62125美元，随后半小时内急跌至58719美元，全市场爆仓（Liquidation）达4.78亿美元。交易员的防御姿态较10月明显加重：本次到期的看跌/看涨未平仓比（Put/Call Ratio）升至0.89，高于10月的0.55；Deribit波动率指数DVOL升至55.45。",
-            "en": "About $7 billion in Bitcoin options expired on Deribit on November 27, with a further $0.6 billion in Ether options settling alongside, together about a quarter of the platform's open interest. Bitcoin swung violently around the expiry, touching an intraday high of $62,125 before plunging to $58,719 within 30 minutes, while liquidations across the crypto market reached $478 million. Positioning had turned defensive: the put/call open-interest ratio for the expiry stood at 0.89, up from 0.55 in October, and Deribit's DVOL volatility index rose to 55.45."
-          },
-          "sources": [
-            {
-              "name": "CoinDesk",
-              "url": "https://www.coindesk.com/markets/2026/11/26/usd7-billion-of-bitcoin-options-expire-friday-and-the-biggest-bets-look-starkly-different-from-october"
-            },
-            {
-              "name": "Bitcoin.com News",
-              "url": "https://news.bitcoin.com/market-updates/bitcoins-thanksgiving-rally-unravels-as-7b-options-expiry-rocks-markets/"
-            }
-          ]
-        },
-        {
-          "category": "market",
-          "id": "20261128-market-01",
-          "time": "2026-11-27T11:45:00Z",
-          "title": {
-            "zh": "比特币有望终结七周连跌，周五随美股反弹站上6.1万美元",
-            "en": "Bitcoin on course to end seven-week losing streak as it rebounds above $61,000 with US stocks"
-          },
-          "summary": {
-            "zh": "比特币周五随美股反弹，盘中升至约61500美元，本周累计上涨约0.6%，有望终结连续七周下跌——为有记录以来第二长的周线连跌。尽管如此，比特币11月仍累计下跌约20%，为6月以来表现最差的月份；以太币同步反弹至约1735美元。加密恐惧与贪婪指数（Crypto Fear & Greed Index）为11，仍处于极度恐慌区间。",
-            "en": "Bitcoin rose with US stocks on Friday, climbing to about $61,500 and gaining roughly 0.6% for the week, putting it on course to end seven straight weekly losses — the second-longest weekly losing streak on record. Even so, Bitcoin is down about 20% in November, its worst month since June, while Ether rebounded to about $1,735. The Crypto Fear & Greed Index stood at 11, still in extreme fear territory."
-          },
-          "sources": [
-            {
-              "name": "CoinDesk",
-              "url": "https://www.coindesk.com/markets/2026/11/27/bitcoin-on-course-to-end-seven-week-losing-streak-while-trailing-stock-rebound"
-            },
-            {
-              "name": "Morningstar",
-              "url": "https://www.morningstar.com/news/dow-jones/20261127846/bitcoin-ether-rebound-as-markets-stabilize"
-            }
-          ]
-        },
-        {
-          "category": "regulation",
-          "id": "20261128-regulation-01",
-          "time": "2026-11-27T07:33:00Z",
-          "title": {
-            "zh": "KuCoin将于11月30日下架门罗币，XMR创五个多月最大单日跌幅",
-            "en": "KuCoin to delist Monero on November 30 as XMR posts biggest one-day drop in over five months"
-          },
-          "summary": {
-            "zh": "加密货币交易所KuCoin宣布将于11月30日下架门罗币（Monero，XMR）全部四个现货交易对，并已暂停充值，提币通道将于12月31日关闭。消息公布后XMR周四下跌逾11%，创6月4日以来最大单日跌幅，价格一度跌至430美元附近。KuCoin是本月第二家下架XMR的大型平台，此前MEXC已于11月13日下架XMR现货交易；欧盟反洗钱法规（Anti-Money Laundering Regulation）将于2027年7月10日起禁止受监管机构为匿名增强型币种提供服务。",
-            "en": "Crypto exchange KuCoin said it will delist Monero (XMR) on November 30, removing all four XMR spot trading pairs, with deposits already suspended and withdrawals closing on December 31. XMR fell more than 11% on Thursday, its biggest one-day drop since June 4, hitting a low near $430. KuCoin is the second major platform to drop XMR this month after MEXC delisted its spot pairs on November 13, while the EU's Anti-Money Laundering Regulation will bar regulated firms from servicing anonymity-enhancing coins from July 10, 2027."
-          },
-          "sources": [
-            {
-              "name": "CoinDesk",
-              "url": "https://www.coindesk.com/markets/2026/11/27/monero-suffers-biggest-single-day-slide-in-over-5-months-here-s-why"
-            },
-            {
-              "name": "CoinTelegraph",
-              "url": "https://cointelegraph.com/news/privacy-coins-kucoin-drop-monero-grayscale-zcash"
-            }
-          ]
-        },
-        {
-          "category": "ethereum",
-          "id": "20261128-ethereum-01",
-          "time": "2026-11-27T04:29:00Z",
-          "title": {
-            "zh": "以太坊Glamsterdam升级定于12月15日进行Hoodi测试，争议存储费保留",
-            "en": "Ethereum's Glamsterdam upgrade set for December 15 Hoodi test as contested storage fee stays"
-          },
-          "summary": {
-            "zh": "以太坊（Ethereum）核心开发者在11月26日的全体核心开发者共识会议（All Core Devs Consensus）上决定，下一代重大升级Glamsterdam将于12月15日19:12 UTC在Hoodi测试网（Testnet）激活，这是主网上线前的最后一次公开测试。执行层团队达成粗略共识，保留颇具争议的EIP-8037存储费用规则：新建合约的存储费将从3.2万单位Gas升至18.36万单位，可能导致多达1.5万个现有智能合约（Smart Contract）在交易中途耗尽Gas而失败。主网上线时间尚未确定，最早为2027年1月中下旬。",
-            "en": "Ethereum core developers agreed at the November 26 All Core Devs Consensus call to activate Glamsterdam, the network's next major upgrade, on the Hoodi testnet on December 15 at 19:12 UTC — the final public test before mainnet. Execution-layer teams reached rough consensus to keep the contested EIP-8037 storage fee: creating a new contract would cost 183,600 gas in storage charges, up from a flat 32,000 today, and up to 15,000 existing smart contracts could run out of gas mid-transaction and fail. No mainnet date has been set, with the earliest window in mid-to-late January 2027."
-          },
-          "sources": [
-            {
-              "name": "CoinDesk",
-              "url": "https://www.coindesk.com/tech/2026/11/27/ethereum-s-much-awaited-glamsterdam-upgrade-cleared-for-december-test-here-s-what-to-know"
-            },
-            {
-              "name": "The Block",
-              "url": "https://www.theblock.co/news/ecosystems/2026-11-27-ethereum-devs-schedule-glamsterdam-upgrade-hoodi-447051"
-            }
-          ]
-        },
-        {
-          "category": "solana",
-          "id": "20261128-solana-01",
-          "time": "2026-11-26T13:09:00Z",
-          "title": {
-            "zh": "Solana永续合约交易所Velocity因保险基金漏洞暂停交易，次日恢复",
-            "en": "Solana perps exchange Velocity pauses trading over insurance fund bug, resumes a day later"
-          },
-          "summary": {
-            "zh": "Solana永续合约交易所Velocity于11月25日暂停全部交易，原因是其保险基金（Insurance Fund）与清算机制存在严重漏洞；攻击者通过150组配对钱包反复触发自我清算，在43分钟内从保险基金套取约1.23万美元。平台于11月26日修复漏洞后恢复交易，用户存款未受影响，主金库约202万美元亦未波及，但新用户注册与充值仍处于暂停状态。Velocity是今年4月遭约2.95亿美元攻击的Drift Protocol更名重建后的平台，于9月重新上线。",
-            "en": "Solana perpetual futures exchange Velocity halted all trading on November 25 after finding a critical flaw in its insurance fund and liquidation mechanism; an attacker ran self-liquidation loops across 150 wallet pairs, draining about $12,300 from the fund in 43 minutes. The platform patched the bug and resumed trading on November 26, with user deposits untouched and its roughly $2.02 million main vault unaffected, though new signups and deposits remain paused. Velocity is the rebuilt version of Drift Protocol, which lost about $295 million in an April exploit, and relaunched in September."
-          },
-          "sources": [
-            {
-              "name": "Crypto Briefing",
-              "url": "https://cryptobriefing.com/velocitydex-resumes-trading-insurance-fund-bug/"
-            },
-            {
-              "name": "SolanaFloor",
-              "url": "https://solanafloor.com/news/velocity-pauses-trading-due-to-bug-user-deposits-unaffected"
-            }
-          ]
-        },
-        {
-          "category": "tech",
-          "id": "20261128-tech-01",
-          "time": "2026-11-26T05:05:00Z",
-          "title": {
-            "zh": "交易终端Bullpen确认安全事件，交易员Ansem钱包约257万美元资产被转走",
-            "en": "Trading terminal Bullpen confirms breach as trader Ansem's wallet is drained of about $2.57 million"
-          },
-          "summary": {
-            "zh": "加密交易终端Bullpen确认，未经授权的转账涉及18至19个2024年4月至6月早期测试期开设的账户，其中包括联合创始人、知名交易员Ansem的账户。Ansem称其导入Bullpen的Solana钱包私钥疑似遭未授权访问，约257万美元资产在数小时内被抛售并经跨链桥转移至Arbitrum，最终流向比特币（Bitcoin），其同名代币ANSEM暴跌约55%。Bullpen表示正与美国联邦调查局（FBI）等机构合作追踪资金，但尚未披露入侵方式与是否赔偿用户；Ansem已呼吁用户在安全确认前先行提款。",
-            "en": "Crypto trading terminal Bullpen confirmed unauthorized transfers affecting 18 to 19 accounts opened during its early beta between April and June 2024, including an account belonging to co-founder and well-known trader Ansem. Ansem said unauthorized access to his Bullpen profile, where he had imported a Solana wallet's private key, likely caused the loss: about $2.57 million was liquidated within hours and bridged to Arbitrum before heading toward Bitcoin, while his namesake token ANSEM plunged about 55%. Bullpen said it is working with the FBI and other agencies to trace the funds but has not disclosed how the accounts were accessed or whether users will be reimbursed; Ansem urged users to withdraw funds until safety is confirmed."
-          },
-          "sources": [
-            {
-              "name": "TokenPost",
-              "url": "https://www.tokenpost.com/news/technology/62618"
-            },
-            {
-              "name": "CryptoSlate",
-              "url": "https://cryptoslate.com/crypto-host-who-once-promoted-a-50-billion-memecoin-vision-now-tells-traders-to-get-out/"
-            }
-          ]
-        }
-      ]
     }
   ],
-  "updated": "2026-12-11"
+  "updated": "2026-12-12"
 }
