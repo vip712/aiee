@@ -1,6 +1,264 @@
 {
   "days": [
     {
+      "date": "2026-12-14",
+      "items": [
+        {
+          "category": "tech",
+          "id": "20261214-conflux-halt",
+          "sources": [
+            {
+              "name": "CryptoNews",
+              "url": "https://cryptonews.mobile/news/conflux-mainnet-block-fault-exchanges-pause-cfx"
+            },
+            {
+              "name": "OnchainBeat",
+              "url": "https://onchainbeat.com/news/2026/12/upbit-and-bithumb-suspend-conflux-cfx-deposits-as-block-production-halts/"
+            }
+          ],
+          "summary": {
+            "en": "Conflux's mainnet has produced blocks abnormally since 22:30 UTC on Dec. 12; the team says it has found no large-scale abnormal issuance or sign of attack but has not named a cause. Mandatory upgrade v3.2.0 sets the hard fork at height 162,236,200, yet at 22:04 UTC on Dec. 13 the public node's newest block was still stamped 21:55 UTC on Dec. 12, and Upbit, Bithumb, Kraken and other exchanges kept CFX deposits and withdrawals paused with no reopening time.",
+            "zh": "Conflux主网自12月12日22:30 UTC起出块异常，团队称未发现大规模异常增发或恶意攻击迹象，但仍未公布故障原因。强制升级v3.2.0已发布，硬分叉 (Hard Fork) 激活高度为162,236,200；截至12月13日22:04 UTC，公开节点最新区块时间戳仍停留在12月12日21:55 UTC，Upbit、Bithumb、Kraken等多家交易所暂停CFX充提且未给出恢复时间。"
+          },
+          "time": "2026-12-13T22:30:00Z",
+          "title": {
+            "en": "Conflux Mainnet Stalled Over 24 Hours as Emergency Hard Fork Ships Without Restarting Blocks",
+            "zh": "Conflux主网停滞逾24小时，紧急硬分叉已发布但尚未恢复出块"
+          }
+        },
+        {
+          "category": "tech",
+          "id": "20261214-ledger-fallout",
+          "sources": [
+            {
+              "name": "Bitcoin.com News",
+              "url": "https://news.bitcoin.com/security/ledger-bug-fallout-deepens-as-bitcoin-thefts-mount-and-37m-in-kas-moves/"
+            },
+            {
+              "name": "MiningPool",
+              "url": "https://miningpool.co.uk/news/ledger-says-users-reported-losses-one-bitcoin-figure-unchanged/"
+            }
+          ],
+          "summary": {
+            "en": "Ledger confirmed on Sunday that users have reported losses but gave no revised total, user count or compensation position, leaving its Friday figure of about 1 BTC in transactions consistent with exploitation unchanged. Galaxy Research raised its suspected-theft tally to 25 sweeps totaling 5.67 BTC, while another researcher estimated about 11.5 BTC plus Ordinals and Runes worth roughly 22 BTC; a transfer of about 1.586 billion KAS was claimed as protective custody, with the owner's authorization still unverified.",
+            "zh": "Ledger周日确认已有用户报告资金损失，但未公布修订后的损失总额、受影响人数或赔偿立场，其周五公布的约1枚比特币 (BTC) 疑似被利用的数字仍未更新。Galaxy Research将疑似被盗统计上调至25次扫空、共5.67枚BTC，另一名研究者估算约11.5枚BTC及价值约22枚BTC的Ordinals与Runes；约15.86亿枚KAS的转移被声称为保护性托管，是否获原主授权仍未独立核实。"
+          },
+          "time": "2026-12-13T22:30:00Z",
+          "title": {
+            "en": "Ledger Signing Flaw Fallout Widens as Suspected Bitcoin Theft Estimates Rise to 5.67–11.5 BTC",
+            "zh": "Ledger签名漏洞后续扩大：疑似被盗比特币估算升至5.67至11.5枚"
+          }
+        },
+        {
+          "category": "market",
+          "id": "20261214-btc-weekly",
+          "sources": [
+            {
+              "name": "Bitcoin.com News",
+              "url": "https://news.bitcoin.com/market-updates/bitcoin-gains-2-6-in-turbulent-week-as-zcash-reverses-quantum-scare-rally/"
+            },
+            {
+              "name": "Blockspot.io",
+              "url": "https://medium.com/@blockspot_io/crypto-week-in-review-bitcoin-steadies-near-48k-solana-hits-strong-sell-and-prediction-markets-05fccbe7c6cb"
+            }
+          ],
+          "summary": {
+            "en": "Bitcoin traded around $48,051 on Sunday, up about 2.6% over seven days but more than $3,000 below its brief move above $51,000 on Dec. 9 and still short of $50,000. A Federal Reserve rate hike and 3.7% U.S. inflation weighed on the rebound; ether gained about 2.5% on the week to $1,478, Solana fell 6.4% to $57.82, and privacy coin Zcash dropped 14% to $730.58.",
+            "zh": "比特币周日约报48,051美元，七日涨约2.6%，但较12月9日短暂突破51,000美元的高点回落逾3,000美元，未能收复50,000美元。美联储加息与3.7%的美国通胀数据压制了反弹；同期以太坊 (ETH) 周涨约2.5%至1,478美元，Solana (SOL) 周跌6.4%至57.82美元，隐私币Zcash (ZEC) 周跌14%至730.58美元。"
+          },
+          "time": "2026-12-13T21:45:00Z",
+          "title": {
+            "en": "Bitcoin Ends Turbulent Week Up About 2.6% Near $48,000 as Zcash Falls 14%",
+            "zh": "比特币周涨约2.6%至4.8万美元附近，Zcash周跌14%"
+          }
+        },
+        {
+          "category": "regulation",
+          "id": "20261214-kalshi-scotus",
+          "sources": [
+            {
+              "name": "CoinDesk",
+              "url": "https://www.coindesk.com/policy/2026/12/13/kalshi-asks-scotus-not-to-step-in-yet-state-of-crypto"
+            },
+            {
+              "name": "TapeAndOdds",
+              "url": "https://www.tapeandodds.com/kalshi-supreme-court-brief-new-jersey/"
+            }
+          ],
+          "summary": {
+            "en": "Prediction market provider Kalshi, in a Dec. 7 brief responding to New Jersey's petition, asked the U.S. Supreme Court to hold off, arguing that recently finalized and pending Commodity Futures Trading Commission (CFTC) rules should be examined by lower courts first. Nevada took the opposite view the same week in appeals involving Crypto.com and Robinhood, urging the Court to resolve the circuit split; the Court has not indicated whether it will take the issue up.",
+            "zh": "预测市场 (Prediction Market) 平台Kalshi在回应新泽西州请愿的12月7日文件中，请美国最高法院暂缓审理，理由是商品期货交易委员会 (CFTC) 近期定稿及待定稿规则应先由下级法院审查。内华达州同周在涉及Crypto.com与Robinhood的上诉中持相反立场，敦促最高法院解决巡回法院之间的分歧；最高法院尚未表明是否受理。"
+          },
+          "time": "2026-12-13T19:30:00Z",
+          "title": {
+            "en": "Kalshi Asks Supreme Court to Hold Off on Prediction Markets as Nevada Urges Quick Review",
+            "zh": "Kalshi请最高法院暂缓审理预测市场案，内华达则敦促尽快介入"
+          }
+        },
+        {
+          "category": "tech",
+          "id": "20261214-n3xt",
+          "sources": [
+            {
+              "name": "CoinDesk",
+              "url": "https://www.coindesk.com/business/2026/12/13/blockchain-based-bank-n3xt-bets-on-full-reserve-banking-as-ai-threatens-to-speed-up-bank-runs"
+            },
+            {
+              "name": "YourKhabri",
+              "url": "https://yourkhabri.com/story/wyoming-blockchain-bank-n3xt-adopts-full-reserves-over-ai-bank-run-fea"
+            }
+          ],
+          "summary": {
+            "en": "N3XT's founders say fractional-reserve banking is ill-suited to money moving in seconds and AI agents withdrawing in unison; the bank makes no loans, backs deposits dollar-for-dollar with cash and short-term U.S. Treasuries, and settles dollar payments around the clock on a blockchain. Launched in December 2025 under a Wyoming special purpose depository institution charter, its deposits are not FDIC-insured, and it splits Treasury income 50-50 with eligible depositors.",
+            "zh": "N3XT创始人表示，部分准备金银行 (Fractional-Reserve Banking) 难以应对资金秒级移动与人工智能代理 (AI Agents) 同步提款的风险；该行不放贷，存款以现金和短期美国国债1:1背书，并通过区块链全天候结算美元支付。这家2025年12月在怀俄明州特殊目的存款机构牌照下开业的银行存款不受联邦存款保险公司 (FDIC) 保险，并将国债收益与符合条件的存款人五五分成。"
+          },
+          "time": "2026-12-13T17:56:00Z",
+          "title": {
+            "en": "Wyoming Blockchain Bank N3XT Bets on Full Reserves as AI Could Speed Up Bank Runs",
+            "zh": "怀俄明区块链银行N3XT坚持全额储备，称AI可能加速银行挤兑"
+          }
+        },
+        {
+          "category": "regulation",
+          "id": "20261214-a7-usdt",
+          "sources": [
+            {
+              "name": "The Block",
+              "url": "https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059"
+            },
+            {
+              "name": "Coinaligator",
+              "url": "https://coinaligator.com/news/2026-12-13-a7-russia-tether-usdt-sanctions-leak-ft/"
+            }
+          ],
+          "summary": {
+            "en": "The Financial Times, reviewing leaked files, reported that 169 wallets controlled by Moscow payments firm A7 took in $10.4 billion of Tether's USDT over six months of 2025, $10.8 billion in total, resold to Russian companies cut off from international banking that needed to pay for imports. Tether froze six of the wallets, in August and November 2025; the U.S. Treasury sanctioned A7 in August 2025 and designated the wider A7 Network a significant transnational criminal organization on Oct. 1.",
+            "zh": "《金融时报》 (Financial Times) 查阅泄露文件后报道，莫斯科支付公司A7的169个钱包在2025年六个月内接收104亿美元Tether稳定币 (USDT)，总额达108亿美元，并转售给被西方制裁切断国际银行渠道、需支付进口款的俄罗斯企业。Tether仅冻结其中6个钱包，冻结时点为2025年8月与11月；美国财政部已于2025年8月制裁A7，并于10月1日将更广泛的A7网络列为重大跨国犯罪组织。"
+          },
+          "time": "2026-12-13T17:01:42Z",
+          "title": {
+            "en": "FT Investigation: Sanctioned Russian Firm A7 Moved Over $10 Billion in USDT in Six Months",
+            "zh": "FT调查：受制裁俄罗斯公司A7六个月经手逾100亿美元USDT"
+          }
+        },
+        {
+          "category": "bitcoin",
+          "id": "20261214-casascius",
+          "sources": [
+            {
+              "name": "Crypto Briefing",
+              "url": "https://cryptobriefing.com/casascius-collectibles-move-634-btc/"
+            },
+            {
+              "name": "Mempool Brief",
+              "url": "https://mempoolbrief.com/articles/31-million-moves-from-casascius-addresses-as-quantum-debate-heats-up"
+            }
+          ],
+          "summary": {
+            "en": "Addresses linked to 29 Casascius physical bitcoins moved 634 BTC worth about $31 million on Saturday, including three 100 BTC bars and ten 25 BTC coins, with 26 addresses spent within two hours between 03:37 and 05:34 UTC. The blockchain cannot show whether holders peeled the tamper-evident holograms or why the funds moved; as of Dec. 12, 16,937 such early addresses had never been spent from, holding 33,839 BTC.",
+            "zh": "与29件Casascius实体比特币关联的地址周六转出634枚BTC，价值约3,100万美元，包括三块100 BTC金条与十枚25 BTC硬币，其中26个地址在03:37至05:34 UTC两小时内被花费。链上记录无法证明持有者是否撕开防篡改全息封条 (Tamper-Evident Hologram) 或转移原因；截至12月12日，仍有16,937个此类早期地址从未花费，持有33,839枚BTC。"
+          },
+          "time": "2026-12-13T17:00:39Z",
+          "title": {
+            "en": "Addresses Tied to 29 Casascius Collectibles Move 634 BTC in a Single Day",
+            "zh": "29件Casascius实体比特币关联地址单日转出634枚BTC"
+          }
+        },
+        {
+          "category": "solana",
+          "id": "20261214-hylo-auditor",
+          "sources": [
+            {
+              "name": "Crypto Briefing",
+              "url": "https://cryptobriefing.com/accretion-flagged-hylo-vulnerability-july-audit/"
+            },
+            {
+              "name": "OnchainBeat",
+              "url": "https://onchainbeat.com/news/2026/12/solana-protocol-hylo-kept-2-68-million-in-fees-from-a-9-86-million-exploit/"
+            }
+          ],
+          "summary": {
+            "en": "Security firm Accretion said Sunday that the stale-price flaw behind the Dec. 11 exploit of Hylo, which burned about $9.86 million in hyUSD, appeared in its July audit, was first rated Low, then lowered to Informational after Hylo acknowledged it, and that the assessment was wrong. Accretion said it weighed only small natural drift within an epoch and missed that an attacker could deliberately push the live hyloSOL rate; Hylo's direct losses were confined to the Earn Pool and the protocol remains paused.",
+            "zh": "安全公司Accretion周日表示，12月11日Hylo约986万美元攻击所利用的过期价格 (Stale Price) 漏洞曾出现在其7月审计报告中，最初评为低风险，Hylo确认知悉后降为信息级 (Informational)，并承认该评估错误。Accretion称其只考虑了同一周期 (Epoch) 内的自然小幅漂移，未预见攻击者可故意推高hyloSOL实时汇率；Hylo直接损失集中于Earn Pool，协议仍暂停。"
+          },
+          "time": "2026-12-13T15:39:55Z",
+          "title": {
+            "en": "Hylo Auditor Says It Flagged the Exploited Flaw in July but Misjudged the Risk",
+            "zh": "Hylo审计方承认7月已标记被利用漏洞，但低估了风险"
+          }
+        },
+        {
+          "category": "ethereum",
+          "id": "20261214-eth-staking-exit",
+          "sources": [
+            {
+              "name": "CoinDesk",
+              "url": "https://www.coindesk.com/tech/2026/12/13/ethereum-s-25-day-staking-wait-has-flipped-from-getting-in-to-getting-out"
+            },
+            {
+              "name": "Bitcoin.com News",
+              "url": "https://news.bitcoin.com/featured/ethereums-2-2b-staking-exodus-leaves-validators-waiting-27-days/"
+            }
+          ],
+          "summary": {
+            "en": "About 1.47 million ETH worth roughly $2.2 billion was queued to exit Ethereum staking on Sunday with a wait of 25 days and 11 hours, while only about 405,000 ETH was queued to enter, reversing October's roughly 1.5 million ETH waiting to start staking. The exit queue does not show whether holders plan to sell, move to another staking service or simply regain control; the network processes roughly 57,600 ETH a day through each queue.",
+            "zh": "周日约147万枚ETH、价值约22亿美元排队退出以太坊质押 (Staking)，等待时间为25天11小时，而排队进入的仅约40.5万枚ETH，与10月约150万枚ETH等待开始质押的情形逆转。退出队列本身不显示持有者是否打算出售、转投其他质押服务或仅取回控制权；网络每日约处理57,600枚ETH的进出。"
+          },
+          "time": "2026-12-13T15:29:00Z",
+          "title": {
+            "en": "Ethereum Staking Exit Queue Holds About 1.47 Million ETH With Wait Over 25 Days",
+            "zh": "以太坊质押退出队列约147万枚ETH，等待逾25天"
+          }
+        },
+        {
+          "category": "tech",
+          "id": "20261214-gate-bitway",
+          "sources": [
+            {
+              "name": "StalkChain",
+              "url": "https://stalkchain.com/news/bitway-btw-40b-fdv-four-wallets-hold-92-percent"
+            },
+            {
+              "name": "CryptoDetector",
+              "url": "https://cryptodetector.org/2026/12/13/gate-opens-inquiry-into-bitway-trading-after-zachxbt-alleges-price-manipulation/"
+            }
+          ],
+          "summary": {
+            "en": "Gate said Sunday it had opened an in-depth investigation into Bitway and BTW trading on its exchange, posted risk notices on the spot and perpetual pages and is closely monitoring the funding rate, without announcing a delisting, trading suspension or withdrawal freeze or finding wrongdoing. On-chain tracing ties about 90% of the 10 billion BTW supply to one address and contracts it funded or co-signs, with only about 718 million, or 7.2%, circulating; ZachXBT's allegation of 99% supply control and market manipulation remains unproven.",
+            "zh": "Gate周日表示已对Bitway项目及其平台上的BTW交易展开深入调查，在现货与永续合约页面发布风险提示并密切监控资金费率 (Funding Rate)，但未宣布下架、暂停交易或冻结提现，也未认定存在不当行为。链上追踪显示，100亿枚BTW中约90%与单一地址及其出资或共同签署的合约有关，流通量仅约7.18亿枚、占7.2%；ZachXBT关于控制99%供应及操纵市场的指控仍属未经证实的指控。"
+          },
+          "time": "2026-12-13T05:43:00Z",
+          "title": {
+            "en": "Gate Investigates Bitway and BTW Trading as Tracing Ties About 90% of Supply to One Address",
+            "zh": "Gate调查Bitway及BTW交易，链上追踪称约90%供应与单一地址有关"
+          }
+        },
+        {
+          "category": "regulation",
+          "id": "20261214-kdac",
+          "sources": [
+            {
+              "name": "crypto.news",
+              "url": "https://crypto.news/south-korea-approves-first-crypto-otc-brokerage-kdac/"
+            },
+            {
+              "name": "ChosunBiz",
+              "url": "https://www.chosun.com/english/market-money-en/2026/12/13/JT22B6CJPREN3HYIIM6CIOHCBQ/"
+            }
+          ],
+          "summary": {
+            "en": "South Korea's Financial Intelligence Unit on Dec. 13 accepted Korea Digital Asset Custody's change report, allowing it to add over-the-counter (OTC) brokerage beyond custody through an OTC desk and a brokerage bulletin board matching trades between existing custody clients. KDAC and its employees cannot act as counterparties, broker for other operators' clients or share order information; running an unregistered virtual asset business carries up to five years in prison or a 50 million won fine.",
+            "zh": "韩国金融情报分析院 (FIU) 12月13日接受韩国数字资产托管公司KDAC的变更报告，允许其在托管业务之外新增数字资产场外交易经纪 (OTC Brokerage)，通过场外柜台与经纪公告板撮合现有托管客户之间的交易。KDAC及其员工不得作为所撮合交易的对手方，也不得为其他运营商的客户经纪或共享订单信息；未经注册经营虚拟资产业务最高可判5年监禁或5,000万韩元罚款。"
+          },
+          "time": "2026-12-13T04:36:00Z",
+          "title": {
+            "en": "South Korea Clears KDAC for First Crypto OTC Brokerage, Limited to Existing Custody Clients",
+            "zh": "韩国批准KDAC开展首个加密场外经纪业务，仅限现有托管客户"
+          }
+        }
+      ]
+    },
+    {
       "date": "2026-12-13",
       "items": [
         {
@@ -3123,265 +3381,7 @@
           ]
         }
       ]
-    },
-    {
-      "date": "2026-11-30",
-      "items": [
-        {
-          "id": "20261130-solana-01",
-          "category": "solana",
-          "time": "2026-11-29T15:09:33Z",
-          "title": {
-            "zh": "三星钱包新增Solana与Sui网络USDC支持，覆盖约8200万台美国Galaxy设备",
-            "en": "Samsung Wallet adds USDC support on Solana and Sui, reaching about 82 million US Galaxy devices"
-          },
-          "summary": {
-            "zh": "三星钱包（Samsung Wallet）已上线Solana与Sui网络的USDC（美元稳定币）支持，符合条件的美国Galaxy用户可直接在钱包内持有、发送和接收USDC，无需安装独立加密钱包。Solana网络的USDC服务已于11月2日上线，Sui网络则提供免Gas费（gas-free）的点对点转账。合作方包括提供稳定币基础设施的Bastion与担任次级托管方的Coinbase Prime，服务覆盖约8200万台兼容的美国Galaxy设备。",
-            "en": "Samsung Wallet now supports USDC on the Solana and Sui networks, letting eligible US Galaxy users hold, send and receive the dollar-pegged stablecoin inside the built-in wallet without a separate crypto app. USDC on Solana went live on November 2, while the Sui integration offers gas-free peer-to-peer transfers. Bastion provides the stablecoin infrastructure and Coinbase Prime serves as sub-custodian; the service covers about 82 million compatible US Galaxy devices."
-          },
-          "sources": [
-            {
-              "name": "The Defiant",
-              "url": "https://thedefiant.io/converge/tradfi-and-fintech/samsung-wallet-supports-usdc-on-both-solana-and-sui"
-            },
-            {
-              "name": "KuCoin",
-              "url": "https://www.kucoin.com/news/flash/samsung-wallet-adds-support-for-solana-and-sui-network-usdc"
-            }
-          ]
-        },
-        {
-          "id": "20261130-bitcoin-01",
-          "category": "bitcoin",
-          "time": "2026-11-29T14:40:23Z",
-          "title": {
-            "zh": "MSCI将于今日收盘后把Strategy（MSTR）移出指数，指数基金或被迫抛售约1300万股",
-            "en": "MSCI to remove Strategy (MSTR) from indexes at today's close, forcing sale of about 13 million shares"
-          },
-          "summary": {
-            "zh": "指数编制机构MSCI将于11月30日收盘后把Strategy（MSTR）移出MSCI美国指数（MSCI USA Index），依据是针对“非经营性公司”（non-operating companies）的新准入规则。追踪相关指数的基金预计持有约1300万股MSTR，占流通股的3.1%，被迫抛售规模估计在10亿至28亿美元之间。Strategy持有约85万枚比特币（BTC），是全球最大的企业持币方；此次调整不要求公司出售比特币，但将使其失去指数带来的被动资金流入。",
-            "en": "Index provider MSCI will remove Strategy (MSTR) from the MSCI USA Index after the close of trading on November 30, under a new eligibility screen for \"non-operating companies.\" Funds tracking the affected benchmarks hold about 13 million Strategy shares, 3.1% of shares outstanding, implying forced selling estimated at $1 billion to $2.8 billion. Strategy holds about 850,364 bitcoin, making it the largest corporate holder; the change does not require the company to sell bitcoin, but it removes a steady source of passive demand."
-          },
-          "sources": [
-            {
-              "name": "Crypto Briefing",
-              "url": "https://cryptobriefing.com/strategy-msci-index-removal-monday/"
-            },
-            {
-              "name": "The Defiant",
-              "url": "https://thedefiant.io/converge/tradfi-and-fintech/msci-to-drop-strategy-from-key-indexes-at-monday-s-close"
-            }
-          ]
-        },
-        {
-          "id": "20261130-ethereum-01",
-          "category": "ethereum",
-          "time": "2026-11-29T14:09:22Z",
-          "title": {
-            "zh": "以太坊现货ETF连续九日净流出，累计5.93亿美元，以太币跌至约1647美元",
-            "en": "Spot Ether ETFs log ninth straight day of outflows, totalling $593 million, as ETH falls to about $1,647"
-          },
-          "summary": {
-            "zh": "美国以太坊现货ETF（Spot Ether ETF）11月27日再净流出6940万美元，为连续第九个交易日净流出，11月16日以来累计净流出约5.93亿美元，其中贝莱德（BlackRock）旗下ETHA占约4.84亿美元。以太币（ETH）11月28日收于约1646美元，11月累计下跌约27%，为2018年以来最差的11月表现。市场关注11月30日的月度收盘以及12月15日Glamsterdam升级的Hoodi测试网激活。",
-            "en": "US spot Ether ETFs lost $69.4 million on November 27, a ninth straight day of net outflows totalling about $592.7 million since November 16, with BlackRock's ETHA accounting for about $484.1 million. Ether closed November 28 near $1,646, down about 27% for the month — its weakest November since 2018. Attention now turns to the November 30 monthly close and the Glamsterdam upgrade's Hoodi testnet activation on December 15."
-          },
-          "sources": [
-            {
-              "name": "Blockchain Reporter",
-              "url": "https://blockchainreporter.net/ethereum-news-today/"
-            },
-            {
-              "name": "CoinTurk",
-              "url": "https://en.coin-turk.com/ethereum-whale-unlocks-18-million-after-4-years-etf-outflows-hit-592-million/"
-            }
-          ]
-        },
-        {
-          "id": "20261130-tech-01",
-          "category": "tech",
-          "time": "2026-11-29T12:43:00Z",
-          "title": {
-            "zh": "赵长鹏抨击Netflix剧集《The Altruists》“完全虚构”，称正咨询律师",
-            "en": "CZ slams Netflix's 'The Altruists' as 'outrageously false', says he is consulting lawyers"
-          },
-          "summary": {
-            "zh": "币安（Binance）创始人赵长鹏（CZ）在曼谷币安区块链周（Binance Blockchain Week）表示，Netflix关于FTX崩盘的剧集《The Altruists》对他的刻画“完全虚构”（outrageously false），并称正在咨询律师。剧中一幕描绘他教唆FTX创始人SBF抢先交易客户订单以让Alameda获利，剧集主创Graham Moore已公开承认没有证据表明赵长鹏曾施压FTX进行抢跑交易。赵长鹏称该剧可能意在为SBF争取特赦铺垫舆论，他本人仅见过SBF约五次。",
-            "en": "Binance founder Changpeng Zhao (CZ) said at Binance Blockchain Week in Bangkok that Netflix's FTX drama \"The Altruists\" portrays him in a way that is \"outrageously false\" and that he is consulting lawyers. One scene depicts him coaching FTX founder Sam Bankman-Fried to front-run customer orders for Alameda's benefit; series creator Graham Moore has publicly acknowledged there is no evidence Zhao ever pressured FTX to front-run. Zhao said he has met Bankman-Fried only about five times and suggested the show may be laying groundwork for a future pardon push."
-          },
-          "sources": [
-            {
-              "name": "CoinDesk",
-              "url": "https://www.coindesk.com/business/2026/11/29/former-binance-boss-cz-blasts-outrageously-false-netflix-ftx-show-the-altruists"
-            },
-            {
-              "name": "The Block",
-              "url": "https://www.theblock.co/news/business/2026-11-28-cz-says-netflixs-the-altruists-is-basically-defamation-says-he-is-talking-to-lawyers-447599"
-            }
-          ]
-        },
-        {
-          "id": "20261130-market-01",
-          "category": "market",
-          "time": "2026-11-29T08:10:25Z",
-          "title": {
-            "zh": "比特币11月跌约23.5%，创2022年6月以来最差单月，恐惧贪婪指数降至10",
-            "en": "Bitcoin down about 23.5% in November, worst month since June 2022, as Fear & Greed Index falls to 10"
-          },
-          "summary": {
-            "zh": "比特币（BTC）11月29日交投于约5.94万美元附近，11月累计下跌约23.5%，为2022年6月以来最差单月表现；11月21日曾触及约5.57万美元的月内低点。加密恐惧与贪婪指数（Crypto Fear & Greed Index）11月28日报10，处于“极度恐惧”（Extreme Fear）区间；链上分析显示约1110万枚比特币处于亏损状态，创历史纪录。本周市场关注11月30日的月度收盘以及12月8日至9日的美联储（FOMC）议息会议。",
-            "en": "Bitcoin traded near $59,400 on November 29, down about 23.5% for the month — its worst monthly performance since June 2022 — after touching a monthly low near $55,711 on November 21. The Crypto Fear & Greed Index printed 10 on November 28, deep in \"Extreme Fear\" territory, and on-chain data shows a record 11.1 million BTC now held at a loss. Markets now watch the November 30 monthly close and the Federal Reserve's December 8–9 meeting."
-          },
-          "sources": [
-            {
-              "name": "QUE.com",
-              "url": "https://que.com/bitcoins-brutal-november-down-23-as-fear-hits-rock-bottom-is-59000-the-floor/"
-            },
-            {
-              "name": "CryptoCompass",
-              "url": "https://cryptocompass.com/articles/bitcoin-price-prediction-november-down-23-5-percent-the-weakest-month-since-june-2022"
-            }
-          ]
-        },
-        {
-          "id": "20261130-solana-02",
-          "category": "solana",
-          "time": "2026-11-29T07:21:59Z",
-          "title": {
-            "zh": "Solana账户数据直接映射（Direct Mapping）于主网Epoch 1097激活，结束每指令多次拷贝",
-            "en": "Solana activates account data direct mapping on mainnet at epoch 1097, ending per-instruction copies"
-          },
-          "summary": {
-            "zh": "Solana客户端开发团队Anza宣布，账户数据直接映射（Account Data Direct Mapping）已于11月25日在主网Epoch 1097激活，程序可直接读写内存中的账户数据，无需再反复拷贝，每条指令最多可省去四次拷贝。该升级历经四年、三道特性门（feature gates）完成，为后续将跨程序调用（CPI）嵌套深度从4层提升至8层的SIMD-0268提案铺路。Solana基金会提示，少数直接读取账户字节或使用不安全代码的旧程序可能受影响，普通用户与验证者无需采取行动。",
-            "en": "Solana client developer Anza said account data direct mapping activated on mainnet at epoch 1097 on November 25, letting programs read and write account data where it already sits in memory instead of copying it in and out — up to four copies per instruction. The change completes a four-year effort across three feature gates and clears the way for SIMD-0268, which would raise cross-program invocation (CPI) nesting depth from four to eight. The Solana Foundation warns a small number of older programs that read account bytes directly or use unsafe code could break; ordinary users and validators need take no action."
-          },
-          "sources": [
-            {
-              "name": "TSN",
-              "url": "https://tsnmedia.org/solana-direct-mapping/"
-            },
-            {
-              "name": "Solana Compass",
-              "url": "https://solanacompass.com/news/solana-direct-mapping-is-set-to-activate-on-mainnet-at-epoch-1097-ending-account-data-copies"
-            }
-          ]
-        },
-        {
-          "id": "20261130-ethereum-02",
-          "category": "ethereum",
-          "time": "2026-11-28T22:59:19Z",
-          "title": {
-            "zh": "Vitalik呼吁勿急于推进Glamsterdam升级，Hoodi测试网定于12月15日激活",
-            "en": "Buterin urges caution on Glamsterdam as Hoodi testnet activation is set for December 15"
-          },
-          "summary": {
-            "zh": "以太坊（Ethereum）联合创始人Vitalik Buterin 11月28日表示，承认EIP-8037提案的Gas定价调整可能破坏部分已部署智能合约的抱怨是合理的，并强调“鉴于其破坏性，Glamsterdam不应被仓促推进”。以太坊核心开发者11月26日已决定保留EIP-8037现有规范，并将Glamsterdam在Hoodi测试网的激活时间定为12月15日19:12 UTC，同时把测试网区块Gas上限提升至2亿。安全机构ChainSecurity 11月18日的评估共发现200项兼容性问题，其中3项为高危，主网激活时间尚未确定。",
-            "en": "Ethereum co-founder Vitalik Buterin said on November 28 that complaints about EIP-8037's gas repricing breaking some deployed smart contracts were valid, adding that \"given its breaking nature, Glamsterdam should not be rushed.\" Core developers agreed on November 26 to keep the EIP-8037 specification unchanged and scheduled Glamsterdam's Hoodi testnet activation for December 15 at 19:12 UTC, lifting the testnet's block gas limit to 200 million. A ChainSecurity assessment dated November 18 found 200 compatibility issues, three rated high severity; no mainnet date has been set."
-          },
-          "sources": [
-            {
-              "name": "WEEX",
-              "url": "https://www.weex.com/news/detail/vitalik-buterin-warns-against-rushing-ethereum-gas-change-that-could-break-some-contracts-de7mdu490ripl4bdmv3gadx2"
-            },
-            {
-              "name": "Coindoo",
-              "url": "https://coindoo.com/ethereum-plans-up-to-8x-gas-hikes-heres-what-breaks/"
-            }
-          ]
-        },
-        {
-          "id": "20261130-solana-03",
-          "category": "solana",
-          "time": "2026-11-28T17:33:33Z",
-          "title": {
-            "zh": "Anza紧急呼吁Solana主网节点立即升级至Agave v4.4.2，涉QUIC网络库修复",
-            "en": "Anza urges Solana mainnet nodes to upgrade to Agave v4.4.2 immediately in urgent QUIC fix"
-          },
-          "summary": {
-            "zh": "Solana客户端开发团队Anza 11月27日晚紧急呼吁所有运行Agave客户端的主网节点立即升级至v4.4.2，称“不要等待，立即升级”，适用范围包括已质押与未质押节点及RPC节点。此次更新主要升级了验证者之间传输交易数据所用的QUIC网络库（quinn），并修复了未确认数据包（unacked packets）处理问题；Anza同时表示网络运行正常，未确认存在攻击或故障。截至11月28日凌晨，约57.2%的质押权重已运行新版本。",
-            "en": "Solana client developer Anza issued an urgent call late on November 27 for all mainnet nodes running the Agave client to upgrade to v4.4.2 immediately — \"don't wait, upgrade now\" — covering staked and unstaked nodes as well as RPC nodes. The release mainly updates the QUIC networking library validators use to exchange transactions, including a fix for handling large numbers of unacknowledged packets; Anza said clusters were safe and running normally, with no confirmed attack or outage. About 57.2% of stake had moved to the new version by early November 28."
-          },
-          "sources": [
-            {
-              "name": "Solana Compass",
-              "url": "https://solanacompass.com/news/anza-tells-all-solana-mainnet-agave-nodes-to-upgrade-to-v442-now-staked-or-unstaked"
-            },
-            {
-              "name": "CryptoQuorum",
-              "url": "https://cryptoquorum.com/solana-agave-v4-4-2-validator-upgrade/"
-            }
-          ]
-        },
-        {
-          "id": "20261130-regulation-01",
-          "category": "regulation",
-          "time": "2026-11-25T22:20:02Z",
-          "title": {
-            "zh": "美参议员Warren与Van Hollen致信SEC，要求撤销加密募资新规与代币化股票豁免",
-            "en": "Senators Warren and Van Hollen urge SEC to scrap crypto fundraising rule and tokenized-stock exemption"
-          },
-          "summary": {
-            "zh": "美国参议员Elizabeth Warren与Chris Van Hollen 11月24日致信美国证券交易委员会（SEC）主席Paul Atkins，要求撤销拟议的“加密资产监管规则”（Regulation Crypto Assets）以及9月17日给予代币化证券交易平台（Tokenized Securities Venues）的豁免。信中称，前者允许加密项目在无SEC审查、部分情况下无财务报表的情况下募资，最高可达7500万美元；后者则可能形成缺乏投资者保护的“影子股市”。SEC未予置评；相关豁免已吸引包括OKX与洲际交易所（ICE）合资平台在内的五家机构申请使用。",
-            "en": "US Senators Elizabeth Warren and Chris Van Hollen wrote to SEC Chair Paul Atkins on November 24 urging the agency to rescind its proposed \"Regulation Crypto Assets\" rule and withdraw a September 17 order exempting tokenized securities venues (TSVs) from parts of securities law. The senators argue the fundraising rule would let crypto projects raise up to $75 million with no SEC review and, in some cases, no financial statements, while the TSV exemption could create a \"shadow stock market\" outside investor protections. The SEC declined to comment; five firms, including an OKX–ICE joint venture, have filed to operate under the exemption."
-          },
-          "sources": [
-            {
-              "name": "The Block",
-              "url": "https://www.theblock.co/news/regulation/2026-11-25-warren-van-hollen-lead-push-scrap-sec-regulation-crypto-innovation-exemption-446756"
-            },
-            {
-              "name": "US Senate Banking Committee",
-              "url": "https://www.banking.senate.gov/newsroom/minority/warren-van-hollen-and-colleagues-call-on-sec-to-rescind-efforts-to-create-special-treatment-for-crypto-assets-and-tokenized-securities"
-            }
-          ]
-        },
-        {
-          "id": "20261130-regulation-02",
-          "category": "regulation",
-          "time": "2026-11-25T16:02:07Z",
-          "title": {
-            "zh": "乌克兰议会通过加密市场法案，2027年7月起对加密收益征税23%",
-            "en": "Ukraine's parliament passes crypto market law, taxing crypto gains at 23% from July 2027"
-          },
-          "summary": {
-            "zh": "乌克兰议会（Verkhovna Rada）11月25日以271票通过虚拟资产市场法案，首次为加密交易建立完整法律与税收框架，法案将于2027年7月1日生效，仍待总统签署。法案规定个人加密收益缴纳18%个人所得税加5%军事税，2028年前适用5%加5%的优惠税率；加密资产发行与交易免征增值税，监管职责由国家证券与股票市场委员会与乌克兰国家银行分担。议员预计该法案每年可为财政带来约150亿格里夫纳（约3.3亿美元）收入。",
-            "en": "Ukraine's parliament, the Verkhovna Rada, passed a virtual-assets market law on November 25 with 271 votes in favour, creating the country's first comprehensive legal and tax framework for crypto; it takes effect on July 1, 2027, pending the president's signature. Individuals will pay 18% income tax plus a 5% military levy on crypto profits, with a preferential 5% plus 5% rate until 2028; issuing and exchanging virtual assets will be exempt from VAT. Oversight is split between the securities regulator and the National Bank of Ukraine, and lawmakers expect about 15 billion hryvnias (around $330 million) in added budget revenue."
-          },
-          "sources": [
-            {
-              "name": "CoinDesk",
-              "url": "https://www.coindesk.com/business/2026/11/25/ukrainian-lawmakers-pass-crypto-tax-and-regulation-bill-expected-to-bring-in-usd330-million"
-            },
-            {
-              "name": "The Block",
-              "url": "https://www.theblock.co/news/regulation/2026-11-25-ukraine-passes-crypto-market-law-with-332-million-revenue-target-446182"
-            }
-          ]
-        },
-        {
-          "id": "20261130-market-02",
-          "category": "market",
-          "time": "2026-11-24T12:36:00Z",
-          "title": {
-            "zh": "美国比特币现货ETF 11月净流出47.1亿美元，创历史单月纪录",
-            "en": "US spot Bitcoin ETFs see record $4.71 billion in November outflows"
-          },
-          "summary": {
-            "zh": "美国比特币现货ETF（Spot Bitcoin ETF）11月23日单日净流出约5.70亿美元，为连续第五个交易日净流出，11月累计净流出达47.1亿美元，超过6月45.1亿美元的前纪录，创下产品2024年1月推出以来的最差单月。其中贝莱德（BlackRock）旗下IBIT单日流出5.09亿美元，11月累计流出约39.9亿美元。资金持续外流之际，比特币价格回落至6万美元附近，11月仍有数个交易日，月度流出总额可能进一步扩大。",
-            "en": "US spot Bitcoin ETFs shed $569.7 million on November 23, a fifth straight day of outflows that pushed November's net withdrawals to $4.71 billion — surpassing June's $4.51 billion record and marking the worst month since the funds launched in January 2024. BlackRock's IBIT accounted for $509 million of the day's redemptions and about $3.99 billion for the month. With several trading sessions still left in November, the monthly total could grow further as bitcoin trades near $60,000."
-          },
-          "sources": [
-            {
-              "name": "CoinDesk",
-              "url": "https://www.coindesk.com/daybook-us/2026/11/24/bitcoin-drops-as-november-spot-etf-outflows-increase-to-record-usd4-71-billion"
-            },
-            {
-              "name": "Cointelegraph",
-              "url": "https://cointelegraph.com/markets/bitcoin-etfs-bleed-ibit-shares-gain"
-            }
-          ]
-        }
-      ]
     }
   ],
-  "updated": "2026-12-13"
+  "updated": "2026-12-14"
 }
