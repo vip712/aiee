@@ -1,6 +1,310 @@
 {
   "days": [
     {
+      "date": "2026-12-15",
+      "items": [
+        {
+          "id": "20261215-market-slide",
+          "category": "market",
+          "time": "2026-12-14T22:22:00Z",
+          "title": {
+            "zh": "加密市场周一再度走弱，比特币跌破4.7万美元、24小时清算超3.2亿美元",
+            "en": "Crypto Slides Again Monday as Bitcoin Falls Below $47,000 and Liquidations Top $320 Million"
+          },
+          "summary": {
+            "zh": "12月14日晚间，比特币 (Bitcoin) 跌2.44%至约46,423美元，以太坊 (Ethereum) 跌3.03%至约1,425美元，Solana跌1.67%至约56.5美元，风险偏好再度降温。过去24小时加密市场清算 (Liquidations) 超过3.2亿美元，比特币 dominance（市值占比）升至约55.6%，显示资金继续向比特币集中、山寨币承压。",
+            "en": "By Monday evening, Bitcoin had fallen 2.44% to about $46,423, Ether 3.03% to about $1,425 and Solana 1.67% to about $56.5 as risk appetite softened again. Crypto liquidations topped $320 million in 24 hours, while Bitcoin dominance rose to about 55.6%, showing capital concentrating in Bitcoin as altcoins stayed under pressure."
+          },
+          "sources": [
+            {
+              "name": "The Motley Fool",
+              "url": "https://www.fool.com/coverage/stock-market-today/2026/12/14/crypto-market-today-dec-14-crypto-slides-as-risk-off-mood-prevails/"
+            },
+            {
+              "name": "FXStreet",
+              "url": "https://www.fxstreet.com/analysis/bitcoin-slides-below-46-900-as-40-000-retest-looms-gold-could-see-lower-3-000s-as-oil-rebounds-202612141201"
+            }
+          ]
+        },
+        {
+          "id": "20261215-hegota-devnet",
+          "category": "ethereum",
+          "time": "2026-12-14T18:30:43Z",
+          "title": {
+            "zh": "以太坊Hegotá开发网devnet-0启动，跨执行层与共识层测试抗量子签名",
+            "en": "Ethereum Launches Hegotá Devnet-0 to Test Post-Quantum Signatures Across Both Layers"
+          },
+          "summary": {
+            "zh": "以太坊开发者12月14日启动 Hegotá devnet-0（开发网，非公开测试网），11:20 UTC创世、含4,200名验证者 (Validators)，并在13:28 UTC切换至Hegotá规则。开发网测试帧交易 (Frame Transactions)、leanSPHINCS签名与验证者抗量子密钥登记；前一升级 Glamsterdam 仍以2027年1月26日为主网目标、12月15日在Hoodi测试网激活。",
+            "en": "Ethereum developers launched Hegotá devnet-0, a developer network rather than a public testnet, on December 14, starting at 11:20 UTC with 4,200 validators and switching to Hegotá rules at 13:28 UTC. It tests frame transactions, leanSPHINCS signatures and post-quantum validator key registration, while the prior Glamsterdam upgrade still targets January 26, 2027 for mainnet after a December 15 Hoodi activation."
+          },
+          "sources": [
+            {
+              "name": "ad-hoc-news",
+              "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/ethereum-price-hegot-devnet-0-goes-live-across-both-ethereum-layers/70672017"
+            },
+            {
+              "name": "EtherWorld",
+              "url": "https://etherworld.co/glamsterdam-retains-january-26-mainnet-target-acdt-107-confirms/"
+            }
+          ]
+        },
+        {
+          "id": "20261215-bitwise-italy",
+          "category": "market",
+          "time": "2026-12-14T15:27:16Z",
+          "title": {
+            "zh": "Bitwise计划2027年1月11日在意大利向零售投资者推出10只加密ETP",
+            "en": "Bitwise Plans 10 Crypto ETPs for Italian Retail Investors on Borsa Italiana from January 11"
+          },
+          "summary": {
+            "zh": "Bitwise 12月14日宣布，计划在意大利证券交易所 (Borsa Italiana) ETFplus市场向零售投资者 (Retail Investors) 提供10只加密交易所交易产品 (ETPs)，涵盖比特币、以太坊、Solana、XRP等，预期2027年1月11日起交易。上市仍须交易所准入 (Admission to Trading)，且底层加密资产须在欧盟 MiCA 框架范围内。",
+            "en": "Bitwise announced on December 14 that it plans to offer 10 crypto exchange-traded products to retail investors on Borsa Italiana's ETFplus market, covering Bitcoin, Ether, Solana, XRP and more, with trading expected from January 11, 2027. The listings remain subject to admission to trading, and the underlying crypto assets must fall within the EU's MiCA framework."
+          },
+          "sources": [
+            {
+              "name": "GlobeNewswire",
+              "url": "https://www.globenewswire.com/news-release/2026/12/14/3420441/0/en/bitwise-aims-to-expand-retail-access-to-crypto-etps-on-borsa-italiana.html"
+            },
+            {
+              "name": "CCN",
+              "url": "https://www.ccn.com/news/crypto/xrp-bitcoin-ethereum-reach-2-8-million-italian-crypto-bitwise-january/"
+            }
+          ]
+        },
+        {
+          "id": "20261215-solana-pq",
+          "category": "solana",
+          "time": "2026-12-14T15:25:00Z",
+          "title": {
+            "zh": "Solana公布抗量子进展：原型集群达1.8万TPS，目标2027年3月31日主网资产安全",
+            "en": "Solana Post-Quantum Prototype Sustains 18k TPS as March 31, 2027 Mainnet Target Holds"
+          },
+          "summary": {
+            "zh": "Solana 12月14日更新称，Anza的 Agave 抗量子 (Post-Quantum) 原型集群在全部使用抗量子签名时维持约18,000 TPS，Squads已在主网实现 Falcon-512 签名。新增提案 SIMD-0759、SIMD-0742 与 SIMD-0714 分别涉及抗量子签名付费、交易上限由4,096字节提至8,192字节及更高效的密码学验证，均为提案而非已激活功能。",
+            "en": "Solana said on December 14 that Anza's Agave post-quantum prototype cluster sustains about 18,000 TPS with every signature using post-quantum cryptography, while Squads has a working Falcon-512 signer on mainnet. New proposals SIMD-0759, SIMD-0742 and SIMD-0714 cover post-quantum signing and fee payment, doubling the transaction limit to 8,192 bytes, and more efficient cryptographic verification; they are proposals, not activated features."
+          },
+          "sources": [
+            {
+              "name": "Solana",
+              "url": "https://solana.com/news/post-quantum-update-december-14"
+            },
+            {
+              "name": "ad-hoc-news",
+              "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/solana-price-post-quantum-security-update-adds-live-testing-and-new-proposals/70671995"
+            }
+          ]
+        },
+        {
+          "id": "20261215-fdic-genius",
+          "category": "regulation",
+          "time": "2026-12-14T14:02:02Z",
+          "title": {
+            "zh": "FDIC通过GENIUS法案最终规则，银行稳定币子公司须1:1储备、两日内赎回",
+            "en": "FDIC Finalizes GENIUS Act Rule: 1:1 Reserves and Two-Day Redemption for Bank Stablecoin Subsidiaries"
+          },
+          "summary": {
+            "zh": "美国联邦存款保险公司 (FDIC) 董事会12月10日一致通过实施 GENIUS 法案的最终规则，允许其监管的州立银行通过子公司发行支付稳定币 (Payment Stablecoins)，2027年1月18日与法案同步生效。发行方须持有不低于流通量的储备 (Reserves)、至少500万美元资本，并在两个工作日内赎回；储备存款保险不穿透至代币持有人。",
+            "en": "The FDIC board unanimously approved its final GENIUS Act rule on December 10, letting state banks it supervises issue payment stablecoins through subsidiaries, effective January 18, 2027 alongside the law itself. Issuers must hold reserves at least equal to coins outstanding, keep at least $5 million in capital and redeem within two business days, while deposit insurance on reserves does not pass through to token holders."
+          },
+          "sources": [
+            {
+              "name": "Banking Exchange",
+              "url": "https://m.bankingexchange.com/news-feed/item/10737-fdic-finalizes-genius-act-rule-for-bank-stablecoin-issuers"
+            },
+            {
+              "name": "ChainBrief",
+              "url": "https://chainbrief.app/en/articles/2026-12-11-fdic-final-genius-rule-bank-stablecoin-subsidiaries/"
+            }
+          ]
+        },
+        {
+          "id": "20261215-circle-pq",
+          "category": "tech",
+          "time": "2026-12-14T14:00:02Z",
+          "title": {
+            "zh": "Circle设定2027年3月31日抗量子目标，先加固USDC等最敏感密钥",
+            "en": "Circle Targets March 31, 2027 to Harden Most Sensitive USDC Keys Against Quantum Threats"
+          },
+          "summary": {
+            "zh": "Circle 12月14日表示，目标在2027年3月31日前加固 USDC、EURC、Arc 等八项产品中最敏感的密钥 (Keys)，包括高价值管理、铸造 (Minting) 与托管密钥，并呼吁生态同日做好抗量子 (Post-Quantum) 准备。公司本周还将推出开放的 PQ Key Registry 供钱包预先登记所有权证明；USDC与EURC持有人目前无需采取行动。",
+            "en": "Circle said on December 14 that it targets March 31, 2027 to harden the most sensitive keys across USDC, EURC, Arc and five other products, including high-value administration, minting and custody keys, and urged the ecosystem to be post-quantum ready by the same date. It will also launch an open PQ Key Registry this week for wallets to record ownership proofs in advance, while USDC and EURC holders need take no action now."
+          },
+          "sources": [
+            {
+              "name": "Circle",
+              "url": "https://www.circle.com/blog/circles-post-quantum-readiness-targets"
+            },
+            {
+              "name": "crypto.news",
+              "url": "https://crypto.news/circle-sets-march-2027-target-to-secure-usdc-against-quantum-threats/"
+            }
+          ]
+        },
+        {
+          "id": "20261215-strategy-500",
+          "category": "bitcoin",
+          "time": "2026-12-14T13:08:05Z",
+          "title": {
+            "zh": "Strategy再买500枚比特币至85.35万枚，优先股回购额度提至50亿美元",
+            "en": "Strategy Buys Another 500 Bitcoin to 853,500 BTC and Raises Preferred Buyback Cap to $5 Billion"
+          },
+          "summary": {
+            "zh": "Strategy 12月14日向美国证监会 (SEC) 提交文件称，上周以均价47,590美元买入500枚比特币 (Bitcoin)，总持仓升至853,500枚，累计成本约643.5亿美元、均价75,392美元。同期公司以3.072亿美元回购 STRC 优先股 (Preferred Stock)，并将回购授权由40亿美元提高至50亿美元，资金主要来自增发普通股。",
+            "en": "Strategy said in a December 14 SEC filing that it bought 500 bitcoin last week at an average $47,590, lifting holdings to 853,500 BTC accumulated for about $64.35 billion at an average $75,392. It also spent $307.2 million repurchasing STRC preferred shares and raised the buyback authorization from $4 billion to $5 billion, funded mainly by common-stock sales."
+          },
+          "sources": [
+            {
+              "name": "The Block",
+              "url": "https://www.theblock.co/news/business/2026-12-14-dots-dont-panic-michael-saylor-strategy-bitcoin-ends-nine-week-losing-streak-455132"
+            },
+            {
+              "name": "Cointelegraph",
+              "url": "https://cointelegraph.com/news/strategy-500-bitcoin-buy-buyback-program-5-billion"
+            }
+          ]
+        },
+        {
+          "id": "20261215-efg-solana",
+          "category": "solana",
+          "time": "2026-12-14T12:34:10Z",
+          "title": {
+            "zh": "瑞士EFG银行在Solana完成首批代币化产品实盘交易",
+            "en": "Swiss Private Bank EFG Completes First Live Tokenized Trades on Solana"
+          },
+          "summary": {
+            "zh": "瑞士私人银行 EFG Bank 在 Solana 上完成首批代币化金融产品实盘试点 (Live Pilot Trades)：一笔代币化结构性票据 (Structured Note) 与一笔代币化货币市场基金 (Money Market Fund)。SBI Digital Markets 负责铸造代币并担任交易对手，代币进入 EFG 自行控制的 Fireblocks 钱包；交易规模未披露，尚未宣布面向客户的商业推出。",
+            "en": "Swiss private bank EFG Bank completed its first live pilot trades of tokenized financial products on Solana: a tokenized structured note and a tokenized money market fund. SBI Digital Markets minted the tokens and acted as counterparty, with tokens delivered into EFG's own Fireblocks wallet; trade sizes were not disclosed and no client rollout has been announced."
+          },
+          "sources": [
+            {
+              "name": "crypto.news",
+              "url": "https://crypto.news/efg-bank-first-tokenized-trades-solana-sbi-fireblocks/"
+            },
+            {
+              "name": "Blockonomi",
+              "url": "https://blockonomi.com/swiss-private-bank-efg-keeps-the-keys-in-first-solana-tokenised-trades/"
+            }
+          ]
+        },
+        {
+          "id": "20261215-vitalik-reversibility",
+          "category": "ethereum",
+          "time": "2026-12-14T11:08:52Z",
+          "title": {
+            "zh": "Vitalik提出“自选可逆性”：单钥转账可设两天撤销窗口",
+            "en": "Vitalik Buterin Floats 'Choose Your Own Reversibility' With Two-Day Window to Revert Transfers"
+          },
+          "summary": {
+            "zh": "以太坊联合创始人 Vitalik Buterin 12月13日发文称，加密金融不应是零可逆性 (Zero Reversibility)，而应让用户自选可逆规则，例如单钥 (Single Key) 批准的转账在两天内可撤销。该想法目前只是社交媒体提案，尚无对应以太坊改进提案 (EIP) 或已激活的协议变更，智能合约钱包已有类似延迟功能。",
+            "en": "Ethereum co-founder Vitalik Buterin wrote on December 13 that crypto finance should not mean zero reversibility but let users choose their own rules, such as a two-day window to revert a transfer approved by a single key. The idea is currently a social-media proposal with no associated Ethereum Improvement Proposal or activated protocol change, though smart-contract wallets already offer similar delay features."
+          },
+          "sources": [
+            {
+              "name": "Decrypt",
+              "url": "https://decrypt.co/385038/vitalik-buterin-crypto-lets-you-choose-your-own-reversibility"
+            },
+            {
+              "name": "Crypto Briefing",
+              "url": "https://cryptobriefing.com/vitalik-buterin-two-day-cancellation-window/"
+            }
+          ]
+        },
+        {
+          "id": "20261215-btc-block",
+          "category": "bitcoin",
+          "time": "2026-12-14T07:54:00Z",
+          "title": {
+            "zh": "比特币区块980,072装入11,423笔交易创2015年以来最多，手续费仅约80美元",
+            "en": "Bitcoin Block 980,072 Packs 11,423 Transactions, Most Since 2015, for About $80 in Fees"
+          },
+          "summary": {
+            "zh": "AntPool 12月14日02:51 UTC挖出的比特币区块 (Block) 980,072 包含11,423笔交易，为2015年8月以来单块最多、历史第二多。其中约11,400笔是 Runes 协议代币 UNCOMMON•GOODS 的自动铸造 (Mints)，全块手续费合计仅约0.0017 BTC、约80美元。",
+            "en": "Bitcoin block 980,072, mined by AntPool at 02:51 UTC on December 14, contained 11,423 transactions, the most in a single block since August 2015 and the second-most ever. About 11,400 were automated mints of the Runes token UNCOMMON•GOODS, and total fees for the block were only about 0.0017 BTC, roughly $80."
+          },
+          "sources": [
+            {
+              "name": "CoinDesk",
+              "url": "https://www.coindesk.com/markets/2026/12/14/bitcoin-block-packs-11-423-transactions-most-since-2015-yet-generates-just-usd80-in-fees"
+            },
+            {
+              "name": "OnchainBeat",
+              "url": "https://onchainbeat.com/news/2026/12/runes-mints-fill-bitcoin-block-with-11-423-transactions/"
+            }
+          ]
+        },
+        {
+          "id": "20261215-forced-selling",
+          "category": "market",
+          "time": "2026-12-14T06:29:00Z",
+          "title": {
+            "zh": "10x Research称比特币强制抛售已结束，但成交量萎缩令反弹未获确认",
+            "en": "10x Research Says Bitcoin Forced Selling Is Over, but Thin Volume Leaves Rebound Unproven"
+          },
+          "summary": {
+            "zh": "10x Research 12月14日称，比特币12月初的强制抛售 (Forced Selling) 已告一段落，12月5日低点40,864美元落在其此前39,000–41,000美元区间内，美国现货比特币ETF (Spot Bitcoin ETFs) 上周净流入约5.709亿美元、结束六周流出。该机构同时警告成交量大幅萎缩显示卖家退场而非买家进场，跌破40,864美元将使其判断失效。",
+            "en": "10x Research said on December 14 that Bitcoin's early-December forced selling appears over, with the December 5 low of $40,864 inside its earlier $39,000–$41,000 range and U.S. spot Bitcoin ETFs drawing about $570.9 million last week to end a six-week outflow streak. It warned that sharply thinner volume shows sellers stepping back rather than buyers arriving, and a break below $40,864 would invalidate the call."
+          },
+          "sources": [
+            {
+              "name": "CoinDesk",
+              "url": "https://www.coindesk.com/markets/2026/12/14/bitcoin-s-forced-selling-is-over-says-analyst-who-called-the-crash-from-usd126-000"
+            },
+            {
+              "name": "CryptoWisser",
+              "url": "https://www.cryptowisser.com/news/bitcoin-etfs-snap-6-week-outflow-streak-with-5709m-inflow/"
+            }
+          ]
+        },
+        {
+          "id": "20261215-sbi-kbank",
+          "category": "regulation",
+          "time": "2026-12-14T05:26:54Z",
+          "title": {
+            "zh": "韩国Kbank与日本SBI签约测试日韩稳定币汇款，使用日元稳定币JPYSC",
+            "en": "Korea's Kbank and Japan's SBI to Test Stablecoin Remittances Using Yen Stablecoin JPYSC"
+          },
+          "summary": {
+            "zh": "韩国互联网银行 Kbank 12月14日宣布与日本 SBI Holdings 签署谅解备忘录 (MOU)，将与 SBI Shinsei Bank 共同研究使用日元稳定币 (Yen Stablecoin) JPYSC 的日韩汇款结构与测试程序。Kbank 的 Swap Pool 模型旨在把传统一至五个工作日的跨境汇款缩短至数秒或数分钟；韩国商业推出仍待本国稳定币法律框架。",
+            "en": "South Korean internet bank Kbank said on December 14 it signed a memorandum of understanding with Japan's SBI Holdings to work with SBI Shinsei Bank on remittance structures and testing using JPYSC, a yen-denominated stablecoin. Kbank's Swap Pool model aims to cut conventional one-to-five-business-day cross-border transfers to seconds or minutes, while a Korean commercial launch still awaits a domestic stablecoin legal framework."
+          },
+          "sources": [
+            {
+              "name": "The Korea Herald",
+              "url": "https://www.koreaherald.com/article/10968856"
+            },
+            {
+              "name": "The Korea Times",
+              "url": "https://www.koreatimes.co.kr/business/banking-finance/20261214/kbank-partners-with-japans-sbi-holdings-for-stablecoin-remittance"
+            }
+          ]
+        },
+        {
+          "id": "20261215-shrincs",
+          "category": "tech",
+          "time": "2026-12-14T05:16:00Z",
+          "title": {
+            "zh": "BitGo CEO警告比特币SHRINCS有状态签名为省区块空间牺牲安全",
+            "en": "BitGo CEO Warns Bitcoin's SHRINCS Stateful Signatures Trade Security for Block Space"
+          },
+          "summary": {
+            "zh": "BitGo 首席执行官 Mike Belshe 警告，比特币抗量子 (Post-Quantum) 草案 SHRINCS 的紧凑有状态签名 (Stateful Signatures) 约548字节，但钱包一旦因旧备份、数据库回滚或 HSM 故障重复使用密钥，安全性即崩溃。他主张优先采用约5,777字节的无状态 (Stateless) 签名并相应调整区块容量；SHRINCS 目前仍为公开审查中的草案。",
+            "en": "BitGo CEO Mike Belshe warned that SHRINCS, a draft post-quantum scheme for Bitcoin, offers compact stateful signatures of about 548 bytes but loses security if a wallet ever reuses a key after a stale backup, database rollback or HSM failover. He argued for prioritizing stateless signatures of about 5,777 bytes and sizing block capacity around them; SHRINCS remains a draft under public review."
+          },
+          "sources": [
+            {
+              "name": "CoinDesk",
+              "url": "https://www.coindesk.com/tech/2026/12/14/bitcoin-s-shrincs-quantum-plan-could-actually-shrink-wallet-security-one-crypto-ceo-warns"
+            },
+            {
+              "name": "Unchained",
+              "url": "https://unchainedcrypto.com/bitgos-mike-belshe-says-bitcoin-should-size-blocks-around-quantum-signatures-not-vice-versa/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-14",
       "items": [
         {
@@ -3123,265 +3427,7 @@
           ]
         }
       ]
-    },
-    {
-      "date": "2026-12-01",
-      "items": [
-        {
-          "id": "20261201-regulation-01",
-          "category": "regulation",
-          "time": "2026-11-30T22:00:00Z",
-          "title": {
-            "zh": "莫斯科交易所12月1日启动比特币、以太坊与USDT现货交易，USDT交易征收22%增值税",
-            "en": "Moscow Exchange opens spot Bitcoin, Ether and USDT trading on December 1; USDT trades carry 22% VAT"
-          },
-          "summary": {
-            "zh": "莫斯科交易所（Moscow Exchange）与SPB交易所定于12月1日启动比特币（Bitcoin）、以太坊（Ether）与USDT的现货交易，通过现有证券市场基础设施与经纪商接入，普通投资者每年通过每家经纪商的购买上限为30万卢布。俄罗斯国家清算中心确认，USDT交易将征收22%的增值税（VAT），而比特币与以太坊因被归类为数字货币而免税，该征税安排暂定覆盖12月全月。",
-            "en": "Moscow Exchange and SPB Exchange are set to begin spot trading in Bitcoin, Ether and USDT on December 1, routed through existing stock-market infrastructure with access via brokers; non-qualified residents face a 300,000-ruble annual purchase cap per broker. Russia's National Clearing Centre confirmed USDT trades will carry a 22% value-added tax, while Bitcoin and Ether are exempt as digital currencies, with the tax treatment provisionally covering December."
-          },
-          "sources": [
-            {
-              "name": "TokenPost",
-              "url": "https://www.tokenpost.com/news/business/65390"
-            },
-            {
-              "name": "AltcoinGordon",
-              "url": "https://altcoingordon.com/moscow-exchange-charge-22-vat-usdt-trades-starting-december-1/"
-            }
-          ]
-        },
-        {
-          "id": "20261201-market-01",
-          "category": "market",
-          "time": "2026-11-30T21:57:00Z",
-          "title": {
-            "zh": "比特币12月开局跌破5.9万美元，创纪录的11月ETF资金流出与看跌期权占优",
-            "en": "Bitcoin opens December below $59,000 after record November ETF outflows as put options dominate"
-          },
-          "summary": {
-            "zh": "比特币（Bitcoin）在12月开局跌破5.9万美元，11月累计下跌约23%，为2022年6月以来表现最差的月份，并录得连续第八周下跌。美国现货比特币ETF（Spot Bitcoin ETF）11月净流出57.8亿美元，创单月历史新高，其中11月27日单日流出3.89亿美元。衍生品市场同样偏空，Deribit上看跌期权（Put Options）成交量接近看涨期权（Call Options）的两倍，12月4日到期的5.8万美元看跌期权持仓量居首。",
-            "en": "Bitcoin opened December below $59,000 after falling about 23% in November, its worst month since June 2022 and an eighth consecutive weekly decline. US spot Bitcoin ETFs recorded a record $5.78 billion in net outflows for November, including $389 million on November 27 alone. Derivatives traders also turned defensive, with put options on Deribit trading at nearly twice the volume of calls and the December 4 $58,000 put holding the largest open interest."
-          },
-          "sources": [
-            {
-              "name": "CoinDesk",
-              "url": "https://www.coindesk.com/markets/2026/11/30/bitcoin-set-for-november-drop-as-stocks-rebound-options-traders-turn-to-puts"
-            },
-            {
-              "name": "FXStreet",
-              "url": "https://www.fxstreet.com/cryptocurrencies/news/bitcoins-eight-week-losing-streak-puts-december-recovery-in-doubt-bitfinex-202611302150"
-            }
-          ]
-        },
-        {
-          "id": "20261201-bitcoin-01",
-          "category": "bitcoin",
-          "time": "2026-11-30T15:48:00Z",
-          "title": {
-            "zh": "美国现货比特币ETF单周净流出16.4亿美元，连续第五周失血",
-            "en": "US spot Bitcoin ETFs shed $1.64 billion in a week, extending outflows to five straight weeks"
-          },
-          "summary": {
-            "zh": "美国现货比特币ETF（Spot Bitcoin ETF）在11月23日至27日的感恩节缩短交易周内净流出16.4亿美元，为连续第五周净流出。尽管单周总额低于前一周的17.9亿美元，但日均流出额上升约15%至4.11亿美元，显示机构抛售力度并未减弱。贝莱德（BlackRock）的IBIT单周流出13.4亿美元，占全行业流出量的约82%。",
-            "en": "US spot Bitcoin ETFs recorded $1.64 billion in net outflows during the Thanksgiving-shortened week of November 23-27, a fifth consecutive week of redemptions. Although the weekly total was smaller than the prior week's $1.79 billion, average daily outflows rose about 15% to $411 million, showing institutional selling has not eased. BlackRock's IBIT accounted for $1.34 billion of the week's redemptions, about 82% of the total."
-          },
-          "sources": [
-            {
-              "name": "Bitcoin.com News",
-              "url": "https://news.bitcoin.com/bitcoin-etf/bitcoin-etfs-shed-1-64b-outflows-jump-15-losing-streak-5-weeks/"
-            },
-            {
-              "name": "Investorideas",
-              "url": "https://www.investorideas.com/news/2026/cryptocurrency/11301-bitcoin-diverges-from-us-equity-rally-amid-record-5-78b-monthly-etf-outflows-ahead-of-december-fed-decision.asp"
-            }
-          ]
-        },
-        {
-          "id": "20261201-regulation-02",
-          "category": "regulation",
-          "time": "2026-11-30T10:00:00Z",
-          "title": {
-            "zh": "美国SEC与CFTC迎来12月加密规则意见截止期，CLARITY法案仍陷僵局",
-            "en": "SEC and CFTC face December crypto comment deadlines as CLARITY Act stays stalled"
-          },
-          "summary": {
-            "zh": "在美国国会市场结构法案CLARITY Act（《数字资产市场清晰法案》）仍陷僵局之际，美国证券交易委员会（SEC）与商品期货交易委员会（CFTC）正通过现有职权推进加密规则。SEC关于注册投顾与基金持有加密资产的托管规则提案意见征集将于12月7日截止，CFTC关于零售加密交易的征求意见将于12月14日截止。此外，货币监理署（OCC）实施《GENIUS法案》的支付型稳定币最终规则定于2027年1月18日生效。",
-            "en": "With Congress's CLARITY Act market-structure bill still stalled, the US Securities and Exchange Commission and Commodity Futures Trading Commission are advancing crypto rules under their existing powers. Comments on the SEC's proposed crypto custody rules for registered advisers and funds are due December 7, while the CFTC's request for input on retail crypto transactions closes December 14. Separately, the OCC's final payment stablecoin rules implementing the GENIUS Act are scheduled to take effect on January 18, 2027."
-          },
-          "sources": [
-            {
-              "name": "crypto.news",
-              "url": "https://crypto.news/what-the-sec-and-cftc-can-do-while-the-clarity-act-stalls/"
-            },
-            {
-              "name": "Harvard Law Forum",
-              "url": "https://corpgov.law.harvard.edu/2026/11/05/sec-proposes-significant-changes-to-custody-rules-and-introduces-framework-for-custody-of-crypto-assets/"
-            }
-          ]
-        },
-        {
-          "id": "20261201-market-02",
-          "category": "market",
-          "time": "2026-11-30T09:00:00Z",
-          "title": {
-            "zh": "Ripple今日解锁2026年最后一批10亿枚XRP，市场关注再锁定比例",
-            "en": "Ripple unlocks final 1 billion XRP of 2026 from escrow today"
-          },
-          "summary": {
-            "zh": "Ripple于12月1日零时（UTC）解锁2026年最后一批10亿枚XRP，涉及四份托管合约，分别为1亿、2亿、3亿与4亿枚XRP，按当前价格名义价值约9.38亿美元。过去12个月中，Ripple每月解锁10亿枚XRP并平均将7亿枚重新锁定，若12月延续这一模式，约3亿枚XRP将留在托管之外。XRP Ledger数据显示，目前仍有约311亿枚XRP锁定在托管合约中。",
-            "en": "Ripple unlocks its final scheduled batch of 1 billion XRP for 2026 at 00:00 UTC on December 1, across four escrow contracts holding 100 million, 200 million, 300 million and 400 million XRP, worth about $938 million at current prices. Over the past 12 months Ripple has re-locked about 700 million of each monthly 1 billion release; repeating that pattern would leave roughly 300 million XRP outside escrow. XRP Ledger data shows about 31.1 billion XRP remains locked in escrow contracts."
-          },
-          "sources": [
-            {
-              "name": "NewsBTC",
-              "url": "https://www.newsbtc.com/news/ripple/ripple-xrp-unlock-december-2026/"
-            },
-            {
-              "name": "CoinPaper",
-              "url": "https://coinpaper.com/39489/ripple-to-unlock-1-billion-xrp-on-december-1-could-xrp-price-face-more-pressure"
-            }
-          ]
-        },
-        {
-          "id": "20261201-market-03",
-          "category": "market",
-          "time": "2026-11-30T08:00:00Z",
-          "title": {
-            "zh": "KuCoin下线门罗币XMR全部现货交易对，提币窗口保留至12月31日",
-            "en": "KuCoin delists all Monero spot pairs; withdrawals open until December 31"
-          },
-          "summary": {
-            "zh": "KuCoin已于11月30日8时（UTC）下线门罗币（Monero, XMR）的全部四个现货交易对，包括XMR/USDT、XMR/USDC、XMR/ETH与XMR/BTC，充值已永久关闭，理由仅为“平台政策”。XMR提币服务将保留至12月31日8时（UTC），但交易所表示网络出现问题时可能提前关闭，逾期未提余额或被兑换为稳定币且不作保证。XMR在消息公布后明显下跌。",
-            "en": "KuCoin has delisted all four Monero (XMR) spot trading pairs - XMR/USDT, XMR/USDC, XMR/ETH and XMR/BTC - at 08:00 UTC on November 30, with deposits permanently closed, citing only 'platform policies'. Withdrawals remain open until 08:00 UTC on December 31, though KuCoin warned they could close earlier if network problems arise, and leftover balances may be converted to stablecoins without guarantee. XMR fell sharply after the announcement."
-          },
-          "sources": [
-            {
-              "name": "KuCoin",
-              "url": "https://www.kucoin.com/news/flash/kucoin-announces-delisting-of-monero-xmr-on-november-30-2026"
-            },
-            {
-              "name": "AltcoinBuzz",
-              "url": "https://www.altcoinbuzz.io/kucoin-is-delisting-monero-what-happens-to-xmr-holders"
-            }
-          ]
-        },
-        {
-          "id": "20261201-market-04",
-          "category": "market",
-          "time": "2026-11-30T05:59:00Z",
-          "title": {
-            "zh": "预测市场看淡年底行情，比特币、以太坊与Solana均被押注继续下跌",
-            "en": "Prediction markets price further declines for Bitcoin, Ether and Solana into year-end"
-          },
-          "summary": {
-            "zh": "Polymarket与Kalshi上的预测市场显示，投资者对比特币（Bitcoin）、以太坊（Ethereum）与Solana年底前的走势愈发悲观。数据显示，比特币年底前触及5.5万美元的概率为57%，以太坊跌至1500美元的概率为59%，Solana跌至60美元的概率为48%，而三者升至9万美元、3000美元与140美元的概率均仅约3%。分析认为，这种信心缺失可能延缓资金回流，不过极端悲观情绪也可能放大任何利好消息带来的反弹。",
-            "en": "Prediction markets on Polymarket and Kalshi show investors growing pessimistic about Bitcoin, Ether and Solana into year-end. Traders price a 57% chance Bitcoin touches $55,000, a 59% chance Ether falls to $1,500 and a 48% chance Solana reaches $60 before December 31, while the odds of the three rising to $90,000, $3,000 and $140 respectively sit near 3%. Analysts say the confidence gap could slow the return of capital, though widespread pessimism can also amplify any rebound on positive surprises."
-          },
-          "sources": [
-            {
-              "name": "CoinTribune",
-              "url": "https://www.cointribune.com/en/bitcoin-ethereum-and-solana-face-bearish-outlooks/"
-            },
-            {
-              "name": "Big5Capital",
-              "url": "https://www.big5capital.com/weekly-crypto-market-outlook-bitcoin-below-60k-record-etf-outflows-extreme-fear-30-november-2026/"
-            }
-          ]
-        },
-        {
-          "id": "20261201-ethereum-01",
-          "category": "ethereum",
-          "time": "2026-11-30T05:05:00Z",
-          "title": {
-            "zh": "现货以太坊ETF连续第九周净流出，九周累计流出达28.7亿美元",
-            "en": "Spot Ether ETFs log ninth straight week of outflows, $2.87 billion out over nine weeks"
-          },
-          "summary": {
-            "zh": "美国现货以太坊ETF（Spot Ether ETF）在11月23日至27日净流出2.87亿美元，连续第九周失血，追平此前八周的最长纪录。自9月28日以来，九周累计净流出达28.7亿美元，以太币（ETH）同期下跌37.6%。贝莱德（BlackRock）的ETHA单周流出2.54亿美元，占该类别流出量的近90%。",
-            "en": "US spot Ether ETFs recorded $287 million in net outflows in the week of November 23-27, a ninth consecutive week of withdrawals that ties the previous record streak of eight weeks. Cumulative net outflows since September 28 total $2.87 billion, while Ether has fallen 37.6% over the same period. BlackRock's ETHA led the week's redemptions at $254 million, nearly 90% of the category's total."
-          },
-          "sources": [
-            {
-              "name": "TokenPost",
-              "url": "https://www.tokenpost.com/news/investing/64787"
-            },
-            {
-              "name": "KCEX",
-              "url": "https://blog.kcex.com/crypto-insights/ether-etf-nine-week-outflow-streak-record-farside-november-2026/"
-            }
-          ]
-        },
-        {
-          "id": "20261201-solana-01",
-          "category": "solana",
-          "time": "2026-11-25T10:23:00Z",
-          "title": {
-            "zh": "日本SBI与三井住友金融集团携手Solana基金会，合资公司SBI Solana Global正式运营",
-            "en": "Japan's SBI and SMFG launch SBI Solana Global joint venture with Solana Foundation"
-          },
-          "summary": {
-            "zh": "日本SBI控股（SBI Holdings）、三井住友金融集团（SMFG）与Solana基金会（Solana Foundation）宣布完成合资协议，原SBI R3 Japan公司以“SBI Solana Global”之名全面启动运营。合资公司将围绕稳定币（Stablecoin）支付、金融资产与现实世界资产（RWA）代币化以及链上资产管理四大业务展开，先在日本建立业务基础，再拓展至亚洲及全球市场。SBI与SMFG合计资产超过2.3万亿美元，客户超过8000万。",
-            "en": "Japan's SBI Holdings, Sumitomo Mitsui Financial Group and the Solana Foundation have completed agreements to launch a joint venture, with SBI R3 Japan beginning full-scale operations as SBI Solana Global. The venture will focus on four areas: stablecoin payments, tokenization of financial and real-world assets, and on-chain asset management, starting in Japan before expanding across Asia and globally. SBI and SMFG hold more than $2.3 trillion in combined assets and serve over 80 million customers."
-          },
-          "sources": [
-            {
-              "name": "The Block",
-              "url": "https://www.theblock.co/news/business/2026-11-25-japans-sbi-smfg-tap-solana-stablecoin-tokenization-joint-venture-446131"
-            },
-            {
-              "name": "SMFG",
-              "url": "https://www.smfg.co.jp/news_e/pdf/e20261125_01.pdf"
-            }
-          ]
-        },
-        {
-          "id": "20261201-ethereum-02",
-          "category": "ethereum",
-          "time": "2026-11-24T14:30:00Z",
-          "title": {
-            "zh": "以太坊基金会将协议安全团队扩至两倍，优先应对AI与量子计算威胁",
-            "en": "Ethereum Foundation doubles protocol security team to tackle AI and quantum threats"
-          },
-          "summary": {
-            "zh": "以太坊基金会（Ethereum Foundation）宣布将其协议安全团队规模扩大一倍，并把抵御人工智能（AI）与量子计算威胁列为最高优先级，称这轮升级“比合并（The Merge）更难、时间更少”。基金会已选定基于哈希的密码学（Hash-based Cryptography）替代现有的椭圆曲线签名，覆盖验证者签名、钱包账户迁移与Rollup数据可用性三个层面。研究员Justin Drake提出的目标是在2028年12月完成过渡，基金会内部则暂定2029年，将于明年1月复核时间表。",
-            "en": "The Ethereum Foundation has doubled its protocol security team and made defending against artificial intelligence and quantum computing threats its top priority, calling the overhaul harder than the Merge with less time available. After more than a year of evaluation, the foundation now backs hash-based cryptography to replace elliptic-curve signatures across validator signing, wallet migration and rollup data availability. Researcher Justin Drake has proposed completing the transition by December 2028, while the foundation's internal target remains 2029, pending a timeline review in January."
-          },
-          "sources": [
-            {
-              "name": "Cointelegraph",
-              "url": "https://cointelegraph.com/news/ethereum-foundation-doubles-protocol-security-team-amid-ai-quantum-overhaul"
-            },
-            {
-              "name": "Unchained",
-              "url": "https://unchainedcrypto.com/ethereum-foundation-puts-quantum-and-ai-threats-first-doubles-its-protocol-security-team/"
-            }
-          ]
-        },
-        {
-          "id": "20261201-tech-01",
-          "category": "tech",
-          "time": "2026-11-24T13:17:00Z",
-          "title": {
-            "zh": "贝莱德在香港推出首只代币化货币市场基金，规模约1亿美元",
-            "en": "BlackRock launches first tokenized money market fund in Hong Kong at about $100 million"
-          },
-          "summary": {
-            "zh": "贝莱德（BlackRock）推出其在香港及亚太地区的首只代币化货币市场基金——贝莱德港元数字流动性基金（BlackRock HKD Digital Liquidity Fund），截至11月20日规模约1亿美元。专业投资者可使用受监管的港元稳定币HKDAP申购与赎回，零售投资者则使用常规港元；渣打银行（Standard Chartered）与蚂蚁国际（Ant International）为种子投资者，渣打同时担任托管人、行政管理人与代币化代理。",
-            "en": "BlackRock has launched its first tokenized money market fund in Hong Kong and the Asia-Pacific region, the BlackRock HKD Digital Liquidity Fund, with about $100 million in assets as of November 20. Professional investors can subscribe and redeem using HKDAP, a regulated Hong Kong dollar-backed stablecoin, while retail investors use conventional Hong Kong dollars. Standard Chartered and Ant International seeded the fund, with Standard Chartered also serving as custodian, administrator and tokenization agent."
-          },
-          "sources": [
-            {
-              "name": "The Block",
-              "url": "https://www.theblock.co/news/business/2026-11-24-blackrock-opens-tokenized-money-market-fund-with-100-million-in-assets-to-hong-kong-investors-445524"
-            },
-            {
-              "name": "Cointelegraph",
-              "url": "https://cointelegraph.com/news/blackrock-launches-tokenized-money-market-fund-stablecoins-hong-kong"
-            }
-          ]
-        }
-      ]
     }
   ],
-  "updated": "2026-12-14"
+  "updated": "2026-12-15"
 }
