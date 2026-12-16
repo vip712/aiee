@@ -1,6 +1,310 @@
 {
   "days": [
     {
+      "date": "2026-12-17",
+      "items": [
+        {
+          "id": "20261217-usdt-flips-eth",
+          "category": "ethereum",
+          "time": "2026-12-16T21:30:00Z",
+          "title": {
+            "zh": "USDT市值再度超越ETH，升至加密市场第二",
+            "en": "Tether's USDT Overtakes Ether Again as Crypto's Second-Largest Token by Market Cap"
+          },
+          "summary": {
+            "zh": "12月16日20:22 UTC，USDT市值约1715亿美元，高于ETH约1655亿美元，ETH年内跌幅已超过一半。CoinDesk数据亦显示USDT约1720亿美元、ETH约1670亿美元，排名互换主要源于ETH下跌而非USDT大幅扩张。",
+            "en": "At 20:22 UTC on Dec. 16, USDT's market cap was about $171.5 billion against Ether's $165.5 billion, with ETH down more than half in 2026. CoinDesk data put USDT near $172 billion and ETH near $167 billion, a flip driven mainly by Ether's slide rather than USDT growth."
+          },
+          "sources": [
+            {
+              "name": "CoinDesk",
+              "url": "https://www.coindesk.com/daybook-us/2026/12/16/ether-s-slump-leaves-tether-s-usdt-as-crypto-s-second-largest-token"
+            },
+            {
+              "name": "CoinMarketCap",
+              "url": "https://coinmarketcap.com/academy/article/tether-overtakes-ethereum-second-largest-crypto"
+            }
+          ]
+        },
+        {
+          "id": "20261217-solana-defi-concentration",
+          "category": "solana",
+          "time": "2026-12-16T20:48:00Z",
+          "title": {
+            "zh": "Solana DeFi锁仓约38亿美元，六大应用占前50协议63%",
+            "en": "Solana DeFi Holds About $3.8 Billion as Six Apps Account for 63% of Top-50 Protocol TVL"
+          },
+          "summary": {
+            "zh": "DefiLlama数据显示，12月16日Solana去中心化金融（DeFi）总锁仓价值（TVL）约38亿美元，Jupiter、Kamino、Sanctum、Raydium、Jito与Binance Staked SOL合计约50.2亿美元，占前50协议TVL约63%。同期Solana周去中心化交易所（DEX）成交量降至62.63亿美元，为2024年9月以来最低周水平。",
+            "en": "DefiLlama data put Solana DeFi total value locked at about $3.8 billion on Dec. 16, with Jupiter, Kamino, Sanctum, Raydium, Jito and Binance Staked SOL holding about $5.02 billion, roughly 63% of the top 50 protocols' TVL. Weekly Solana DEX volume also fell to $6.263 billion, its lowest weekly level since September 2024."
+          },
+          "sources": [
+            {
+              "name": "BSCN",
+              "url": "https://bsc.news/post/solana-defi-top-protocols-tvl"
+            },
+            {
+              "name": "Kriptofoni",
+              "url": "https://www.kriptofoni.com/en/solana-dex-volume-stablecoin-rwa-on-chain-analysis/"
+            }
+          ]
+        },
+        {
+          "id": "20261217-btc-below-43k-etf-outflows",
+          "category": "market",
+          "time": "2026-12-16T16:18:09Z",
+          "title": {
+            "zh": "比特币跌破4.3万美元，现货ETF四日流出近7.8亿美元",
+            "en": "Bitcoin Falls Below $43,000 as Spot ETFs Log Nearly $778 Million in Four-Day Outflows"
+          },
+          "summary": {
+            "zh": "比特币12月16日一度跌破4.3万美元，日内跌幅超过4%，年内已腰斩。美国现货比特币ETF（Spot Bitcoin ETF）12月15日净流出2.508亿美元，连续四个交易日累计流出近7.78亿美元，恐惧与贪婪指数（Fear & Greed Index）仅为6。",
+            "en": "Bitcoin briefly fell below $43,000 on Dec. 16, down more than 4% on the day and more than half in 2026. U.S. spot Bitcoin ETFs saw $250.8 million in net outflows on Dec. 15, taking four-session withdrawals to nearly $778 million, while the Fear & Greed Index stood at 6."
+          },
+          "sources": [
+            {
+              "name": "Decrypt",
+              "url": "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market"
+            },
+            {
+              "name": "The Economic Times",
+              "url": "https://economictimes.indiatimes.com/world/business/why-are-bitcoin-ethereum-and-altcoins-crashing-today-btc-usd-nears-42000-and-eth-usd-falls-to-1300-as-extreme-fear-grips-the-crypto-market-heres-what-traders-need-to-know/articleshow/136798014.cms"
+            }
+          ]
+        },
+        {
+          "id": "20261217-eth-staking-exit-queue",
+          "category": "ethereum",
+          "time": "2026-12-16T15:55:00Z",
+          "title": {
+            "zh": "以太坊质押退出队列升至152万ETH，为2026年最高",
+            "en": "Ethereum Staking Exit Queue Reaches 1.52 Million ETH, Highest of 2026"
+          },
+          "summary": {
+            "zh": "ValidatorQueue数据显示，12月16日以太坊质押（Staking）退出队列约152万ETH，价值约20.9亿美元，等待时间约26天，为进入队列约30.06万ETH的五倍以上。质押服务商Figment称队列主要来自少数大户的一次性移动，目前仍有约4450万ETH处于质押状态，占供应量36.42%。",
+            "en": "ValidatorQueue data showed about 1.52 million ETH, worth roughly $2.09 billion, waiting to exit staking on Dec. 16, with a wait of about 26 days and more than five times the roughly 300,600 ETH in the entry queue. Staking provider Figment attributed the build-up mainly to one-off moves by large holders, while about 44.5 million ETH remained staked, or 36.42% of supply."
+          },
+          "sources": [
+            {
+              "name": "MaxBit",
+              "url": "https://maxbit.cc/news/ethereum-staking-exit-queue-2026-high-152-million-eth"
+            },
+            {
+              "name": "XShorts",
+              "url": "https://xshorts.news/news/ethereum-staking-holds-firm-as-1-52-million-eth-await-exit"
+            }
+          ]
+        },
+        {
+          "id": "20261217-initia-third-exploit",
+          "category": "tech",
+          "time": "2026-12-16T14:43:35Z",
+          "title": {
+            "zh": "Initia两月内第三次遭攻击，350万美元USDC被盗后停链",
+            "en": "Initia Halts Chain After Third Exploit in Under Two Months Drains $3.5 Million in USDC"
+          },
+          "summary": {
+            "zh": "Initia称攻击者利用MoveVM漏洞冒充任意链上地址，冒充治理地址解除USDC跨链转出限额，盗走约350万美元USDC并在以太坊换成DAI。Initia一层网络（Layer 1）于12月16日12:56 UTC停块，多个Rollup亦暂停，这是该网络不到两个月内的第三次重大攻击。",
+            "en": "Initia said an attacker exploited a MoveVM flaw to impersonate any on-chain address, posed as governance to lift USDC outbound limits, and stole about $3.5 million in USDC before converting it to DAI on Ethereum. The Layer 1 halted at 12:56 UTC on Dec. 16 and several rollups were paused, in the network's third major attack in under two months."
+          },
+          "sources": [
+            {
+              "name": "The Block",
+              "url": "https://www.theblock.co/news/ecosystems/2026-12-16-initia-hit-with-3-5-million-exploit-third-attack-in-less-two-months-455821"
+            },
+            {
+              "name": "OnchainBeat",
+              "url": "https://onchainbeat.com/news/2026/12/initia-hacked-again-3-5m-usdc-drained-via-movevm-bug/"
+            }
+          ]
+        },
+        {
+          "id": "20261217-coinbase-us-stock-perps",
+          "category": "market",
+          "time": "2026-12-16T11:45:00Z",
+          "title": {
+            "zh": "Coinbase向美国用户开放57只股票与ETF永续合约",
+            "en": "Coinbase Opens 57 Stock and ETF Perpetual Futures to U.S. Traders"
+          },
+          "summary": {
+            "zh": "Coinbase在其受监管美国衍生品平台上线57只永续合约（Perpetual Futures），覆盖55只股票及SPY、QQQ两只ETF，工作日24小时交易、无到期日、现金结算。美国用户需通过期货经纪商（FCM）接入，该产品同时面临针对CFTC单股永续合约权限的诉讼挑战。",
+            "en": "Coinbase listed 57 perpetual futures on its regulated U.S. derivatives platform, covering 55 stocks plus the SPY and QQQ ETFs, trading 24 hours on weekdays with no expiry and cash settlement. U.S. traders access them through futures commission merchants, while the product faces a court challenge to the CFTC's authority over single-stock perps."
+          },
+          "sources": [
+            {
+              "name": "The Block",
+              "url": "https://www.theblock.co/news/business/2026-12-15-coinbase-stock-perps-the-us-57-listings-jpmorgan-visa-tesla-455631"
+            },
+            {
+              "name": "Unchained",
+              "url": "https://unchainedcrypto.com/us-traders-can-now-bet-on-apple-nvidia-and-55-more-stocks-and-etfs-through-coinbase-perps/"
+            }
+          ]
+        },
+        {
+          "id": "20261217-omnipair-exploit",
+          "category": "solana",
+          "time": "2026-12-16T11:30:36Z",
+          "title": {
+            "zh": "Solana协议Omnipair V1被盗约16.5万美元，团队设90%返还期限",
+            "en": "Solana Protocol Omnipair Loses About $165,000 From V1 Pools, Sets 90% Return Deadline"
+          },
+          "summary": {
+            "zh": "Omnipair称其V1于12月14日遭攻击，26个池被盗约16.5万美元；CertiK估算为27个池约15.5万美元。V1已切换为只减仓模式（Reduce-Only），团队提出攻击者在12月18日12:00 UTC前返还90%可保留10%作为赏金，事后报告与流动性提供者（LP）回收方案尚未公布。",
+            "en": "Omnipair said its V1 was exploited on Dec. 14, with about $165,000 taken from 26 pools, while CertiK estimated $155,000 across 27 pools. V1 is in reduce-only mode, and the team offered the attacker a 10% bounty for returning 90% by 12:00 UTC on Dec. 18, with a post-mortem and LP recovery path still pending."
+          },
+          "sources": [
+            {
+              "name": "Coindaro",
+              "url": "https://www.coindaro.com/omnipair-exploit-v1-pools-solana-bounty-deadline/"
+            },
+            {
+              "name": "Crypto Bulletin",
+              "url": "https://cryptobulletin.info/omnipair-exploit-165k-solana-pools-dec-16/"
+            }
+          ]
+        },
+        {
+          "id": "20261217-dormant-btc-record",
+          "category": "bitcoin",
+          "time": "2026-12-16T01:10:44Z",
+          "title": {
+            "zh": "沉睡至少15年的2.31万枚比特币30天内转移，创纪录",
+            "en": "Record 23,100 Bitcoin Dormant for at Least 15 Years Moves in 30 Days, Galaxy Says"
+          },
+          "summary": {
+            "zh": "Galaxy Research称，截至12月14日的30天内，至少沉睡15年的2.31万枚比特币发生链上转移，为此前30天纪录的10倍，其中2.025万枚来自2009至2010年的405个区块奖励。Galaxy此前追踪显示相关资金多迁往未暴露公钥（Public Key）的新地址，未发现转入交易所的证据。",
+            "en": "Galaxy Research said 23,100 Bitcoin dormant for at least 15 years moved on-chain in the 30 days through Dec. 14, ten times the previous 30-day record, including 20,250 BTC from 405 block rewards mined in 2009 and 2010. Galaxy's earlier tracing found coins moving to fresh addresses without exposed public keys and no evidence of transfers to exchanges."
+          },
+          "sources": [
+            {
+              "name": "Cointelegraph",
+              "url": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy"
+            },
+            {
+              "name": "MaxBit",
+              "url": "https://maxbit.cc/news/dormant-bitcoin-23100-moved-30-days-galaxy"
+            }
+          ]
+        },
+        {
+          "id": "20261217-boe-stablecoin-framework",
+          "category": "regulation",
+          "time": "2026-12-15T20:44:48Z",
+          "title": {
+            "zh": "英格兰银行发布系统性英镑稳定币最终规则，保留400亿英镑发行上限",
+            "en": "Bank of England Finalizes Systemic Sterling Stablecoin Rules With £40 Billion Issuance Cap"
+          },
+          "summary": {
+            "zh": "英格兰银行12月15日发布系统性英镑稳定币（Stablecoin）最终框架，每只稳定币发行量临时上限为400亿英镑，发行方至少30%储备须存放在央行无息账户，至多70%可投六个月内到期的英国国债。规则还要求24小时内按面值赎回且禁止向持有人付息，生效仍待英国通过相关次级立法。",
+            "en": "The Bank of England published its final framework for systemic sterling stablecoins on Dec. 15, with a temporary £40 billion issuance cap per coin, at least 30% of reserves in non-interest-bearing central bank deposits and up to 70% in UK government debt maturing within six months. Issuers must redeem at par within 24 hours and may not pay interest to holders, with the rules awaiting UK secondary legislation to take effect."
+          },
+          "sources": [
+            {
+              "name": "The Block",
+              "url": "https://www.theblock.co/news/regulation/2026-12-15-bank-england-keeps-40-billion-cap-final-uk-stablecoin-framework-455499"
+            },
+            {
+              "name": "Cointelegraph",
+              "url": "https://cointelegraph.com/news/bank-of-england-final-rules-systemic-sterling-stablecoins"
+            }
+          ]
+        },
+        {
+          "id": "20261217-wisdomtree-tokenized-etf",
+          "category": "regulation",
+          "time": "2026-12-15T17:37:29Z",
+          "title": {
+            "zh": "SEC工作人员向WisdomTree发出代币化ETF无行动函",
+            "en": "SEC Staff Issues No-Action Letter for WisdomTree Tokenized ETF Shares"
+          },
+          "summary": {
+            "zh": "美国证券交易委员会（SEC）投资管理部工作人员12月15日表示，若WisdomTree按申请所述发行和交易代币化份额（Tokenized Shares），不会建议采取执法行动。传统份额与代币化份额属同一类别、权利相同并可一比一转换，但该函仅为工作人员立场，并非SEC批准或新规。",
+            "en": "SEC Division of Investment Management staff said on Dec. 15 they would not recommend enforcement action if WisdomTree issues and trades tokenized shares as described in its request. Traditional and tokenized shares would be one class with identical rights and one-for-one conversion, though the letter is a staff position, not Commission approval or a new rule."
+          },
+          "sources": [
+            {
+              "name": "The Block",
+              "url": "https://www.theblock.co/news/regulation/2026-12-15-sec-no-action-letter-opens-door-wisdomtrees-tokenized-500-company-etf-455657"
+            },
+            {
+              "name": "Cryptonews",
+              "url": "https://cryptonews.com/news/sec-wisdomtree-tokenized-etf-no-action-letter/"
+            }
+          ]
+        },
+        {
+          "id": "20261217-strategy-strc-overissue",
+          "category": "bitcoin",
+          "time": "2026-12-15T14:55:00Z",
+          "title": {
+            "zh": "Strategy承认STRC优先股发行过量，已回购约37亿美元",
+            "en": "Strategy Admits It Over-Issued STRC Preferred Stock After About $3.7 Billion in Buybacks"
+          },
+          "summary": {
+            "zh": "Strategy投资者关系主管承认公司在2月至5月市场热情时过量发行高收益优先股STRC，募资后几乎立即用于买入比特币。公司此后已回购3810万股STRC，耗资约37.1亿美元，资金多来自出售普通股，其比特币买入亦明显放缓。",
+            "en": "Strategy's head of investor relations admitted the company over-issued its high-yield STRC preferred stock between February and May and spent the proceeds almost immediately on Bitcoin. It has since repurchased 38.1 million STRC shares for about $3.71 billion, funded mostly by common-stock sales, while Bitcoin purchases have slowed sharply."
+          },
+          "sources": [
+            {
+              "name": "CoinDesk",
+              "url": "https://www.coindesk.com/markets/2026/12/15/saylor-s-strategy-acknowledges-mistakes-we-did-over-issue-strc"
+            },
+            {
+              "name": "Cointelegraph",
+              "url": "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns"
+            }
+          ]
+        },
+        {
+          "id": "20261217-certik-2026-losses",
+          "category": "tech",
+          "time": "2026-12-15T13:50:00Z",
+          "title": {
+            "zh": "CertiK：2026年Web3安全损失达96.2亿美元，创纪录",
+            "en": "CertiK Records Record $9.62 Billion in 2026 Web3 Security Losses"
+          },
+          "summary": {
+            "zh": "CertiK报告称，2026年1月1日至12月14日共记录850起Web3安全事件，总损失96.2亿美元，较2025年全年增长149.3%。10月29日币安（Binance）事件约占总损失三分之二；即便剔除两年各自最大事件，损失仍增长33.9%至32.3亿美元，逾33亿美元被盗资产已被冻结或返还。",
+            "en": "CertiK recorded 850 Web3 security incidents and $9.62 billion in gross losses from Jan. 1 through Dec. 14, 2026, up 149.3% from full-year 2025. The Oct. 29 Binance incident accounted for about two-thirds of losses, and even excluding each year's largest incident, losses rose 33.9% to $3.23 billion, with more than $3.3 billion frozen or returned."
+          },
+          "sources": [
+            {
+              "name": "CertiK",
+              "url": "https://www.certik.com/certik-report/hack3d/certik-hack3d-2026-report"
+            },
+            {
+              "name": "Gadgets 360",
+              "url": "https://www.gadgets360.com/cryptocurrency/news/crypto-hack-losses-usd-9-6-billion-binance-hacker-sells-usd-38-million-eth-ethereum-tokens-crypto-hacks-threats-security-12473337"
+            }
+          ]
+        },
+        {
+          "id": "20261217-zcash-nu8",
+          "category": "tech",
+          "time": "2026-12-15T12:00:00Z",
+          "title": {
+            "zh": "Zcash NU8定于12月17日激活，引入抗量子透明地址",
+            "en": "Zcash Sets Dec. 17 NU8 Activation With Quantum-Resistant Transparent Addresses"
+          },
+          "summary": {
+            "zh": "Zcash基金会确认网络升级NU8将于区块3,685,000激活，预计在12月17日03:22 UTC左右，引入基于哈希的Bonsai后量子签名（Post-Quantum Signature）透明地址。现有透明地址资金不会自动获得保护，用户需使用兼容钱包迁往新地址；Sapling隐私池同时停止接受新存款。",
+            "en": "The Zcash Foundation confirmed NU8 will activate at block 3,685,000, expected around 03:22 UTC on Dec. 17, introducing Bonsai hash-based post-quantum signatures for transparent addresses. Existing transparent funds will not be protected automatically and must move via compatible wallets, while the Sapling shielded pool will stop accepting new deposits."
+          },
+          "sources": [
+            {
+              "name": "crypto.news",
+              "url": "https://crypto.news/zcash-nu8-quantum-resistant-upgrade-december-17/"
+            },
+            {
+              "name": "Seedcrypt",
+              "url": "https://seedcrypt.app/blog/zcash-nu8-mainnet-december-17-bonsai-post-quantum-sapling-deposits"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-16",
       "items": [
         {
@@ -3215,265 +3519,7 @@
           ]
         }
       ]
-    },
-    {
-      "date": "2026-12-03",
-      "items": [
-        {
-          "id": "20261203-bitcoin-01",
-          "category": "bitcoin",
-          "time": "2026-12-02T20:30:00Z",
-          "title": {
-            "zh": "Metaplanet旗下Superplanet今日登陆纳斯达克，持仓2,155枚比特币",
-            "en": "Metaplanet's Superplanet debuts on Nasdaq today holding 2,155 Bitcoin"
-          },
-          "summary": {
-            "zh": "日本上市公司Metaplanet完成对Super League Enterprise的2,100枚比特币投资，后者更名为Superplanet，将于12月3日以代码SUPA在纳斯达克 (Nasdaq) 开始交易，资产负债表持有2,155枚比特币，平均成本约每枚63,124美元。Metaplanet持有Superplanet约92.2%的经济权益，股份锁定期为五年，Superplanet计划通过公开发行优先股 (Preferred Stock) 继续增持比特币，且目前零负债。",
-            "en": "Metaplanet has completed its 2,100-Bitcoin investment in Super League Enterprise, which has been renamed Superplanet and begins trading on Nasdaq under the ticker SUPA on December 3 with 2,155 BTC on its balance sheet. Metaplanet holds about a 92.2% economic interest, with its shares locked up for five years. Superplanet plans to keep accumulating Bitcoin through publicly listed preferred stock and currently carries no debt."
-          },
-          "sources": [
-            {
-              "name": "Bitcoin Magazine",
-              "url": "https://bitcoinmagazine.com/news/metaplanet-launches-superplanet-nasdaq"
-            },
-            {
-              "name": "CoinMarketCap Academy",
-              "url": "https://coinmarketcap.com/academy/article/metaplanet-superplanet-nasdaq-supa-2155-btc"
-            }
-          ]
-        },
-        {
-          "id": "20261203-tech-01",
-          "category": "tech",
-          "time": "2026-12-02T16:54:00Z",
-          "title": {
-            "zh": "币安联席CEO就63亿美元黑客事件道歉，用户保障基金仅剩5亿美元",
-            "en": "Binance co-CEO apologizes for $6.3 billion hack as SAFU fund sits at $500 million"
-          },
-          "summary": {
-            "zh": "币安联席首席执行官Richard Teng就10月29日63亿美元黑客事件公开道歉，称“本不该发生”，并表示交易所已全额赔付用户损失、恢复提币，并聘请外部机构审计安全系统。事件被美国联邦调查局 (FBI) 归因于朝鲜黑客组织TraderTraitor，约27亿至30亿美元被盗资产已被冻结；用户保障基金SAFU在动用后现仅剩5亿美元USDC，为10亿美元目标的一半，币安未给出补足时间表。",
-            "en": "Binance co-CEO Richard Teng apologized for the October 29 hack that drained about $6.3 billion, saying \"the hack shouldn't have happened,\" and said the exchange has fully replaced customer losses, restored withdrawals and hired outside firms to audit its security. The FBI attributed the attack to North Korea's TraderTraitor group, and $2.7-3 billion of the stolen assets have been frozen. The SAFU customer protection fund now holds $500 million in USDC, half its $1 billion target, with no timetable given for topping it up."
-          },
-          "sources": [
-            {
-              "name": "CoinDesk",
-              "url": "https://www.coindesk.com/business/2026/12/02/binance-ceo-teng-apologizes-for-usd6-3-billion-north-korea-hack-leaves-safety-fund-timeline-open"
-            },
-            {
-              "name": "CryptoNews.net",
-              "url": "https://cryptonews.net/news/security/33839576/"
-            }
-          ]
-        },
-        {
-          "id": "20261203-market-02",
-          "category": "market",
-          "time": "2026-12-02T13:57:00Z",
-          "title": {
-            "zh": "现货以太坊ETF 12月1日仅净流出50万美元，较前一日骤降99.6%",
-            "en": "Spot Ether ETF outflows shrink to $500,000 on December 1, down 99.6% from prior session"
-          },
-          "summary": {
-            "zh": "美国现货以太坊ETF (Spot Ether ETF) 12月1日仅净流出50万美元，较前一交易日的1.307亿美元骤降约99.6%，为连续12个交易日流出以来最弱的一天；其中贝莱德ETHA流出1,980万美元，富达FETH则逆势吸金1,930万美元。以太坊现货价格 (ETH) 在1,670美元附近波动，11月累计下跌约26%，当月ETF净流出约15亿美元。",
-            "en": "US spot Ether ETFs saw just $500,000 in net outflows on December 1, down about 99.6% from $130.7 million in the prior session, the smallest outflow of a 12-session losing run. BlackRock's ETHA lost $19.8 million while Fidelity's FETH drew $19.3 million in fresh capital. Ether traded near $1,670 after a roughly 26% November decline, with about $1.5 billion leaving the funds during the month."
-          },
-          "sources": [
-            {
-              "name": "Coinpaper",
-              "url": "https://coinpaper.com/39737/ethereum-price-prediction-etf-outflows-drop-99-can-eth-reclaim-2-000"
-            },
-            {
-              "name": "CoinGape",
-              "url": "https://coingape.com/markets/ethereum-price-forecast-as-whales-accumulate-35-million-in-eth-bullish-signal/"
-            }
-          ]
-        },
-        {
-          "id": "20261203-regulation-02",
-          "category": "regulation",
-          "time": "2026-12-02T12:09:00Z",
-          "title": {
-            "zh": "莫斯科交易所加密首日仅成交约50笔，USDT零成交且财长排除储备配置",
-            "en": "Moscow Exchange logs only about 50 crypto trades on day one as USDT sees zero volume"
-          },
-          "summary": {
-            "zh": "俄罗斯最大证券交易所莫斯科交易所 (Moscow Exchange) 12月1日加密交易首日主交易时段仅录得约50笔比特币与以太坊交易，另一家交易所SPB交易所首日成交额约1,025万卢布（约12.3万美元）；由于USDT被归类为“外国数字工具”并面临22%的增值税，两家交易所首日均无USDT成交。俄罗斯财政部长Siluanov同日表示，鉴于加密资产波动剧烈，不会将其纳入国家黄金与外汇储备，储备将继续以黄金与人民币为主。",
-            "en": "Moscow Exchange recorded just over 50 Bitcoin and Ether trades in its first main crypto session on December 1, while SPB Exchange turned over about 10.25 million rubles (roughly $123,000). Tether's USDT saw no trades on either venue, as it faces a 22% VAT as a \"foreign digital instrument.\" Finance Minister Anton Siluanov said the same day that crypto will not enter Russia's gold and foreign-currency reserves, which will remain in gold and yuan."
-          },
-          "sources": [
-            {
-              "name": "CoinDesk",
-              "url": "https://www.coindesk.com/business/2026/12/02/russia-s-top-stock-exchange-logs-only-50-crypto-trades-on-day-one"
-            },
-            {
-              "name": "Altcoin Buzz",
-              "url": "https://www.altcoinbuzz.io/russia-rules-out-bitcoin-for-reserves-as-legal-trading-starts"
-            }
-          ]
-        },
-        {
-          "id": "20261203-market-01",
-          "category": "market",
-          "time": "2026-12-02T11:45:00Z",
-          "title": {
-            "zh": "现货比特币ETF净流出延续至第十天，11月创纪录流出62亿美元",
-            "en": "Spot Bitcoin ETF outflow streak hits 10 days after record $6.2 billion November exodus"
-          },
-          "summary": {
-            "zh": "美国现货比特币ETF (Spot Bitcoin ETF) 12月1日净流出3.14亿美元，连续第十个交易日失血，期间累计流出约42亿美元；11月全月净流出达创纪录的62亿美元，比特币当月下跌23%。比特币在短暂站上60,400美元后回落至59,500美元附近，加密恐惧与贪婪指数 (Crypto Fear & Greed Index) 报11，连续20天处于“极度恐惧”区间。",
-            "en": "US spot Bitcoin ETFs recorded $314 million in net outflows on December 1, extending the withdrawal streak to a 10th straight session and about $4.2 billion in total. November saw a record $6.2 billion leave the funds as Bitcoin fell 23% in the month. Bitcoin slipped back toward $59,500 after briefly topping $60,400, while the Crypto Fear & Greed Index read 11, its 20th straight day in \"Extreme Fear.\""
-          },
-          "sources": [
-            {
-              "name": "CoinDesk",
-              "url": "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades"
-            },
-            {
-              "name": "QUE.com",
-              "url": "https://que.com/bitcoin-stuck-below-60000-after-record-6-2-billion-november-etf-exodus/"
-            }
-          ]
-        },
-        {
-          "id": "20261203-regulation-01",
-          "category": "regulation",
-          "time": "2026-12-02T08:32:00Z",
-          "title": {
-            "zh": "美国参议院委员会推进SEC与CFTC四名提名人，全院表决在即",
-            "en": "US Senate committees advance four SEC and CFTC nominees to full Senate votes"
-          },
-          "summary": {
-            "zh": "美国参议院农业委员会周一一致通过两名商品期货交易委员会 (CFTC) 提名人，参议院银行委员会周二以24比0一致通过两名证券交易委员会 (SEC) 提名人Kristin Johnson与Steven Levine，四人现等待参议院全院表决。两家监管机构长期人手不足，SEC主席Paul Atkins与CFTC主席Michael Selig一直以极简阵容运作；提名确认后，SEC将形成共和党3比1的多数格局。",
-            "en": "The Senate Agriculture Committee unanimously advanced two CFTC nominees on Monday, and the Senate Banking Committee voted 24-0 on Tuesday to advance SEC nominees Kristin Johnson and Steven Levine. All four now await full Senate votes. Both regulators have operated short-staffed, with SEC Chair Paul Atkins and CFTC Chair Michael Selig working with minimal commissions; confirmation would give the SEC a 3-1 Republican majority."
-          },
-          "sources": [
-            {
-              "name": "Bytes Europe",
-              "url": "https://www.byteseu.com/2562023/"
-            },
-            {
-              "name": "Pickaxe",
-              "url": "https://www.pickaxe.io/resources/news/trump-sec-picks-advance-as-crypto-regulations-evolve"
-            }
-          ]
-        },
-        {
-          "id": "20261203-tech-02",
-          "category": "tech",
-          "time": "2026-12-02T07:03:00Z",
-          "title": {
-            "zh": "币安通过23,444笔微额比特币转账向黑客送达阿布扎比法院冻结令",
-            "en": "Binance serves Abu Dhabi court freeze orders via 23,444 tiny Bitcoin payments"
-          },
-          "summary": {
-            "zh": "币安阿布扎比托管方Nest Clearing and Custody于12月1日通过比特币网络向23,444个与10月63亿美元盗窃案相关的地址发送微额转账，每笔仅294至546聪 (Satoshi)，附带英、中、韩三语法律通知链接，整轮操作花费不足0.1枚比特币。阿布扎比全球市场法院 (ADGM Courts) 11月18日签发的命令冻结全球最高65亿美元资产，并要求持有人在收到通知14天内归还被盗资产；通知本身无法冻结比特币，只有持有私钥者才能转移资金。",
-            "en": "Binance's Abu Dhabi custodian Nest Clearing and Custody sent tiny Bitcoin payments to 23,444 addresses linked to the October $6.3 billion theft on December 1, each carrying a link to court papers in English, Chinese and Korean, at a total cost of under 0.1 BTC. Orders from the Abu Dhabi Global Market Courts freeze up to $6.5 billion worldwide and require holders to return stolen assets within 14 days of being served. The notices themselves cannot freeze Bitcoin, as only the holder of an address's private key can move its funds."
-          },
-          "sources": [
-            {
-              "name": "CoinDesk",
-              "url": "https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments"
-            },
-            {
-              "name": "Unchained",
-              "url": "https://unchainedcrypto.com/binances-abu-dhabi-custodian-uses-bitcoin-blockchain-to-serve-hack-freeze-orders/"
-            }
-          ]
-        },
-        {
-          "id": "20261203-ethereum-01",
-          "category": "ethereum",
-          "time": "2026-12-02T06:00:00Z",
-          "title": {
-            "zh": "以太坊Glamsterdam升级定于12月15日在Hoodi测试网激活",
-            "en": "Ethereum's Glamsterdam upgrade set for Hoodi testnet activation on December 15"
-          },
-          "summary": {
-            "zh": "以太坊基金会 (Ethereum Foundation) 12月1日宣布，Glamsterdam网络升级将于12月15日19:12 UTC在Hoodi测试网 (Hoodi Testnet) 激活，届时测试网Gas上限将提升至2亿；核心开发者在11月26日全体核心开发者共识电话会议 (ACDC #192) 上决定维持升级规范不变。此次升级整合了执行层 (Amsterdam) 与共识层 (Gloas) 的改进，包括EIP-7732与EIP-7928，主网激活日期尚未确定。",
-            "en": "The Ethereum Foundation announced on December 1 that the Glamsterdam network upgrade will activate on the Hoodi testnet on December 15 at 19:12 UTC, raising the testnet's gas limit to 200 million. Core developers decided at the November 26 All Core Developers Consensus call (ACDC #192) to proceed without changing the specification. The upgrade combines Amsterdam execution-layer and Gloas consensus-layer changes, including EIP-7732 and EIP-7928; no mainnet date has been set."
-          },
-          "sources": [
-            {
-              "name": "CoinGabbar",
-              "url": "https://www.coingabbar.com/en/ethereum-news-today-hoodi-testnet-upgrade-japan-whale-eth-move"
-            },
-            {
-              "name": "CoinNews",
-              "url": "https://coinnews.com/news/ethereum-glamsterdam-hoodi-december-15/"
-            }
-          ]
-        },
-        {
-          "id": "20261203-tech-03",
-          "category": "tech",
-          "time": "2026-12-02T04:39:00Z",
-          "title": {
-            "zh": "XRP Ledger借贷功能上线前被紧急叫停，形式化验证发现代码问题",
-            "en": "XRP Ledger lending launch paused after formal verification flags code issues"
-          },
-          "summary": {
-            "zh": "Ripple与XRP Ledger验证者12月1日晚撤回对原生借贷协议 (Lending Protocol) 及单一资产金库 (Single Asset Vault) 修正案的支持，原因是最后一轮形式化验证 (Formal Verification) 发现了需修复并独立验证的问题，原定12月9日与11日的上线倒计时随之停止。验证者支持率一度跌至35名可信验证者中的19名，低于80%的通过门槛；主网尚未激活任何借贷功能，没有资金面临风险，修复完成后将重新投票。",
-            "en": "Ripple and XRP Ledger validators withdrew support for the native Lending Protocol and Single Asset Vault amendments late on December 1, after a final round of formal verification found issues that need fixing and independent verification, halting countdowns to December 9 and 11 launches. Support fell to 19 of 35 trusted validators, below the 80% threshold. Nothing has been activated on mainnet and no funds are at risk; voting will resume after the fixes are re-verified."
-          },
-          "sources": [
-            {
-              "name": "CoinDesk",
-              "url": "https://www.coindesk.com/tech/2026/12/02/ripple-and-xrp-ledger-validators-pause-lending-launch-after-last-minute-checks"
-            },
-            {
-              "name": "CoinMarketCap Academy",
-              "url": "https://coinmarketcap.com/academy/article/xrp-ledger-lending-protocol-votes-withdrawn"
-            }
-          ]
-        },
-        {
-          "id": "20261203-solana-01",
-          "category": "solana",
-          "time": "2026-12-01T14:26:00Z",
-          "title": {
-            "zh": "Meteora 11月代币化股票交易量创纪录达9.49亿美元，Raydium份额跌至26%",
-            "en": "Meteora posts record $949 million in tokenized-equity trading in November as Raydium's share falls to 26%"
-          },
-          "summary": {
-            "zh": "Solana生态去中心化交易所Meteora 11月代币化股票 (Tokenized Equities) 交易量达约9.49亿美元，较10月的4.5亿美元增长111%，创单月纪录；同期Raydium在该品类的现货交易份额从63%以上跌至26%。DFlow于12月1日推出代币化股票应用程序接口 (API)，将机构做市商报价接入Raydium、Meteora等六个Solana应用；Solana在11月某一周曾占据全球代币化股票现货交易量的43%。",
-            "en": "Meteora's monthly tokenized-equity trading volume reached about $949 million in November, up 111% from $450 million in October, while Raydium's share of Solana's tokenized-stock spot volume fell from over 63% to 26%. DFlow launched an equities API on December 1, connecting institutional market-maker quotes to six Solana applications including Raydium and Meteora. Solana captured up to 43% of global tokenized-equity spot volume in one week in late November."
-          },
-          "sources": [
-            {
-              "name": "Crypto Briefing",
-              "url": "https://cryptobriefing.com/raydium-market-share-drops-meteora-tokenized-equity/"
-            },
-            {
-              "name": "Crypto-Economy",
-              "url": "https://crypto-economy.com/dflow-partners-with-backpack-to-expand-stock-trading-on-solana/"
-            }
-          ]
-        },
-        {
-          "id": "20261203-bitcoin-02",
-          "category": "bitcoin",
-          "time": "2026-12-01T10:54:00Z",
-          "title": {
-            "zh": "Strategy与Metaplanet正式被剔除出MSCI指数，12月1日起生效",
-            "en": "Strategy and Metaplanet removed from MSCI indexes effective December 1"
-          },
-          "summary": {
-            "zh": "指数编制机构MSCI 11月30日收盘后执行季度调整，将Strategy剔除出MSCI美国指数 (MSCI USA) 等基准，将Metaplanet剔除出MSCI日本小盘股指数 (MSCI Japan Small Cap)，新成分自12月1日起生效，原因是两家公司被认定为“非经营性公司” (Non-Operating Company)。被动指数基金须相应卖出相关股票，但两家公司无需出售比特币；SharpLink等其他比特币财库公司仍在接受审查之列。",
-            "en": "MSCI removed Strategy from its USA index and Metaplanet from its Japan Small Cap index in the November 30 rebalance, effective December 1, under new rules for \"non-operating companies\" whose balance sheets resemble investment vehicles. Index-tracking funds must sell the stocks, but neither company is required to sell Bitcoin. Other Bitcoin treasury companies such as SharpLink remain under review."
-          },
-          "sources": [
-            {
-              "name": "MarketSpeaker",
-              "url": "https://marketspeaker.com/strategy-metaplanet-msci-index-removal-passive-funds/"
-            },
-            {
-              "name": "Brave New Coin",
-              "url": "https://bravenewcoin.com/insights/msci-drops-strategy-and-metaplanet-from-its-global-index"
-            }
-          ]
-        }
-      ]
     }
   ],
-  "updated": "2026-12-16"
+  "updated": "2026-12-17"
 }
