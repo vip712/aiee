@@ -1,6 +1,310 @@
 {
   "days": [
     {
+      "date": "2026-12-19",
+      "items": [
+        {
+          "id": "20261219-sec-equiniti",
+          "category": "regulation",
+          "time": "2026-12-18T19:09:09Z",
+          "title": {
+            "zh": "SEC staff为Equiniti与Bullish股票代币化转换发不行动函",
+            "en": "SEC staff grants no-action relief for Equiniti-Bullish share tokenization"
+          },
+          "summary": {
+            "zh": "美国证券交易委员会（SEC）工作人员表示，不会建议对Equiniti与Bullish将合资格股票在传统与代币化（Tokenized）形式之间转换采取执法行动，理由是股东权利不变、仅改变形式。该不行动函（No-Action Letter）不是正式规则，Digital Share Bridge预计2027年初运行。",
+            "en": "SEC staff said it would not recommend enforcement over Equiniti and Bullish converting eligible shares between traditional and tokenized forms, as shareholder rights remain unchanged. The no-action letter is not a formal rule, and the Digital Share Bridge is expected in early 2027."
+          },
+          "sources": [
+            {
+              "name": "CoinDesk",
+              "url": "https://www.coindesk.com/tokenization/2026/12/18/bullish-equiniti-get-sec-no-action-relief-to-bridge-traditional-and-digital-shares"
+            },
+            {
+              "name": "The Block",
+              "url": "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203"
+            }
+          ]
+        },
+        {
+          "id": "20261219-market-rebound",
+          "category": "market",
+          "time": "2026-12-18T18:15:16Z",
+          "title": {
+            "zh": "比特币跌破4.4万美元后反弹至4.56万美元附近",
+            "en": "Bitcoin rebounds toward $45,600 after slipping below $44,000"
+          },
+          "summary": {
+            "zh": "比特币（BTC）周五早盘一度跌破44,000美元，随后随美股走高反弹至45,639美元附近，以太坊（ETH）与Solana（SOL）亦上涨。加密总市值仍较一个月前低约23%，显示反弹发生在整体回撤之中。",
+            "en": "Bitcoin slipped below $44,000 before rebounding to about $45,639 as U.S. equities rose, with ether and solana also gaining. Total crypto market value remained about 23% lower than a month earlier, underscoring that the bounce came within a broader drawdown."
+          },
+          "sources": [
+            {
+              "name": "CoinDesk",
+              "url": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains"
+            },
+            {
+              "name": "FXStreet",
+              "url": "https://www.fxstreet.com/cryptocurrencies/news/bitcoin-relief-bounce-a-fake-weekend-pump-ahead-towards-47k-before-pre-christmas-pressure-202612181815"
+            }
+          ]
+        },
+        {
+          "id": "20261219-ibit-shorts",
+          "category": "bitcoin",
+          "time": "2026-12-18T17:00:00Z",
+          "title": {
+            "zh": "IBIT空头仓位创纪录，比特币看空布局达极端",
+            "en": "IBIT short interest hits record as bearish Bitcoin positioning peaks"
+          },
+          "summary": {
+            "zh": "摩根大通（JPMorgan）称贝莱德比特币现货ETF（Spot ETF）IBIT的空头仓位（Short Interest）与看跌/看涨期权比均创纪录，CME期货仓位降幅亦为历来最大。部分空头可能来自对冲（Hedging）而非方向性看空，数据未作区分。",
+            "en": "JPMorgan said short interest and the put-to-call ratio in BlackRock's spot bitcoin ETF IBIT hit records, while CME futures positioning saw its sharpest drop. Some shorts may reflect hedging rather than directional bearish bets, which the data does not separate."
+          },
+          "sources": [
+            {
+              "name": "Crypto Briefing",
+              "url": "https://cryptobriefing.com/matthew-sigel-ibit-short-interest/"
+            },
+            {
+              "name": "CoinMarketCap",
+              "url": "https://coinmarketcap.com/academy/article/bitcoin-ibit-bearish-bets-record-jpmorgan"
+            }
+          ]
+        },
+        {
+          "id": "20261219-pypi-stealers",
+          "category": "tech",
+          "time": "2026-12-18T15:19:00Z",
+          "title": {
+            "zh": "14个伪装加密工具的PyPI恶意包被下架",
+            "en": "Fourteen fake crypto-tool PyPI packages taken down"
+          },
+          "summary": {
+            "zh": "同一操作者用四个PyPI账户发布14个伪装成钱包与签名工具的恶意包，导入或Python启动时窃取密钥、助记词（Mnemonic）与凭证。14个包已于12月18日15:19 UTC前全部下架，安装过的环境应轮换相关凭证。",
+            "en": "One operator used four PyPI accounts to publish 14 packages impersonating wallet and signing tools that stole keys, mnemonics and credentials on import or Python startup. All were removed by 15:19 UTC on Dec. 18, and affected environments should rotate credentials."
+          },
+          "sources": [
+            {
+              "name": "OX Security",
+              "url": "https://www.ox.security/blog/one-actor-four-pypi-accounts-fourteen-wallet-themed-packages-steal-credentials-on-import/"
+            },
+            {
+              "name": "Corgea",
+              "url": "https://corgea.com/research/garuda-labs-pypi-crypto-wallet-pth-stealers-december-2026"
+            }
+          ]
+        },
+        {
+          "id": "20261219-sec-broker-custody",
+          "category": "regulation",
+          "time": "2026-12-18T15:00:00Z",
+          "title": {
+            "zh": "SEC拟让券商托管非证券加密资产，但无SIPC保障",
+            "en": "SEC proposes broker custody of non-security crypto without SIPC cover"
+          },
+          "summary": {
+            "zh": "SEC提案已刊登联邦公报，拟允许注册券商（Broker-Dealer）托管比特币等非证券加密资产，并设定资本、隔离与客户保护要求，意见征询至2027年2月16日。提案明确此类资产不受证券投资者保护法（SIPA）保障，券商倒闭时缺口可能由客户承担。",
+            "en": "An SEC proposal published in the Federal Register would let registered broker-dealers custody bitcoin and other non-security crypto under capital, segregation and customer-protection rules, with comments due Feb. 16, 2027. It states such assets are not protected by SIPA, so customers could bear shortfalls if a broker fails."
+          },
+          "sources": [
+            {
+              "name": "TheStreet",
+              "url": "https://www.thestreet.com/crypto/policy/your-broker-could-hold-bitcoin-but-not-protect-it-like-stocks"
+            },
+            {
+              "name": "CryptoVank",
+              "url": "https://cryptovank.com/regulation/sec-broker-dealer-crypto-rule/"
+            }
+          ]
+        },
+        {
+          "id": "20261219-waystone",
+          "category": "bitcoin",
+          "time": "2026-12-18T14:45:00Z",
+          "title": {
+            "zh": "比特币Waystone密码学提案删除强制Tripwire机制",
+            "en": "Bitcoin Waystone proposal drops mandatory Tripwire"
+          },
+          "summary": {
+            "zh": "比特币开发者发布Waystone修订提案，新增P2MR输出类型，支持P-521、哈希签名SHRINCS或混合方案，并删除强制后量子（Post-Quantum）备份与Tripwire停用机制。提案仍需软分叉（Soft Fork）共识，开发者对是否禁止单独使用secp256k1仍有分歧。",
+            "en": "Bitcoin developers published the revised Waystone proposal, adding a P2MR output type supporting P-521, hash-based SHRINCS or hybrids, and dropping mandatory post-quantum backups and the Tripwire disable mechanism. It still needs soft-fork consensus, and developers remain divided over barring standalone secp256k1."
+          },
+          "sources": [
+            {
+              "name": "Bitcoin Magazine",
+              "url": "https://bitcoinmagazine.com/news/bitcoin-developers-publish-waystone"
+            },
+            {
+              "name": "Bitcoin.com News",
+              "url": "https://news.bitcoin.com/technology/bitcoins-revised-cryptography-proposal-reignites-developer-debate/"
+            }
+          ]
+        },
+        {
+          "id": "20261219-forward-loss",
+          "category": "solana",
+          "time": "2026-12-18T14:15:16Z",
+          "title": {
+            "zh": "Forward Industries年度净亏5.48亿美元，SOL财库承压",
+            "en": "Forward Industries posts $548M annual loss as SOL treasury strains"
+          },
+          "summary": {
+            "zh": "最大Solana财库公司Forward Industries初步报告2026财年净亏5.48亿美元，其中数字资产损失4.365亿美元、减值1.389亿美元。同业SOL Strategies于12月17日卖出69,000枚SOL偿还贷款，并称波动持续时可能再卖。",
+            "en": "Forward Industries, the largest Solana treasury company, preliminarily reported a $548 million fiscal 2026 net loss, including $436.5 million in digital-asset losses and $138.9 million in impairments. Peer SOL Strategies sold 69,000 SOL on Dec. 17 to cut a loan and said more sales could follow if volatility persists."
+          },
+          "sources": [
+            {
+              "name": "BeInCrypto",
+              "url": "https://beincrypto.com/solana-largest-treasury-reports-548-million-loss-sol/"
+            },
+            {
+              "name": "COINOTAG",
+              "url": "https://en.coinotag.com/forward-industries-548m-loss-solana-treasury"
+            }
+          ]
+        },
+        {
+          "id": "20261219-curve-bug",
+          "category": "tech",
+          "time": "2026-12-18T08:46:25Z",
+          "title": {
+            "zh": "Curve Twocrypto漏洞曾危及75个池约67万美元",
+            "en": "Curve Twocrypto bug put about $670,000 across 75 pools at risk"
+          },
+          "summary": {
+            "zh": "研究员banteg披露Curve TwocryptoMath整数溢出（Integer Overflow）漏洞，单币提现可能多取其他流动性提供者（LP）的份额，75个池在11月5日约有67万美元暴露。未发现被利用证据，Curve已调参缓解并于12月17日部署v3.1.0修复版。",
+            "en": "Researcher banteg disclosed an integer-overflow bug in Curve's TwocryptoMath that could let single-coin withdrawals take other liquidity providers' shares, exposing about $670,000 across 75 pools on Nov. 5. No exploitation was found; Curve mitigated via parameter changes and deployed v3.1.0 on Dec. 17."
+          },
+          "sources": [
+            {
+              "name": "OnchainBeat",
+              "url": "https://onchainbeat.com/news/2026/12/curve-twocrypto-vulnerability-put-670-000-at-risk/"
+            },
+            {
+              "name": "DeFi Prime",
+              "url": "https://defiprime.com/curve-twocrypto-withdrawal-bug-disclosure"
+            }
+          ]
+        },
+        {
+          "id": "20261219-metaplanet-quorum",
+          "category": "bitcoin",
+          "time": "2026-12-18T08:28:00Z",
+          "title": {
+            "zh": "Metaplanet股东会未达法定人数，延至12月30日",
+            "en": "Metaplanet adjourns shareholder meeting to Dec. 30 after quorum shortfall"
+          },
+          "summary": {
+            "zh": "Metaplanet临时股东会因出席表决权仅30.61%、低于三分之一法定人数（Quorum），未能审议削减资本与资本公积的提案。会议改至12月30日举行，已提交的提前投票继续有效。",
+            "en": "Metaplanet's extraordinary shareholder meeting could not deliberate on reducing capital and capital reserves after only 30.61% of voting rights were represented, below the one-third quorum. The meeting was rescheduled to Dec. 30, with advance votes remaining valid."
+          },
+          "sources": [
+            {
+              "name": "CoinShares",
+              "url": "https://coinshares.com/insights/research-data/equities-update-18-12-2026/"
+            },
+            {
+              "name": "SGX",
+              "url": "https://links.sgx.com/1.0.0/corporate-announcements/XQKDEHYB97Z1HMZ1/471af300f7527f10d72006860c18a06639cb77dc5e190ca2f758ad782f5496c9"
+            }
+          ]
+        },
+        {
+          "id": "20261219-bitget-vara",
+          "category": "regulation",
+          "time": "2026-12-18T08:17:13Z",
+          "title": {
+            "zh": "Bitget获迪拜VARA交易所牌照，拟推现货与5倍保证金",
+            "en": "Bitget wins Dubai VARA licence, plans spot and 5x margin trading"
+          },
+          "summary": {
+            "zh": "迪拜虚拟资产监管局（VARA）已向Bitget本地实体发放虚拟资产服务提供商（VASP）牌照，涵盖交易所服务。Bitget计划在运营批准后向阿联酋居民提供现货与最高5倍保证金交易，期货与跟单不在迪拜产品范围内。",
+            "en": "Dubai's VARA granted Bitget's local entity a virtual asset service provider licence covering exchange services. Bitget plans spot and up to 5x margin trading for UAE residents after operational approval, excluding futures and copy trading from the Dubai offering."
+          },
+          "sources": [
+            {
+              "name": "OnchainBeat",
+              "url": "https://onchainbeat.com/news/2026/12/bitget-wins-dubai-vara-licence-for-exchange-services/"
+            },
+            {
+              "name": "VASP Tracker",
+              "url": "https://vasptracker.com/en/news/2026-12-18-bitget-secures-dubai-vara-vasp-licence-for-exchange-services/"
+            }
+          ]
+        },
+        {
+          "id": "20261219-eth-etf-inflow",
+          "category": "ethereum",
+          "time": "2026-12-18T05:06:55Z",
+          "title": {
+            "zh": "以太坊现货ETF单日流入4920万美元，为11月以来最大",
+            "en": "Spot ether ETFs draw $49.2M, largest inflow since November"
+          },
+          "summary": {
+            "zh": "美国以太坊现货ETF（Spot ETF）12月17日净流入4,920万美元，为11月4日以来最大单日流入，贝莱德ETHA占4,850万美元。同期比特币现货ETF净流出8,940万美元，资金流向出现分化。",
+            "en": "U.S. spot ether ETFs drew $49.2 million on Dec. 17, their largest daily inflow since Nov. 4, with BlackRock's ETHA accounting for $48.5 million. Spot bitcoin ETFs lost $89.4 million the same day, marking a divergence in flows."
+          },
+          "sources": [
+            {
+              "name": "BlockBeats",
+              "url": "https://en.theblockbeats.news/flash/383551"
+            },
+            {
+              "name": "Blockonomi",
+              "url": "https://blockonomi.com/can-the-ethereum-price-hold-1400-as-eth-faces-a-record-q4-loss/"
+            }
+          ]
+        },
+        {
+          "id": "20261219-drift-v1",
+          "category": "solana",
+          "time": "2026-12-18T02:22:00Z",
+          "title": {
+            "zh": "已停运四年的Drift v1退款金库被掏空54万USDC",
+            "en": "Retired Drift v1 refund vault drained of 540,096 USDC"
+          },
+          "summary": {
+            "zh": "攻击者利用2022年停运但未关闭的Drift v1程序漏洞，重复约54,000次领取，把未认领退款金库从540,259 USDC掏至仅剩162 USDC。受损的是旧用户未领取的退款，截至披露时项目方未发表声明。",
+            "en": "An attacker exploited Drift's v1 program, shut down in 2022 but never switched off, looping claims about 54,000 times to drain its unclaimed-refund vault from 540,259 USDC to 162 USDC. The losses were former users' unclaimed refunds, and the project had not commented at disclosure."
+          },
+          "sources": [
+            {
+              "name": "OnchainBeat",
+              "url": "https://onchainbeat.com/news/2026/12/drift-protocol-v1-refund-vault-drained-of-540-096-usdc/"
+            },
+            {
+              "name": "TokenJury",
+              "url": "https://tokenjury.com/en/blog/drift-v1-refund-vault-drained-dec17"
+            }
+          ]
+        },
+        {
+          "id": "20261219-glamsterdam",
+          "category": "ethereum",
+          "time": "2026-12-18T01:39:27Z",
+          "title": {
+            "zh": "以太坊确认Glamsterdam主网目标1月26日，Hegotá范围收窄",
+            "en": "Ethereum confirms Jan. 26 Glamsterdam target, narrows Hegotá"
+          },
+          "summary": {
+            "zh": "以太坊核心开发者确认Glamsterdam主网（Mainnet）目标为2027年1月26日，但激活时点仍待客户端团队设定。后续Hegotá升级移除了20项提案，聚焦后量子（Post-Quantum）账户迁移，规格冻结目标为12月29日。",
+            "en": "Ethereum core developers confirmed Jan. 26, 2027 as the Glamsterdam mainnet target, though activation timing still awaits client teams. The following Hegotá upgrade dropped 20 proposals to focus on post-quantum account migration, targeting a Dec. 29 specification freeze."
+          },
+          "sources": [
+            {
+              "name": "OnchainBeat",
+              "url": "https://onchainbeat.com/news/2026/12/ethereum-sets-glamsterdam-mainnet-for-jan-26-trims-hegota/"
+            },
+            {
+              "name": "BlockBeats",
+              "url": "https://en.theblockbeats.news/flash/383511"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-18",
       "items": [
         {
@@ -3330,311 +3634,7 @@
           ]
         }
       ]
-    },
-    {
-      "date": "2026-12-05",
-      "items": [
-        {
-          "id": "20261205-regulation-01",
-          "category": "regulation",
-          "time": "2026-12-04T23:08:00Z",
-          "title": {
-            "zh": "Kraken母公司Payward获OCC有条件批准，筹建美国国家信托银行",
-            "en": "Kraken Parent Payward Wins Conditional OCC Approval for U.S. National Trust Bank"
-          },
-          "summary": {
-            "zh": "美国货币监理署（OCC）已给予Kraken母公司Payward有条件批准，允许其筹建Payward国家信托公司（Payward National Trust Company），一家专注于数字资产托管（Digital Asset Custody）的国家信托银行。Payward于5月提交申请，信托银行投入运营后将与其怀俄明州特许银行Kraken Financial并行运作，后者今年3月获得了有限的美联储主账户（Master Account）。OCC此前已于11月给予Coinbase最终批准、10月给予Ripple最终批准，加密公司正加速将托管业务纳入联邦银行监管。",
-            "en": "The U.S. Office of the Comptroller of the Currency (OCC) has granted conditional approval for Kraken parent Payward to charter Payward National Trust Company, a national trust bank focused on digital-asset custody. Payward applied in May; once operational, the trust bank would run alongside its Wyoming-chartered Kraken Financial, which secured a limited Federal Reserve master account in March. The OCC gave final approvals to Coinbase in November and Ripple in October, as crypto firms accelerate bringing custody under federal banking oversight."
-          },
-          "sources": [
-            {
-              "name": "CoinDesk",
-              "url": "https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank"
-            },
-            {
-              "name": "TokenPost",
-              "url": "https://www.tokenpost.com/news/regulation/68901"
-            }
-          ]
-        },
-        {
-          "id": "20261205-solana-01",
-          "category": "solana",
-          "time": "2026-12-04T22:23:00Z",
-          "title": {
-            "zh": "SOL一周跌13%至62美元，交易员逆势加杠杆",
-            "en": "SOL Sinks 13% on the Week to $62 as Traders Add Leverage Into the Drop"
-          },
-          "summary": {
-            "zh": "Solana（SOL）周五跌至约62美元，跌破上周守住的65美元支撑位，本周累计下跌约13%，跌幅小于比特币，但仍处于周内低点附近。衍生品数据显示交易员在下跌中加仓而非离场：SOL永续合约未平仓量（Open Interest）12月3日单日从约3600万枚增至3950万枚，资金费率（Funding Rate）保持正值，表明多头在付费持有。美国现货Solana ETF 11月净流出约6500万美元，不到10月流出规模的一半。",
-            "en": "Solana slid to about $62 on Friday, below the $65 level it defended last week, for a weekly loss of about 13% — smaller than bitcoin's, though the token is trading near its weekly low. Derivatives data shows traders adding leverage into the drop rather than exiting: SOL perpetual open interest rose from about 36 million to 39.5 million SOL on December 3 alone, and funding stayed positive, meaning longs are paying to hold. U.S. spot Solana ETFs lost about $65 million in November, less than half of October's outflows."
-          },
-          "sources": [
-            {
-              "name": "Coindoo",
-              "url": "https://coindoo.com/solana-sinks-13-to-62-as-bulls-bet-bigger/"
-            },
-            {
-              "name": "CoinCentral",
-              "url": "https://coincentral.com/solana-sol-price-could-heavy-selling-signal-a-major-market-bottom/"
-            }
-          ]
-        },
-        {
-          "id": "20261205-regulation-02",
-          "category": "regulation",
-          "time": "2026-12-04T21:05:00Z",
-          "title": {
-            "zh": "CFTC敲定预测市场最终规则：主流体育合约可交易，伤病与单项投注或被禁",
-            "en": "CFTC Finalizes Prediction-Market Rule: Mainstream Sports Contracts May Trade; Injury and Single-Play Bets Likely Barred"
-          },
-          "summary": {
-            "zh": "美国商品期货交易委员会（CFTC）周五通过最终规则，明确如何判定预测市场合约是否违背公共利益（Public Interest）。基于比赛总体结果、比分和赛季数据的体育合约被认为“不太可能”违背公共利益，而涉及球员伤病、裁判判罚、单次比赛动作及青少年体育的合约则可能被禁。规则修订了CFTC第40.11条并新增附录F，将在《联邦公报》（Federal Register）刊登60天后生效，涵盖Kalshi和Polymarket等平台的交易。",
-            "en": "The U.S. Commodity Futures Trading Commission (CFTC) approved a final rule on Friday setting out how it will decide whether prediction-market contracts are contrary to the public interest. Contracts on aggregate sports outcomes — final scores, win-loss results, and season statistics — are \"unlikely\" to be found contrary to the public interest, while bets on player injuries, officiating calls, discrete in-game actions, and youth sports are likely to be barred. The rule amends CFTC Regulation 40.11 and adds a new Appendix F, taking effect 60 days after publication in the Federal Register."
-          },
-          "sources": [
-            {
-              "name": "CoinTelegraph",
-              "url": "https://cointelegraph.com/news/cftc-public-interest-test-prediction-markets-rules"
-            },
-            {
-              "name": "Decrypt",
-              "url": "https://decrypt.co/384615/cftc-draws-line-sports-betting-contracts-prediction-market-rule"
-            }
-          ]
-        },
-        {
-          "id": "20261205-market-01",
-          "category": "market",
-          "time": "2026-12-04T20:55:00Z",
-          "title": {
-            "zh": "比特币跌破5万美元，创2024年8月以来新低",
-            "en": "Bitcoin Falls Below $50,000 for First Time Since August 2024"
-          },
-          "summary": {
-            "zh": "比特币周五跌破5万美元心理关口，盘中最低触及约4.93万美元，为2024年8月以来首次，过去24小时加密期货清算（Liquidations）约15亿美元。市场仍在消化美国安全机构关于人工智能密码学发现的警告，投资者担忧加密技术可能受到冲击。比特币本周累计下跌约15%，有望录得连续第九周下跌，追平2022年5月创下的最长连跌纪录。",
-            "en": "Bitcoin plunged below the symbolic $50,000 level on Friday, touching an intraday low near $49,300 for the first time since August 2024, while crypto futures liquidations reached about $1.5 billion in 24 hours. Markets are still digesting a U.S. security agencies' warning about AI-driven cryptographic discoveries, which has unsettled investors. Bitcoin is down about 15% this week and is on course for a ninth straight weekly loss, matching the longest streak on record from May 2022."
-          },
-          "sources": [
-            {
-              "name": "Free Malaysia Today",
-              "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/05/bitcoin-falls-below-us-50-000-for-the-first-time-since-2024"
-            },
-            {
-              "name": "CoinDesk",
-              "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally"
-            }
-          ]
-        },
-        {
-          "id": "20261205-ethereum-01",
-          "category": "ethereum",
-          "time": "2026-12-04T15:10:00Z",
-          "title": {
-            "zh": "以太坊搁置Hegotá升级反审查核心功能，全力转向抗量子安全",
-            "en": "Ethereum Shelves Hegotá Upgrade's Anti-Censorship Centerpiece to Prioritize Quantum Security"
-          },
-          "summary": {
-            "zh": "以太坊核心开发者在周四的全体核心开发者执行层会议（All Core Devs Execution Call）上同意，从Hegotá升级中移除反审查功能FOCIL（Fork-Choice Enforced Inclusion Lists，分叉选择强制纳入列表），将升级重心转向抗量子签名。FOCIL的两位主要提案人撤回了支持，理由是前沿人工智能实验室在椭圆曲线密码学上取得了新的经典攻击进展。取而代之的框架交易（Frame Transactions）将让每个账户自主选择签名规则，为采用抗量子签名铺路；Hegotá最终范围预计两周内确定，目标在2027年3月至4月部署。",
-            "en": "Ethereum core developers agreed on Thursday's All Core Devs call to drop FOCIL, the anti-censorship feature slated to headline the Hegotá upgrade, and refocus the fork on post-quantum security. The proposal's two main champions withdrew their support, citing new classical attacks on elliptic-curve cryptography emerging from frontier AI labs. In its place, frame transactions would let each account choose its own signature rules, opening the door to post-quantum signatures; Hegotá's final scope is due within two weeks, targeting deployment in March–April 2027."
-          },
-          "sources": [
-            {
-              "name": "CoinDesk",
-              "url": "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade"
-            },
-            {
-              "name": "Unchained",
-              "url": "https://unchainedcrypto.com/ethereum-developers-shelve-censorship-resistance-feature-as-post-quantum-work-takes-over/"
-            }
-          ]
-        },
-        {
-          "id": "20261205-market-02",
-          "category": "market",
-          "time": "2026-12-04T13:30:00Z",
-          "title": {
-            "zh": "美国11月非农就业意外减少6000人，失业率降至4.0%",
-            "en": "U.S. Economy Unexpectedly Shed 6,000 Jobs in November; Unemployment Falls to 4.0%"
-          },
-          "summary": {
-            "zh": "美国劳工部公布，11月非农就业（Nonfarm Payrolls）减少6000人，远低于市场预期的增加9万人，为7月以来首次出现就业负增长；9月和10月数据合计下修7.8万人。失业率却从4.1%降至4.0%，主要因为劳动力规模萎缩而非招聘好转。报告公布后，市场仍预计美联储（Fed）将在12月9日的会议上加息25个基点。",
-            "en": "U.S. nonfarm payrolls fell by 6,000 in November, far short of the 90,000 gain economists expected and the first monthly job loss since July, while September and October figures were revised down by a combined 78,000. The unemployment rate nevertheless slipped to 4.0% from 4.1%, mainly because the labor force shrank rather than because hiring improved. Markets still expect the Federal Reserve to raise rates by 25 basis points at its December 9 meeting."
-          },
-          "sources": [
-            {
-              "name": "Reuters",
-              "url": "https://www.reuters.com/world/us/us-economy-unexpectedly-shed-jobs-november-unemployment-rate-falls-40-2026-12-04/"
-            },
-            {
-              "name": "The Wall Street Journal",
-              "url": "https://www.wsj.com/economy/jobs/november-jobs-report-unemployment-e76d4d63"
-            }
-          ]
-        },
-        {
-          "id": "20261205-market-03",
-          "category": "market",
-          "time": "2026-12-04T11:31:00Z",
-          "title": {
-            "zh": "现货比特币ETF单日净流出7.156亿美元，创5月以来最大",
-            "en": "Spot Bitcoin ETFs See $715.6 Million in Outflows in a Day, Most Since May"
-          },
-          "summary": {
-            "zh": "美国现货比特币ETF（Spot Bitcoin ETF）周四净流出7.156亿美元，为5月27日以来最大单日流出，一天便抹去了前一日1.902亿美元的净流入。贝莱德IBIT流出4.204亿美元，富达FBTC流出2.036亿美元，仅摩根士丹利MSBT录得450万美元净流入。Glassnode数据显示，比特币持有者周四单日实现亏损达40亿美元，创历史纪录。",
-            "en": "U.S. spot bitcoin ETFs recorded $715.6 million in net outflows on Thursday, the largest single-day outflow since May 27, erasing the previous day's $190.2 million inflow in one session. BlackRock's IBIT led with $420.4 million in outflows and Fidelity's FBTC followed with $203.6 million, while Morgan Stanley's MSBT was the only fund to post net inflows, at $4.5 million. Glassnode data shows bitcoin holders realized a record $4 billion in losses on Thursday."
-          },
-          "sources": [
-            {
-              "name": "The Block",
-              "url": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-etfs-shed-716-million-as-volume-spikes-amid-largest-capitulation-day-ever-450147"
-            },
-            {
-              "name": "Crypto Briefing",
-              "url": "https://cryptobriefing.com/bitcoin-below-50000-holders-etf-losses/"
-            }
-          ]
-        },
-        {
-          "id": "20261205-bitcoin-01",
-          "category": "bitcoin",
-          "time": "2026-12-04T11:20:00Z",
-          "title": {
-            "zh": "早期矿工转移3400枚沉睡近17年的比特币，疑为防范量子风险",
-            "en": "Early Miners Move 3,400 BTC Dormant for Nearly 17 Years in Apparent Defensive Shift"
-          },
-          "summary": {
-            "zh": "区块链分析公司Arkham数据显示，68个早期挖矿地址在12月3日至4日转移了3400枚比特币，约合1.83亿美元，这些币自2009年12月至2010年6月挖出后已沉睡近17年。分析认为这是一名早期矿工的防御性转移：资金从暴露公钥的P2PK（Pay-to-Public-Key）旧地址迁入隐藏公钥的SegWit（隔离见证）地址，而非转入交易所出售。转移发生在美国国家安全局（NSA）呼吁加快采用抗量子密码学之后。",
-            "en": "Arkham data shows 68 early mining addresses moved 3,400 BTC, worth about $183 million, on December 3–4 after sitting dormant for nearly 17 years since being mined between December 2009 and June 2010. Analysts read the move as a defensive shift by a single early miner: the coins moved from legacy P2PK addresses, which expose public keys, into SegWit addresses that conceal them, rather than to exchanges for sale. The transfers came days after the NSA urged faster adoption of post-quantum cryptography."
-          },
-          "sources": [
-            {
-              "name": "CoinDesk",
-              "url": "https://www.coindesk.com/markets/2026/12/04/early-bitcoin-miners-move-usd183-million-in-btc-to-secure-addresses-in-apparent-defensive-shift"
-            },
-            {
-              "name": "Crypto Briefing",
-              "url": "https://www.tradingview.com/news/cryptobriefing:d2fca8ae6094b:0-arkham-flags-3-400-bitcoin-moving-after-more-than-16-years-of-dormancy/"
-            }
-          ]
-        },
-        {
-          "id": "20261205-solana-02",
-          "category": "solana",
-          "time": "2026-12-04T09:20:00Z",
-          "title": {
-            "zh": "Solana基金会加入香港代币化证券框架",
-            "en": "Solana Foundation Joins Hong Kong's Tokenized Securities Framework"
-          },
-          "summary": {
-            "zh": "Solana基金会加入香港代币化证券框架（Tokenized Securities Framework，TSF），成为其市场参与生态的生态参与者，与创始成员Chainlink及此前加入的Stellar发展基金会同列。TSF是香港私营部门发起的中立技术基础设施倡议，旨在推动代币化证券（Tokenized Securities）与数字货币在现有法律框架下的发展，本身不从事受监管活动。基金会的参与不构成合作、背书或监管批准，框架也不会在Solana上推出具体产品。",
-            "en": "The Solana Foundation has joined Hong Kong's Tokenized Securities Framework (TSF) as an ecosystem participant in its market participation pillar, alongside founding member Chainlink and the Stellar Development Foundation, which joined in November. TSF is a private-sector initiative building neutral technology infrastructure for tokenized securities and digital money within Hong Kong's existing legal framework; it conducts no regulated activity itself. The Foundation's participation is not a partnership, endorsement, or regulatory approval, and no specific product launch on Solana was announced."
-          },
-          "sources": [
-            {
-              "name": "Crypto Briefing",
-              "url": "https://cryptobriefing.com/solana-foundation-joins-hong-kongs-tokenized-securities-framework-initiative/"
-            },
-            {
-              "name": "Solana Compass",
-              "url": "https://solanacompass.com/news/solana-foundation-joins-hong-kongs-tokenized-securities-framework-as-an-ecosystem-participant"
-            }
-          ]
-        },
-        {
-          "id": "20261205-bitcoin-02",
-          "category": "bitcoin",
-          "time": "2026-12-04T04:16:00Z",
-          "title": {
-            "zh": "Metaplanet拟出售约4亿美元比特币，放弃10万枚持仓目标",
-            "en": "Metaplanet May Sell About $400 Million in Bitcoin, Drops 100,000 BTC Target"
-          },
-          "summary": {
-            "zh": "日本上市公司Metaplanet修改投资政策，允许出售约15%的比特币持仓，按最新披露的4.4万枚计算约6600枚，以周二参考价计约4亿美元，但公司尚未决定是否出售。公司同时放弃了年底前持有10万枚比特币的目标，并取消了2027年底前达到21万枚的期限，但仍保留21万枚的长期目标。出售所得可能用于在股价低于持币价值时回购股票、赎回优先股或日后重新买入比特币。",
-            "en": "Japan-listed Metaplanet revised its investment policy to allow the sale of about 15% of its bitcoin holdings — roughly 6,600 BTC, worth about $400 million at Tuesday's reference price, based on its last reported 44,000 BTC — though no decision on a sale has been made. The company also scrapped its target of holding 100,000 BTC by year-end and dropped its end-2027 deadline for reaching 210,000 BTC, while keeping the 210,000 BTC ambition. Proceeds could fund share buybacks when the stock trades below the value of its bitcoin holdings, preferred-share redemptions, or future bitcoin purchases."
-          },
-          "sources": [
-            {
-              "name": "CoinDesk",
-              "url": "https://www.coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target"
-            },
-            {
-              "name": "Blockonomi",
-              "url": "https://blockonomi.com/metaplanet-may-sell-bitcoin-to-buy-back-shares-trading-below-holdings-value/"
-            }
-          ]
-        },
-        {
-          "id": "20261205-ethereum-02",
-          "category": "ethereum",
-          "time": "2026-12-03T17:52:00Z",
-          "title": {
-            "zh": "以太坊跑赢比特币，ETH/BTC汇率逼近0.03",
-            "en": "Ether Outperforms Bitcoin as ETH/BTC Ratio Climbs Near 0.03"
-          },
-          "summary": {
-            "zh": "在全市场抛售中，以太坊相对比特币走强，币安ETH/BTC交易对单日上涨6.73%，盘中高点接近0.03，过去七天累计跑赢比特币近7%，结束了此前的窄幅震荡。市场将此归因于以太坊在抗量子密码学方面的系统性准备，包括今年1月成立的专责研究团队和11月23日发布的后量子与后AI愿景（Post-Quantum and Post-AI Vision）。需要说明的是，两者以美元计价均在下跌，以太坊的强势仅是相对表现。",
-            "en": "Ether outperformed bitcoin sharply during the broad sell-off, with the ETH/BTC pair on Binance surging 6.73% in a session to an intraday peak near 0.03, gaining almost 7% against bitcoin over seven days and breaking out of a narrow range. The move is linked to Ethereum's structured preparations for post-quantum cryptography, including a dedicated research team formed in January 2026 and a post-quantum and post-AI vision published on November 23. Both assets fell in dollar terms; ether's strength is relative only."
-          },
-          "sources": [
-            {
-              "name": "U.Today",
-              "url": "https://u.today/ethereum-crushing-bitcoin-btc-amid-relentless-sell-off"
-            },
-            {
-              "name": "CryptoNews",
-              "url": "https://cryptonews.net/news/ethereum/33846042/"
-            }
-          ]
-        },
-        {
-          "id": "20261205-tech-01",
-          "category": "tech",
-          "time": "2026-12-03T08:01:00Z",
-          "title": {
-            "zh": "Hydration遭伪造预言机价格攻击，损失约223万美元ETH",
-            "en": "Hydration Loses About $2.23 Million in ETH in Forged Oracle Price-Feed Attack"
-          },
-          "summary": {
-            "zh": "波卡（Polkadot）生态DeFi协议Hydration 12月3日确认遭到攻击，约1421枚ETH（约223万美元）被转出。安全公司CertiK追踪发现，攻击者从自己的地址发布了一条未经授权的Wormhole价格消息，将SPY代币价格伪造成20亿美元，随后以0.01枚SPY作抵押，在约90秒内完成19笔跨17种资产的借款。Hydration已暂停相关业务、冻结剩余受影响资金并关闭被利用的通道，同时向攻击者发出链上消息，提出以160枚ETH作为归还赏金（Bounty）。",
-            "en": "Polkadot DeFi protocol Hydration confirmed on December 3 that about 1,421 ETH (roughly $2.23 million) left the platform in an active exploit. Security firm CertiK traced the attack to a forged Wormhole price message that set the price of SPY to $2 billion; the attacker then deposited 0.01 SPY as collateral and executed 19 borrows across 17 assets in about 90 seconds. Hydration has paused the affected operations, frozen the remaining exposed funds, shut the exploited path, and sent the attacker an on-chain message offering a 160 ETH bounty for the funds' return."
-          },
-          "sources": [
-            {
-              "name": "The Crypto Times",
-              "url": "https://www.cryptotimes.io/2026/12/03/hydration-exploit-fake-wormhole-price-feed-lets-hacker-drain-2-23m-in-eth/"
-            },
-            {
-              "name": "TSN",
-              "url": "https://tsnmedia.org/hydration-exploit/"
-            }
-          ]
-        },
-        {
-          "id": "20261205-tech-02",
-          "category": "tech",
-          "time": "2026-12-02T23:19:00Z",
-          "title": {
-            "zh": "ApeChain遭攻击损失987万美元，网络暂停，APE大跌",
-            "en": "ApeChain Exploit Drains $9.87 Million; Network Paused as APE Slides"
-          },
-          "summary": {
-            "zh": "攻击者利用ApeChain原生收益（Native Yield）功能的漏洞，在一笔交易内将1枚APE余额反复翻倍28次，膨胀至约2.68亿枚，随后通过官方LayerZero跨链桥提出约1.38亿枚真实APE，价值约987万美元。团队已暂停ApeChain网络并冻结剩余约1.3亿枚APE，正与基础设施开发商Caldera合作修复漏洞，同时向攻击者开出10%的赏金以换取归还资金。受攻击影响，APE价格单日下跌约18%。",
-            "en": "An attacker exploited a flaw in ApeChain's native yield feature, doubling a 1 APE balance 28 times within a single transaction to about 268 million APE, then withdrew about 138 million real APE — worth roughly $9.87 million — through the official LayerZero bridge. The team has paused the ApeChain network and frozen the remaining roughly 130 million APE, working with infrastructure provider Caldera on a fix, and offered the attacker a 10% bounty for returning the funds. APE fell roughly 18% on the day."
-          },
-          "sources": [
-            {
-              "name": "CoinTelegraph",
-              "url": "https://cointelegraph.com/news/apecoin-drops-18-after-exploiter-turns-1-ape-into-99m"
-            },
-            {
-              "name": "ForkLog",
-              "url": "https://forklog.com/en/hacker-drains-9-9m-from-apechain-ape-price-drops-22/"
-            }
-          ]
-        }
-      ]
     }
   ],
-  "updated": "2026-12-18"
+  "updated": "2026-12-19"
 }
