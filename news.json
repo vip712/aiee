@@ -1,6 +1,333 @@
 {
   "days": [
     {
+      "date": "2026-12-20",
+      "items": [
+        {
+          "id": "20261220-panoptic-exploit",
+          "category": "tech",
+          "time": "2026-12-19T21:47:34Z",
+          "title": {
+            "zh": "Panoptic V2遭攻击被抽走35.1万USDC，市场暂停",
+            "en": "Panoptic V2 exploit drains 351,024 USDC, markets paused"
+          },
+          "summary": {
+            "zh": "以太坊期权协议（Options Protocol）Panoptic的V2市场被攻击者抽走351,024枚USDC，资金随后换成约231枚ETH并转入混币器（Mixer）Tornado Cash。Panoptic已暂停V2市场并关闭应用界面，称正调查根本原因并评估剩余资金回收，尚未公布官方损失总额。",
+            "en": "An attacker took 351,024 USDC from Ethereum options protocol Panoptic's V2 markets, swapped it for about 231 ETH and deposited it into mixer Tornado Cash. Panoptic paused its V2 markets and disabled its app while investigating the root cause and assessing recovery of remaining funds."
+          },
+          "sources": [
+            {
+              "name": "The Block",
+              "url": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225"
+            },
+            {
+              "name": "OnchainBeat",
+              "url": "https://onchainbeat.com/news/2026/12/panoptic-halts-v2-options-after-at-least-351-000-drained/"
+            }
+          ]
+        },
+        {
+          "id": "20261220-solana-tokenized-stocks",
+          "category": "solana",
+          "time": "2026-12-19T20:30:04Z",
+          "title": {
+            "zh": "Solana代币化股票交易增28倍至198亿美元，份额降至22%",
+            "en": "Solana tokenized-stock trading grows 28-fold to $19.8B as share falls to 22%"
+          },
+          "summary": {
+            "zh": "Birdeye数据显示，2026年1月1日至12月5日Solana上代币化股票（Tokenized Stocks）的现货去中心化交易所（DEX）交易量约198亿美元，约为2025年全年的28倍。同期全链追踪交易量达898亿美元，Solana份额由约86%降至22%，但其持有地址约235万仍居各链首位。",
+            "en": "Birdeye data show Solana tokenized-stock spot DEX volume reached about $19.8 billion from Jan. 1 to Dec. 5, 2026, roughly 28 times full-year 2025. Tracked cross-chain volume reached $89.8 billion, cutting Solana's share from about 86% to 22%, while its roughly 2.35 million holder addresses still led all chains."
+          },
+          "sources": [
+            {
+              "name": "CryptoSlate",
+              "url": "https://cryptoslate.com/how-solana-lost-market-share-even-as-its-tokenized-stock-trading-grew-28-fold/?utm_source=thecryptoapp"
+            },
+            {
+              "name": "PANews",
+              "url": "https://panews.io/articles/01a2891d-769a-7341-abe4-00b671837031"
+            }
+          ]
+        },
+        {
+          "id": "20261220-solana-price-60",
+          "category": "solana",
+          "time": "2026-12-19T19:31:56Z",
+          "title": {
+            "zh": "SOL重返60美元上方，期货未平仓量回升",
+            "en": "SOL reclaims $60 as futures open interest rises"
+          },
+          "summary": {
+            "zh": "SOL在周五跌破55美元后于周六重返60美元上方，为12月10日以来首次，24小时涨幅约9.5%至60.32美元。期货未平仓量（Open Interest）回升至约5,680万枚SOL，SOL现货ETF（Spot ETF）12月18日成交约2,512万美元但净流入为零。",
+            "en": "SOL reclaimed $60 on Saturday for the first time since Dec. 10 after dipping below $55 on Friday, rising about 9.5% in 24 hours to $60.32. Futures open interest recovered to about 56.8 million SOL, while Solana spot ETFs traded $25.12 million on Dec. 18 with zero net flows."
+          },
+          "sources": [
+            {
+              "name": "The Coin Republic",
+              "url": "https://www.thecoinrepublic.com/2026/12/19/solana-price-breakout-in-sight-as-10-week-downtrend-weakens/"
+            },
+            {
+              "name": "CoinGape",
+              "url": "https://coingape.com/markets/solana-price-outlook-as-cup-and-handle-breakout-gains-momentum-is-80-next/"
+            }
+          ]
+        },
+        {
+          "id": "20261220-gala-bridge-hack",
+          "category": "tech",
+          "time": "2026-12-19T18:32:21Z",
+          "title": {
+            "zh": "Gala Games跨链桥遭攻击，攻击者获利约450万美元",
+            "en": "Gala Games bridge exploit nets attacker about $4.5 million"
+          },
+          "summary": {
+            "zh": "攻击者利用Gala Games在以太坊与Solana的跨链桥（Bridge）铸造近1,880亿枚GALA并提走其他资产，合计获利约3,000枚ETH、约450万美元，资金随后转入Tornado Cash。GALA在币安一度下跌22.4%，这是Gala四个月内第二起安全事件，官方尚未公布完整技术报告。",
+            "en": "An attacker minted nearly 188 billion GALA and withdrew other assets from Gala Games' Ethereum and Solana bridges, netting about 3,000 ETH worth roughly $4.5 million before sending proceeds to Tornado Cash. GALA fell 22.4% on Binance in the incident, Gala's second security event in four months, with no full technical report yet published."
+          },
+          "sources": [
+            {
+              "name": "The Block",
+              "url": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215"
+            },
+            {
+              "name": "CryptoRank",
+              "url": "https://cryptorank.io/news/feed/13fb6-gala-games-bridge-hacked-5-8m-exploit-mints-3-5b-gala-tokens"
+            }
+          ]
+        },
+        {
+          "id": "20261220-stablecoin-supply",
+          "category": "market",
+          "time": "2026-12-19T18:00:44Z",
+          "title": {
+            "zh": "USDT与USDC一周同步收缩，稳定币总规模约2,786亿美元",
+            "en": "USDT and USDC shrink in same week as stablecoin supply sits near $278.6B"
+          },
+          "summary": {
+            "zh": "DefiLlama数据显示12月18日稳定币（Stablecoin）总规模约2,786亿美元，USDT约1,715亿美元、USDC约692亿美元，两者合计约占86%。过去七天USDT减少约7.17亿美元、USDC减少约3.58亿美元，美元稳定币总量约为以太币市值的1.66倍，接近12月5日的1.72倍纪录。",
+            "en": "DefiLlama put total stablecoin value near $278.6 billion on Dec. 18, with USDT around $171.5 billion and USDC around $69.2 billion, together about 86% of the market. USDT fell about $717 million and USDC about $358 million over seven days, while dollar stablecoins stood at 1.66 times Ether's market value, near the Dec. 5 record of 1.72."
+          },
+          "sources": [
+            {
+              "name": "Crypto Bulletin",
+              "url": "https://cryptobulletin.info/stablecoin-saturday-usdt-usdc-supply-dec-19/"
+            },
+            {
+              "name": "Mempool Brief",
+              "url": "https://mempoolbrief.com/articles/dollar-stablecoins-now-exceed-all-ether-by-1-66x-near-record-ratio"
+            }
+          ]
+        },
+        {
+          "id": "20261220-rome-solana-pq",
+          "category": "solana",
+          "time": "2026-12-19T13:53:00Z",
+          "title": {
+            "zh": "Rome在Solana测试网完成抗量子交易，签名体积成瓶颈",
+            "en": "Rome tests post-quantum transactions on Solana edgenet, signature size is the bottleneck"
+          },
+          "summary": {
+            "zh": "Rome Protocol在Solana实验集群Edgenet上测试抗量子（Post-Quantum）交易，使用ML-DSA-44签名的交易以3,858字节成功落地，计算消耗与Ed25519相同。测试同时显示，以太坊兼容钱包的leanSPHINCS签名与抗量子手续费支付方合并后会超过8,192字节上限，可能需拆分至多笔交易。",
+            "en": "Rome Protocol tested post-quantum transactions on Solana's experimental Edgenet cluster, landing an ML-DSA-44-signed transaction at 3,858 bytes with the same compute use as Ed25519. The tests also showed an Ethereum-compatible leanSPHINCS signature combined with a post-quantum fee payer would exceed the 8,192-byte limit and may need splitting across transactions."
+          },
+          "sources": [
+            {
+              "name": "The Crypto Times",
+              "url": "https://www.cryptotimes.io/2026/12/19/rome-tests-post-quantum-ethereum-transactions-on-solana/"
+            },
+            {
+              "name": "Global Eye 24",
+              "url": "https://globaleye24.com/news/solana-tests-post-quantum-transactions-on-edgenet-6106"
+            }
+          ]
+        },
+        {
+          "id": "20261220-market-rally-47k",
+          "category": "market",
+          "time": "2026-12-19T12:39:00Z",
+          "title": {
+            "zh": "比特币重返4.7万美元上方，3.13亿美元空头被清算",
+            "en": "Bitcoin tops $47,000 as $313M in BTC and ETH shorts are liquidated"
+          },
+          "summary": {
+            "zh": "比特币周六24小时上涨逾6%并站上47,000美元，以太币上涨约8.5%至约1,565美元，SOL与狗狗币涨幅均逾9%。CoinGlass数据显示约1.716亿美元比特币空头（Shorts）与1.418亿美元以太币空头被清算，合计约3.13亿美元，CoinDesk 20指数上涨6.6%。",
+            "en": "Bitcoin rose more than 6% over 24 hours to trade above $47,000 on Saturday, while ether gained about 8.5% to around $1,565 and SOL and dogecoin each rose more than 9%. CoinGlass data showed about $171.6 million in bitcoin shorts and $141.8 million in ether shorts liquidated, roughly $313 million combined, as the CoinDesk 20 index rose 6.6%."
+          },
+          "sources": [
+            {
+              "name": "CoinDesk",
+              "url": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts"
+            },
+            {
+              "name": "Enter The Crypto",
+              "url": "https://www.enterthecrypto.com/articles/daily-brief-2026-12-19"
+            }
+          ]
+        },
+        {
+          "id": "20261220-ethereum-etf-week",
+          "category": "ethereum",
+          "time": "2026-12-19T10:57:38Z",
+          "title": {
+            "zh": "以太坊现货ETF一周净流入4,770万美元，周五再入4,300万美元",
+            "en": "Spot ether ETFs draw $47.7M for the week, including $43M on Friday"
+          },
+          "summary": {
+            "zh": "美国现货以太坊ETF（Spot Ether ETF）周四流入4,920万美元、周五流入4,300万美元，全周净流入约4,770万美元，扭转此前一周的净流出。贝莱德ETHA周五流入3,790万美元居首，以太币周六一度升至两周多高位、约1,577美元。",
+            "en": "U.S. spot ether ETFs took in $49.2 million on Thursday and $43 million on Friday for a weekly net inflow of about $47.7 million, reversing the prior week's outflows. BlackRock's ETHA led Friday with $37.9 million as ether rose to a more-than-two-week high near $1,577 on Saturday."
+          },
+          "sources": [
+            {
+              "name": "Stocktwits",
+              "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/ethereum-hits-2-week-high-as-etf-inflows-return-s-and-p-ranks-eth-lowest-risk-score/cNdIYAURadP"
+            },
+            {
+              "name": "The Cryptonomist",
+              "url": "https://en.cryptonomist.ch/2026/12/19/us-crypto-etf-flows/"
+            }
+          ]
+        },
+        {
+          "id": "20261220-ethereum-default-account",
+          "category": "ethereum",
+          "time": "2026-12-19T09:20:08Z",
+          "title": {
+            "zh": "以太坊开发者推进抗量子“默认账户”，Hegotá聚焦后量子安全",
+            "en": "Ethereum developers advance quantum-resistant 'default account' as Hegotá focuses on post-quantum security"
+          },
+          "summary": {
+            "zh": "以太坊核心开发者同意在Hegotá升级纳入EIP-7851与EIP-8151，并推进无需智能合约钱包（Smart Contract Wallet）的抗量子“默认账户”，由网络直接验证leanSPHINCS签名。Hegotá测试网目标12月21日启动、12月29日暂定冻结规格，主网日期尚未公布，Glamsterdam仍定于2027年1月26日。",
+            "en": "Ethereum core developers agreed to include EIP-7851 and EIP-8151 in Hegotá and advance a quantum-resistant 'default account' that verifies leanSPHINCS signatures natively without a smart contract wallet. A Hegotá devnet is targeted for Dec. 21 with specifications tentatively finalized Dec. 29, no mainnet date is set, and Glamsterdam remains scheduled for Jan. 26, 2027."
+          },
+          "sources": [
+            {
+              "name": "The Block",
+              "url": "https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159"
+            },
+            {
+              "name": "CoinCentral",
+              "url": "https://coincentral.com/ethereum-plans-default-account-to-protect-users-from-future-quantum-computer-attacks/"
+            }
+          ]
+        },
+        {
+          "id": "20261220-bitcoin-etf-inflow",
+          "category": "bitcoin",
+          "time": "2026-12-19T06:53:51Z",
+          "title": {
+            "zh": "比特币现货ETF流入1,260万美元，终结六日净流出",
+            "en": "Spot Bitcoin ETFs take in $12.6M, ending six-day outflow streak"
+          },
+          "summary": {
+            "zh": "美国现货比特币ETF（Spot Bitcoin ETF）12月18日净流入1,260万美元，终结此前六个交易日合计约11.5亿美元的净流出。贝莱德IBIT流入1,860万美元居首，WisdomTree的BTCW流出1,320万美元，单日流入仅约为此前流出规模的1%。",
+            "en": "U.S. spot Bitcoin ETFs took in $12.6 million net on Dec. 18, ending six straight sessions of outflows totaling about $1.15 billion. BlackRock's IBIT led with $18.6 million while WisdomTree's BTCW lost $13.2 million, leaving the day's inflow at roughly 1% of the preceding outflow streak."
+          },
+          "sources": [
+            {
+              "name": "COINOTAG",
+              "url": "https://en.coinotag.com/bitcoin-btc-etfs-return-to-inflows-12-6m-ibit"
+            },
+            {
+              "name": "Crypto Daily Wire",
+              "url": "https://cryptodailywire.com/etf/bitcoin-etf-inflows-end-six-day-outflow-streak/"
+            }
+          ]
+        },
+        {
+          "id": "20261220-irs-staking-notice",
+          "category": "regulation",
+          "time": "2026-12-19T05:58:15Z",
+          "title": {
+            "zh": "IRS临时放宽外国投资者质押奖励30%预扣税",
+            "en": "IRS gives temporary relief from 30% withholding on foreign staking rewards"
+          },
+          "summary": {
+            "zh": "美国国税局（IRS）与财政部发布Notice 2027-4，允许预扣代理人（Withholding Agent）将外国公司与非居民个人在无许可权益证明（Proof-of-Stake）网络的质押奖励（Staking Rewards）视为外国来源收入，从而免除30%预扣并可不报Form 1042-S。该临时放宽 有效至国会就质押收入来源立法或法律另有变化，不适用于美国纳税人、空投与分叉。",
+            "en": "The IRS and Treasury issued Notice 2027-4 allowing withholding agents to treat staking rewards paid to foreign corporations and nonresident individuals on permissionless proof-of-stake networks as foreign-source income, removing 30% withholding and Form 1042-S reporting. The temporary relief lasts until Congress legislates on staking-income sourcing or the law otherwise changes, and does not cover U.S. taxpayers, airdrops or forks."
+          },
+          "sources": [
+            {
+              "name": "Coindaro",
+              "url": "https://www.coindaro.com/irs-staking-rewards-foreign-investors-withholding-notice-2027-4/"
+            },
+            {
+              "name": "BSCN",
+              "url": "https://bsc.news/news/irs-staking-rewards-withholding-foreign-investors"
+            }
+          ]
+        },
+        {
+          "id": "20261220-sec-rule-611",
+          "category": "regulation",
+          "time": "2026-12-19T00:00:00Z",
+          "title": {
+            "zh": "SEC废除Rule 611交易穿越禁令，代币化股票间接受益",
+            "en": "SEC rescinds Rule 611 trade-through ban, with incidental benefit for tokenized stocks"
+          },
+          "summary": {
+            "zh": "美国证券交易委员会（SEC）12月18日通过最终修正案，废除Regulation NMS的Rule 611交易穿越（Trade-Through）禁令与Rule 610(e)锁定/交叉报价限制，将于《联邦公报》刊登后180天生效。SEC称对代币化股票（Tokenized Stocks）市场的促进是附带效果，最佳执行（Best Execution）义务仍然保留。",
+            "en": "The SEC adopted final amendments on Dec. 18 rescinding Regulation NMS Rule 611's trade-through ban and Rule 610(e)'s locked-and-crossed quote restrictions, effective 180 days after Federal Register publication. The SEC called the benefit to tokenized-stock markets incidental, while brokers' best-execution duty remains in place."
+          },
+          "sources": [
+            {
+              "name": "SEC",
+              "url": "https://www.sec.gov/rules-regulations/2026/12/s7-2026-20"
+            },
+            {
+              "name": "PolicyQuant",
+              "url": "https://policyquant.com/news/sec-repeals-reg-nms-order-protection-rule-611-trade-through-atkins-2026/"
+            }
+          ]
+        },
+        {
+          "id": "20261220-tether-tezos-kava",
+          "category": "tech",
+          "time": "2026-12-18T23:25:00Z",
+          "title": {
+            "zh": "Tether停止在Tezos与Kava发行USDT，赎回保留至2027年底",
+            "en": "Tether ends USDT issuance on Tezos and Kava, redemptions open until late 2027"
+          },
+          "summary": {
+            "zh": "Tether自12月18日起停止在Tezos与Kava区块链新发行USDT，两条链流通量合计约5,530万美元，约占USDT总量的0.03%。现有持有人可在2027年12月18日前直接赎回，或经第三方平台换至其他受支持链的USDT。",
+            "en": "Tether stopped issuing new USDT on the Tezos and Kava blockchains effective Dec. 18, affecting about $55.3 million in circulation, roughly 0.03% of all USDT. Holders can redeem directly until Dec. 18, 2027 or swap into USDT on other supported chains through third-party platforms."
+          },
+          "sources": [
+            {
+              "name": "OnchainBeat",
+              "url": "https://onchainbeat.com/news/2026/12/tether-stops-issuing-usdt-on-tezos-and-kava/"
+            },
+            {
+              "name": "CoinNess",
+              "url": "https://coinness.com/en/news/1180085"
+            }
+          ]
+        },
+        {
+          "id": "20261220-iota-evm-sunset",
+          "category": "tech",
+          "time": "2026-12-18T15:13:41Z",
+          "title": {
+            "zh": "IOTA EVM两次漏洞后仅开放提现，2027年1月31日永久关停",
+            "en": "IOTA EVM reopens for withdrawals only after two exploits, shuts Jan. 31, 2027"
+          },
+          "summary": {
+            "zh": "IOTA基金会称IOTA EVM已于12月18日以仅提现（Withdrawal-Only）模式恢复，并将于2027年1月31日永久停止出块。12月5至6日两次节点漏洞造成312,227.76枚USDT损失及约863万枚IOTA储备被抽走，基金会称用户余额未被篡改且损失将全额覆盖。",
+            "en": "The IOTA Foundation said IOTA EVM resumed in withdrawal-only mode on Dec. 18 and will permanently stop producing blocks on Jan. 31, 2027. Two node exploits on Dec. 5-6 caused a 312,227.76 USDT loss and drained about 8.63 million IOTA from reserves, with user balances unaltered and losses to be fully covered."
+          },
+          "sources": [
+            {
+              "name": "IOTA Foundation",
+              "url": "https://blog.iota.org/iota-evm-sunset/"
+            },
+            {
+              "name": "Crypto Briefing",
+              "url": "https://cryptobriefing.com/iota-shut-down-evm-network-january-2027/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-19",
       "items": [
         {
@@ -3399,242 +3726,7 @@
           ]
         }
       ]
-    },
-    {
-      "date": "2026-12-06",
-      "items": [
-        {
-          "id": "20261206-tech-01",
-          "category": "tech",
-          "time": "2026-12-05T22:47:00Z",
-          "title": {
-            "zh": "Anthropic与OpenAI证实其AI模型发现了密码学弱点，称暂无直接威胁",
-            "en": "Anthropic and OpenAI Confirm Their AI Models Found Cryptography Weaknesses"
-          },
-          "summary": {
-            "zh": "Anthropic与OpenAI在12月5日的联合声明中证实，两家公司的未发布AI模型在测试中各自发现了部分互联网密码学底层数学中的弱点，这正是美国国家安全局（NSA）12月2日警告的来源。两家公司强调，这些弱点目前不对公众构成直接威胁，且不影响NIST的后量子密码学（Post-Quantum Cryptography）标准，但均已将自身迁移计划提前至2027年上半年。Paradigm联合创始人Matt Huang表示，弱点涉及椭圆曲线密码学（Elliptic-Curve Cryptography），并敦促加密行业加快升级。",
-            "en": "Anthropic and OpenAI confirmed in a joint statement on December 5 that their unreleased AI models each found weaknesses in the underlying mathematics of some cryptography protecting the internet — the discoveries behind the NSA's December 2 warning. Both companies said the flaws pose no immediate threat to the public and do not affect NIST's post-quantum cryptography standards, but each has pulled its own migration forward to the first half of 2027. Paradigm co-founder Matt Huang said the weaknesses affect elliptic-curve cryptography and urged the crypto industry to move quickly."
-          },
-          "sources": [
-            {
-              "name": "CoinDoo",
-              "url": "https://coindoo.com/anthropic-openai-crypto-flaws-not-an-immediate-threat/"
-            },
-            {
-              "name": "Coinpedia",
-              "url": "https://coinpedia.org/news/bitcoin-news-today-elliptic-curve-weakness-confirmed-as-expert-urges-btc-to-go-post-quantum/"
-            }
-          ]
-        },
-        {
-          "id": "20261206-ethereum-01",
-          "category": "ethereum",
-          "time": "2026-12-05T14:55:21Z",
-          "title": {
-            "zh": "以太坊跌至1,340美元附近周期新低，1,300美元成关键支撑",
-            "en": "Ether Hits New Cycle Low Near $1,340 as $1,300 Emerges as Key Support"
-          },
-          "summary": {
-            "zh": "以太坊24小时下跌13.8%，一度跌至1,340.87美元，创本轮周期新低，价格回到2023年初水平，相对历史高点下跌约71%。现货以太坊ETF（Spot Ether ETF）当周净流出3.647亿美元，14个交易日累计流出约9.57亿美元。分析师认为1,300美元是下一个关键支撑位，14日RSI已跌至23附近，处于深度超卖区间。",
-            "en": "Ether fell 13.8% in 24 hours to a daily low of $1,340.87, a new cycle low that takes the price back to early-2023 levels, about 71% below its all-time high. Spot Ether ETFs saw $364.7 million in net outflows for the week, with 14 straight sessions totaling about $957.4 million. Analysts see $1,300 as the next key support, with the 14-day RSI near 23, deep in oversold territory."
-          },
-          "sources": [
-            {
-              "name": "The Coin Republic",
-              "url": "https://www.thecoinrepublic.com/2026/12/05/ethereum-price-faces-crucial-1300-support-after-hitting-new-cycle-low/"
-            },
-            {
-              "name": "CoinCentral",
-              "url": "https://coincentral.com/ethereum-eth-price-crashes-to-1300-as-massive-selling-triggers-liquidations/"
-            }
-          ]
-        },
-        {
-          "id": "20261206-market-02",
-          "category": "market",
-          "time": "2026-12-05T13:31:20Z",
-          "title": {
-            "zh": "现货比特币ETF周五再现大额流出，IBIT占约5亿美元",
-            "en": "Spot Bitcoin ETFs See Heavy Friday Outflows as IBIT Accounts for About $500 Million"
-          },
-          "summary": {
-            "zh": "美国现货比特币ETF（Spot Bitcoin ETF）周五再度出现数亿美元净流出，其中贝莱德IBIT一家约占5亿美元，显示部分大型持有者正在重新评估持仓。现货以太坊ETF（Spot Ether ETF）同日净流出7,000万美元，为连续第14个流出交易日。ETF资金持续外流与创纪录的清算潮共同加剧了市场抛售。",
-            "en": "U.S. spot Bitcoin ETFs saw outflows in the hundreds of millions of dollars on Friday, with BlackRock's IBIT alone accounting for up to $500 million, suggesting some large holders are reassessing their exposure. Spot Ether ETFs lost $70 million the same day, their 14th straight session of net outflows. The persistent ETF withdrawals, combined with a record liquidation wave, added to the selling pressure."
-          },
-          "sources": [
-            {
-              "name": "Crypto Briefing",
-              "url": "https://cryptobriefing.com/bitcoin-falls-below-41000-first-time-since-2024/"
-            },
-            {
-              "name": "Coinpaper",
-              "url": "https://coinpaper.com/39925/ethereum-crashes-below-1-300-as-investors-brace-for-further-losses"
-            }
-          ]
-        },
-        {
-          "id": "20261206-market-01",
-          "category": "market",
-          "time": "2026-12-05T13:08:00Z",
-          "title": {
-            "zh": "比特币跌破4.2万美元，创纪录清算潮席卷市场",
-            "en": "Bitcoin Falls Below $42,000 as Record $3.9 Billion Liquidation Wave Hits"
-          },
-          "summary": {
-            "zh": "比特币周五晚间一度跌至约41,666美元（Bitstamp），为2024年1月以来最低，24小时内全市场清算约39.1亿美元（CoinGlass），其中多头占绝大部分。纳斯达克下跌2.4%、芯片股重挫加剧了抛售，恐惧与贪婪指数（Fear & Greed Index）跌至8，处于极度恐惧区间。比特币随后回升至44,600美元附近，但市场仍在关注4万美元关口能否守住。",
-            "en": "Bitcoin slid to about $41,666 on Bitstamp late Friday, its lowest since January 2024, as roughly $3.9 billion in crypto derivatives positions were liquidated within 24 hours, mostly longs. A 2.4% drop in the Nasdaq and a rout in chip stocks added to the pressure, pushing the Fear & Greed Index to 8, deep in extreme fear. Bitcoin later steadied near $44,600, with traders now watching whether the $40,000 level holds."
-          },
-          "sources": [
-            {
-              "name": "CoinDesk",
-              "url": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed"
-            },
-            {
-              "name": "The Coin Republic",
-              "url": "https://www.thecoinrepublic.com/2026/12/05/bitcoin-price-hits-lowest-since-january-2024-as-the-crypto-selloff-deepens/"
-            }
-          ]
-        },
-        {
-          "id": "20261206-tech-02",
-          "category": "tech",
-          "time": "2026-12-05T12:53:01Z",
-          "title": {
-            "zh": "币安与OKX各承诺至少1,000万美元推进后量子加密安全",
-            "en": "Binance and OKX Each Pledge at Least $10 Million for Post-Quantum Crypto Security"
-          },
-          "summary": {
-            "zh": "币安与OKX宣布各自承诺至少1,000万美元，资助主要区块链网络的后量子密码学（Post-Quantum Cryptography）研发与迁移工作。币安还将把冷钱包（Cold Wallet）资产分批转移至从未公开过公钥的新地址，并在迁移完成后更新储备证明（Proof of Reserves）。两家交易所均表示，目前没有公开证据表明量子计算机能够破解主流区块链的签名算法，用户无需自行转移资产。",
-            "en": "Binance and OKX each committed at least $10 million to fund post-quantum cryptography research and migration work across major blockchain networks. Binance will also move its cold-wallet assets in batches to new addresses whose public keys have never appeared on-chain, and update its proof of reserves once the migration is complete. Both exchanges said there is currently no public evidence that a quantum computer can break the signature schemes used by major blockchains, and users do not need to move their assets."
-          },
-          "sources": [
-            {
-              "name": "Crypto Briefing",
-              "url": "https://cryptobriefing.com/post-quantum-crypto-security-binance-okx/"
-            },
-            {
-              "name": "Cointelegraph",
-              "url": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security"
-            }
-          ]
-        },
-        {
-          "id": "20261206-solana-01",
-          "category": "solana",
-          "time": "2026-12-05T02:50:00Z",
-          "title": {
-            "zh": "SOL跌破60美元，隔夜低点52.10美元",
-            "en": "Solana Breaks Below $60, Touching $52.10 Overnight"
-          },
-          "summary": {
-            "zh": "SOL隔夜一度跌至52.10美元（Coinbase），为2023年12月以来首次跌破60美元，24小时跌幅近19%，跑输比特币和以太坊。OKX上的SOL合约持仓量（Open Interest）五小时内缩水逾21%，资金费率转为负值，显示杠杆多头被集中清算。美国现货SOL ETF近五个交易日几乎零流入，机构需求持续低迷。",
-            "en": "SOL fell as low as $52.10 on Coinbase overnight, its first trade below $60 since December 2023, losing almost 19% in 24 hours and underperforming Bitcoin and Ether. Open interest in SOL contracts on OKX shrank more than 21% within five hours and funding rates turned negative as leveraged longs were flushed out. U.S. spot SOL ETFs have seen almost no net inflows over the past five sessions, with institutional demand remaining weak."
-          },
-          "sources": [
-            {
-              "name": "CoinStats",
-              "url": "https://coinstats.app/news/9cf1a54a9acc7cc22ee443e2fe3fbaa93d095f008d56d72a1cb310626f2cd4c2_Solana-crash-liquidations-push-the-Solana-price-below-60-How-low-can-SOL-go/"
-            },
-            {
-              "name": "Crypto Times",
-              "url": "https://www.cryptotimes.io/2026/12/05/why-is-solana-price-going-down-sol-crashes-17/"
-            }
-          ]
-        },
-        {
-          "id": "20261206-bitcoin-02",
-          "category": "bitcoin",
-          "time": "2026-12-05T01:33:03Z",
-          "title": {
-            "zh": "比特币暴跌引发全行业追加保证金，特朗普媒体补缴2,500万美元",
-            "en": "Bitcoin Plunge Triggers Industry-Wide Margin Calls; Trump Media Covers $25 Million Call"
-          },
-          "summary": {
-            "zh": "比特币跌破44,000美元后，机构借贷市场出现一波追加保证金（Margin Call），Maple Finance称全行业借款人都在补缴抵押品。特朗普媒体（Trump Media）因其2亿美元比特币抵押贷款收到Blockchain.com的追加保证金要求，随后转入2,500万美元。该公司11月30日刚借入4.5亿美元比特币抵押贷款，用于回购可转债。",
-            "en": "As Bitcoin fell below $44,000, a wave of margin calls hit institutional borrowers across the industry, with Maple Finance saying borrowers are posting new collateral as calls go out. Trump Media received a margin call on its $200 million Bitcoin-backed loan from Blockchain.com and transferred $25 million to cover it. The company had borrowed $450 million in Bitcoin-backed loans on November 30 to repurchase convertible notes."
-          },
-          "sources": [
-            {
-              "name": "CoinDesk",
-              "url": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says"
-            },
-            {
-              "name": "Cointelegraph",
-              "url": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report"
-            }
-          ]
-        },
-        {
-          "id": "20261206-bitcoin-01",
-          "category": "bitcoin",
-          "time": "2026-12-04T18:38:01Z",
-          "title": {
-            "zh": "比特币持有者单日实现亏损40亿美元，创历史纪录",
-            "en": "Bitcoin Holders Realized a Record $4 Billion in Losses in One Day"
-          },
-          "summary": {
-            "zh": "Glassnode数据显示，比特币持有者周四单日实现亏损约40亿美元，超过2022年6月32亿美元的前纪录，成为有记录以来最大的单日抛售（Capitulation）日。分析指出，几乎所有亏损都来自过去两年内买入的币。这一数据表明，大量近期买家在暴跌中选择离场，而非长期持有者抛售。",
-            "en": "Bitcoin holders realized about $4 billion in losses on Thursday, surpassing the previous record of $3.2 billion set in June 2022, in what Glassnode called the largest capitulation day on record. Almost all of the losses came from coins bought within the last two years. The data suggests recent buyers, rather than long-term holders, drove the selling."
-          },
-          "sources": [
-            {
-              "name": "XTB",
-              "url": "https://www.xtb.com/int/market-analysis/news-and-research/bitcoin-falls-below-50-000-for-the-first-time-in-2-years"
-            },
-            {
-              "name": "Traders Union",
-              "url": "https://tradersunion.com/news/cryptocurrency-news/show/4554737-bitcoin-falls-below-48000/"
-            }
-          ]
-        },
-        {
-          "id": "20261206-regulation-01",
-          "category": "regulation",
-          "time": "2026-12-03T08:00:00Z",
-          "title": {
-            "zh": "美国参议院委员会推进四名SEC与CFTC提名人",
-            "en": "U.S. Senate Committees Advance Four SEC and CFTC Nominees"
-          },
-          "summary": {
-            "zh": "美国参议院农业委员会与银行委员会于11月30日和12月1日分别推进了四名市场监管机构提名人，包括CFTC的Nathan Anonick与Matthew Rowland，以及SEC的Kristin Johnson与Steven Levine。若获全体参议院确认，CFTC将从仅一名委员恢复至三名，SEC也将迎来唯一的民主党委员。与此同时，民主党参议员正推动2027年重启市场结构立法谈判。",
-            "en": "U.S. Senate committees advanced four bipartisan nominees for top market regulators on November 30 and December 1: Nathan Anonick and Matthew Rowland for the CFTC, and Kristin Johnson and Steven Levine for the SEC. If confirmed by the full Senate, the CFTC would expand from a single commissioner to three, and the SEC would gain its only Democratic commissioner. Democratic lawmakers are also pushing to reopen market-structure legislation talks in 2027."
-          },
-          "sources": [
-            {
-              "name": "Quantum Otter",
-              "url": "https://quantotter.com/articles/after-oversight-shift-committees-advance-crypto-nominees-e3d3018e/"
-            },
-            {
-              "name": "JD Supra",
-              "url": "https://www.jdsupra.com/legalnews/senators-challenge-sec-crypto-actions-6917065/"
-            }
-          ]
-        },
-        {
-          "id": "20261206-ethereum-02",
-          "category": "ethereum",
-          "time": "2026-12-01T00:00:00Z",
-          "title": {
-            "zh": "以太坊Glamsterdam升级定于12月15日上线Hoodi测试网",
-            "en": "Ethereum's Glamsterdam Upgrade Set for Hoodi Testnet on December 15"
-          },
-          "summary": {
-            "zh": "以太坊基金会确认，Glamsterdam升级将于12月15日19:12 UTC在Hoodi测试网激活，此前该升级已于10月6日在Sepolia测试网完成部署。升级包含提议者-构建者分离（ePBS）和区块级访问列表（BALs）等扩容改进，以及颇具争议的EIP-8037 gas定价调整，主网日期尚未确定，最早可能在2027年1月中旬。",
-            "en": "The Ethereum Foundation confirmed the Glamsterdam upgrade will activate on the Hoodi testnet on December 15 at 19:12 UTC, after deploying on Sepolia on October 6. The upgrade brings enshrined proposer-builder separation (ePBS), block-level access lists (BALs) and the contested EIP-8037 gas repricing, with no mainnet date set yet and mid-January 2027 the earliest possible window."
-          },
-          "sources": [
-            {
-              "name": "Ethereum Foundation Blog",
-              "url": "https://blog.ethereum.org/2026/12/01/glamsterdam-hoodi-reschedule"
-            },
-            {
-              "name": "FXStreet",
-              "url": "https://www.fxstreet.com/cryptocurrencies/news/ethereum-devs-set-glamsterdams-hoodi-rollout-for-mid-december-after-delays-202611270511"
-            }
-          ]
-        }
-      ]
     }
   ],
-  "updated": "2026-12-19"
+  "updated": "2026-12-20"
 }
