@@ -1,6 +1,249 @@
 {
   "days": [
     {
+      "date": "2026-12-21",
+      "items": [
+        {
+          "category": "market",
+          "id": "20261221-market-btc-sunday",
+          "sources": [
+            {
+              "name": "The Mempool Times",
+              "url": "https://themempooltimes.com/brief/2026-12-20/"
+            },
+            {
+              "name": "FinanceFeeds",
+              "url": "https://financefeeds.com/bitcoin-price-46600-sunday-needs-47601-for-green-week-etf-outflows-end-bull-51000-bear-42500/"
+            }
+          ],
+          "summary": {
+            "en": "Bitcoin stalled after Saturday's push to about $47,397, trading at $46,596 on Sunday morning and around $46,848 by evening, still below the week's $47,601 opening level. The Crypto Fear & Greed Index rose from 12 to 13 but remained in extreme fear for a 38th day, with total crypto market value near $1.74 trillion, ether around $1,552 and solana around $60.36.",
+            "zh": "比特币（Bitcoin, BTC）周六冲高至约47,397美元后回落，周日早间报46,596美元、晚间约46,848美元，仍低于本周开盘价47,601美元，周线转跌。加密恐惧贪婪指数（Crypto Fear & Greed Index）由12升至13，连续38天处于极度恐惧（extreme fear）区间；加密总市值约1.74万亿美元，以太币（Ether, ETH）约1,552美元、索拉纳（Solana, SOL）约60.36美元。"
+          },
+          "time": "2026-12-20T19:24:00Z",
+          "title": {
+            "en": "Bitcoin holds near $46,500–$46,800 on Sunday as Fear & Greed rises to 13, still in extreme fear",
+            "zh": "比特币周日守在4.65万–4.68万美元，恐惧贪婪指数升至13仍处极度恐惧"
+          }
+        },
+        {
+          "category": "market",
+          "id": "20261221-market-binance-tradfi",
+          "sources": [
+            {
+              "name": "MorningTick",
+              "url": "https://morningtick.com/post/binance-adds-usdc-bets-gold-silver-chip-stocks/"
+            },
+            {
+              "name": "The Block",
+              "url": "https://www.theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186"
+            },
+            {
+              "name": "TheStreet",
+              "url": "https://www.thestreet.com/crypto/markets/binance-to-accept-usdc-for-its-24-7-traditional-asset-contracts"
+            }
+          ],
+          "summary": {
+            "en": "Binance launches its first USDC-settled TradFi perpetual futures on Dec. 21, starting with gold (XAU), silver (XAG), the 3x semiconductor ETF SOXL and SanDisk (SNDK), trading 24/7 with maximum leverage of 100x, 100x, 50x and 75x respectively. Binance says TradFi contracts now account for about 35% of its perpetual futures volume, reaching $683 billion in November; the contracts are offered by ADGM-regulated Nest Exchange Limited and confer no ownership of the underlying assets.",
+            "zh": "币安（Binance）12月21日上线其传统金融（TradFi）永续合约（perpetual futures）中首批以USDC结算的产品，首批四只挂钩黄金（XAU）、白银（XAG）、三倍做多半导体ETF（SOXL）与闪迪（SanDisk, SNDK），全天候交易，最高杠杆分别为100倍、100倍、50倍与75倍。币安称TradFi合约已占其永续合约交易量约35%，11月该类合约交易量达6,830亿美元；合约由阿布扎比ADGM监管的Nest Exchange Limited提供，且不赋予标的资产所有权。"
+          },
+          "time": "2026-12-20T18:04:22Z",
+          "title": {
+            "en": "Binance launches first USDC-settled TradFi perpetuals on Dec. 21, covering gold, silver, SOXL and SanDisk",
+            "zh": "Binance 12月21日上线首批USDC结算TradFi永续，含金银、SOXL与闪迪"
+          }
+        },
+        {
+          "category": "tech",
+          "id": "20261221-tech-doge-bridge",
+          "sources": [
+            {
+              "name": "The Block",
+              "url": "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245"
+            },
+            {
+              "name": "OnchainBeat",
+              "url": "https://onchainbeat.com/news/2026/12/bridged-doge-exploit-drains-1-353-eth-from-uniswap-pools/"
+            }
+          ],
+          "summary": {
+            "en": "An attacker minted roughly a septillion unbacked wrapped DOGE on each of Ethereum and BNB Chain through the third-party doge.gay bridge on Dec. 20, sold over a trillion for 1,353 ETH and 1,846.66 BNB (about $2.9 million), and redeemed 40 million real dogecoin from bridge reserves, for a total take near $4.9 million. The mints carried valid minter signatures, leaving open whether a signing key was stolen or the signing system was tricked, and the bridge has not commented publicly. The Dogecoin network itself was not compromised; Blockaid's earlier $2.08 million figure counted only the Ethereum leg.",
+            "zh": "攻击者12月20日在以太坊与BNB Chain上通过第三方跨链桥（bridge）doge.gay各铸造约10^24枚无抵押包装DOGE，卖出逾1万亿枚换得1,353 ETH与1,846.66 BNB（合计约290万美元），并从桥储备兑出4,000万枚真实狗狗币（Dogecoin），总获利约490万美元。铸造请求携带有效铸币者签名（minter signature），密钥被盗还是签名系统被绕过尚无定论，桥方未公开回应。狗狗币原生链未被攻破，受损的是包装代币与桥储备，Blockaid早期估算的208万美元仅计以太坊一腿。"
+          },
+          "time": "2026-12-20T14:50:59Z",
+          "title": {
+            "en": "Attacker mints unbacked DOGE on third-party bridge, walks off with about $4.9 million across three chains",
+            "zh": "第三方DOGE跨链桥被铸无抵押代币，攻击者三链获利约490万美元"
+          }
+        },
+        {
+          "category": "ethereum",
+          "id": "20261221-ethereum-compounding",
+          "sources": [
+            {
+              "name": "CryptoNews",
+              "url": "https://cryptonews.mobile/news/ethereum-compounding-validators-majority-stake"
+            },
+            {
+              "name": "Coinaconda",
+              "url": "https://coinaconda.com/2026/12/18/lido-says-0x02-validators-secure-more-than-half-of-all-staked-eth/"
+            }
+          ],
+          "summary": {
+            "en": "Compounding validators — the 0x02 withdrawal-credential type that can hold up to 2,048 ETH — held 52.13% of Ethereum's active stake on Dec. 20 while making up only 4.30% of active validators, with an average effective balance near 63.98 ETH, according to CryptoKeyhole. Lido said on Dec. 18 that 0x02 validators already secured more than half of all staked ETH and of its own protocol TVL, framing the migration as preparation for the consensus layer's post-quantum transition; consolidation does not change how much ETH an operator controls, though the exit queue stood near 1.32 million ETH with a wait of about 24.6 days.",
+            "zh": "12月20日数据（CryptoKeyhole）显示，以太坊复利验证者（compounding validators，即0x02提款凭证、可持有至2,048 ETH）已握有52.13%的活跃质押（staking），却只占活跃验证者（validators）的4.30%，平均有效余额约63.98 ETH。Lido 12月18日亦称0x02验证者已保障全网过半质押ETH与自身协议过半锁仓，并把迁移视为共识层后量子（post-quantum）过渡的准备；合并（consolidation）不改变运营者控制的ETH总量，但退出队列约132万ETH、等待约24.6天。"
+          },
+          "time": "2026-12-20T13:42:00Z",
+          "title": {
+            "en": "Ethereum compounding validators pass half of staked ETH: 4.3% of validators hold 52.1%",
+            "zh": "以太坊复利验证者持仓过半：4.3%的验证者握有52.1%质押ETH"
+          }
+        },
+        {
+          "category": "tech",
+          "id": "20261221-tech-metis",
+          "sources": [
+            {
+              "name": "Metis (official)",
+              "url": "https://www.metis.io/blog/metis-andromeda-security-incident-update"
+            },
+            {
+              "name": "Finwire",
+              "url": "https://finwire.io/news/crypto-news/what-happened-to-metis-investigation-reveals-12025-metis-bridge-shortfall"
+            }
+          ],
+          "summary": {
+            "en": "Ethereum layer-2 Metis reversed its earlier no-loss assessment on Dec. 20, confirming six unauthorized transactions minted 25,975 METIS on Andromeda on Dec. 15, with six other bridged assets minted and burned in the same block on Dec. 16. A Dec. 20 upgrade cleared 13,920.86 METIS (53.59%) from eight associated addresses, leaving an estimated bridge reserve shortfall of 12,025.04 METIS under full redemption — a separate measure from the 12,054.14 METIS left uncleared, and the two must not be added. Andromeda keeps producing blocks while the official bridge stays suspended with no reopening date, with missing transaction-origin and sender checks during block import identified as the flaw.",
+            "zh": "以太坊二层网络（layer-2）Metis 12月20日推翻此前「无用户资产损失迹象」的说法，确认12月15日六笔未授权交易在Andromeda主网铸造25,975枚METIS，12月16日另有六种跨链资产遭未授权铸造后同区块销毁。12月20日网络升级清除了八个关联地址共13,920.86枚（占53.59%），按全额赎回测算官方跨链桥（bridge）储备缺口约12,025.04枚METIS，与未清除的12,054.14枚是两个口径、不可相加。Andromeda仍在出块，官方桥继续暂停且无恢复时间表，根源指向节点区块导入时交易来源与发送者校验缺失。"
+          },
+          "time": "2026-12-20T10:37:18Z",
+          "title": {
+            "en": "Metis confirms 25,975 METIS minted without authorization, bridge reserve shortfall about 12,025 METIS",
+            "zh": "Metis确认25,975枚METIS遭未授权铸造，官方桥储备缺口约12,025枚"
+          }
+        },
+        {
+          "category": "solana",
+          "id": "20261221-solana-etf-zero",
+          "sources": [
+            {
+              "name": "CoinCentral",
+              "url": "https://coincentral.com/solana-sol-price-climbs-above-60-as-cup-and-handle-pattern-triggers-breakout/"
+            },
+            {
+              "name": "AInvest",
+              "url": "https://www.ainvest.com/news/solana-jumped-8-percent-weekly-fees-on-its-network-just-hit-a-two-year-low-2612/"
+            },
+            {
+              "name": "SolanaHub",
+              "url": "https://solanahub.de/en/news/us-spot-solana-etf-vier-nulltage/"
+            }
+          ],
+          "summary": {
+            "en": "SOL rose more than 8% to about $60.35 on Dec. 19 before easing back below $60, to roughly $59.6 on Sunday, in a rebound driven mainly by short covering and spot buying rather than fund money. US spot Solana ETFs recorded zero net flow on four straight sessions, Dec. 15–18, with only about $0.5 million of net inflow for the week; on Dec. 18 the funds held about $798 million in net assets on $25.12 million of trading, with cumulative net inflows near $1.39 billion. Zero net flow means no shares were created or redeemed, not that nobody traded; the Dec. 21 US session is the next test.",
+            "zh": "SOL 12月19日一度涨逾8%至约60.35美元，周日回落至60美元下方（约59.6美元），反弹主要来自空头回补（short covering，做空者被迫买回平仓）与现货买盘，而非基金资金。美国现货Solana ETF 12月15–18日连续四个交易日净流量为零，全周仅净流入约50万美元；18日基金总净资产约7.98亿美元、成交约2,512万美元，累计净流入约13.9亿美元。零净流量指无新份额申购/赎回，不代表无人交易；12月21日美股恢复交易后的流量数据是下一验证点。"
+          },
+          "time": "2026-12-20T09:05:28Z",
+          "title": {
+            "en": "SOL slips back after weekend push above $60 as spot ETFs log fourth straight zero-flow day",
+            "zh": "SOL周末冲上60美元后回落，现货ETF连续四日零净流量"
+          }
+        },
+        {
+          "category": "regulation",
+          "id": "20261221-regulation-ndaa",
+          "sources": [
+            {
+              "name": "CryptoNews",
+              "url": "https://cryptonews.mobile/news/senate-blocks-defense-bill-prediction-market-cbdc"
+            },
+            {
+              "name": "Odaily",
+              "url": "https://www.odaily.com.cn/en/newsflash/549167"
+            }
+          ],
+          "summary": {
+            "en": "The Senate voted 56-42 early on Dec. 20 on cloture for the fiscal 2027 National Defense Authorization Act (S.4784), four votes short of the 60 needed to advance it. Two crypto provisions in the Senate text stalled with it: a ban on military and intelligence personnel trading prediction markets on nonpublic information, and an extension of the Federal Reserve CBDC ban from Dec. 31, 2030 to June 12, 2031. The existing CBDC ban is unchanged, and the impasse centered on limits to unauthorized military action against Iran rather than the crypto clauses.",
+            "zh": "美国参议院12月20日凌晨就2027财年国防授权法案（NDAA，S.4784）程序动议投票56比42，未达60票门槛，法案未能推进。参议院文本中两项加密相关条款随之搁浅：禁止军方与情报人员利用非公开信息交易预测市场（prediction markets），以及将美联储央行数字货币（CBDC）禁令由2030年12月31日延至2031年6月12日。现行CBDC禁令不变，僵局主因是民主党要求限制对伊朗未经授权军事行动，而非加密条款本身。"
+          },
+          "time": "2026-12-20T08:38:00Z",
+          "title": {
+            "en": "Senate falls short 56-42 on defense bill, stalling CBDC ban extension and prediction-market insider curbs",
+            "zh": "参议院56比42未能推进国防授权法案，CBDC禁令延长与预测市场内幕交易限制搁浅"
+          }
+        },
+        {
+          "category": "regulation",
+          "id": "20261221-regulation-commissioners",
+          "sources": [
+            {
+              "name": "The Block",
+              "url": "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179"
+            },
+            {
+              "name": "U.S. Senate",
+              "url": "https://www.senate.gov/legislative/LIS/roll_call_lists/roll_call_vote_cfm.cfm?congress=119&session=2&vote=00331"
+            }
+          ],
+          "summary": {
+            "en": "The U.S. Senate confirmed 103 nominees en bloc 50-47 early on Dec. 20, seating Democrat Kristin Johnson and Republican Steven Levine at the SEC and Republican Nathan Anonick and Democrat Matthew Rowland at the CFTC. The CFTC had been run by Chairman Michael Selig alone and the SEC by two Republicans; the agencies now stand 3-1 and 2-1 Republican, still short of five members, with no swearing-in dates announced. The new commissioners inherit fights over the tokenization innovation exemption and prediction-market jurisdiction, though confirmation alone changes no rule.",
+            "zh": "美国参议院12月20日凌晨以50比47通过103人打包确认（en bloc），民主党Kristin Johnson与共和党Steven Levine进入证券交易委员会（SEC），共和党Nathan Anonick与民主党Matthew Rowland进入商品期货交易委员会（CFTC）。此前CFTC仅主席Michael Selig一人、SEC仅两名共和党委员；确认后SEC为3比1、CFTC为2比1，但仍各有空缺且宣誓日期未公布。两组委员将分别面对代币化（tokenization）创新豁免与预测市场（prediction markets）管辖权争议，确认本身不改变任何现行规则。"
+          },
+          "time": "2026-12-20T05:46:00Z",
+          "title": {
+            "en": "Senate confirms four SEC and CFTC commissioners 50-47, restoring bipartisan lineups",
+            "zh": "参议院50比47确认SEC与CFTC四名委员，两机构恢复两党组成"
+          }
+        },
+        {
+          "category": "solana",
+          "id": "20261221-solana-edgenet",
+          "sources": [
+            {
+              "name": "Foresight News",
+              "url": "https://www.tradingview.com/news/binance_news:173af4099094b:0-developer-says-solana-post-quantum-test-version-has-fee-flaw-with-0-041-sol-enough-to-fill-block-data-space/"
+            },
+            {
+              "name": "TechFlow",
+              "url": "https://www.techflowpost.com/en-US/newsletter/150564/solana-post-quantum-network-block-resource-risk-0-041-sol-86-9-percent"
+            }
+          ],
+          "summary": {
+            "en": "Solana ecosystem developer nyk said on Dec. 20 that Edgenet, the post-quantum test cluster running development code rather than mainnet, has a fee-pricing flaw: about 4,138 transactions costing roughly 0.041 SOL can fill a block's data space while using only about 13.1% of its compute. ML-DSA-44 post-quantum signature data is about 58 times larger than current signatures, yet fees are charged uniformly per signature without accounting for data size; nyk published code and a draft proposal to charge extra for oversized data, and Solana co-founder toly reposted the finding. The issue concerns the test environment and does not establish any mainnet effect.",
+            "zh": "Solana生态开发者nyk 12月20日指出，后量子测试集群Edgenet（开发版代码，非主网）存在费用定价缺陷：约4,138笔交易、仅约0.041 SOL即可填满一个区块的数据空间，却只消耗约13.1%的计算资源。原因是ML-DSA-44后量子签名的数据量约为现有签名的58倍，费用却仍按签名个数统一收取、不计数据大小；nyk已发布代码与草案，建议对超出旧签名大小的数据额外收费，Solana联合创始人toly转发了该帖。此为测试环境问题，未显示对主网有影响。"
+          },
+          "time": "2026-12-20T05:23:01Z",
+          "title": {
+            "en": "Solana post-quantum test cluster has fee flaw: about 0.041 SOL can fill a block's data space",
+            "zh": "Solana后量子测试网被指费用缺陷：约0.041 SOL可填满区块数据空间"
+          }
+        },
+        {
+          "category": "bitcoin",
+          "id": "20261221-bitcoin-dormant",
+          "sources": [
+            {
+              "name": "The Block",
+              "url": "https://www.theblock.co/news/markets/2026-12-18-four-dormant-bitcoin-addresses-move-nearly-92-million-in-btc-for-the-first-time-in-over-a-decade-456093"
+            },
+            {
+              "name": "Decrypt",
+              "url": "https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy"
+            }
+          ],
+          "summary": {
+            "en": "Four Bitcoin addresses dormant since 2011 or 2016 moved a combined 2,037.79 BTC, worth about $91.8 million at the time, in just over eight hours from the evening of Dec. 17 to the morning of Dec. 18; the oldest had held 500 BTC since May 2011, when it was worth about $4,111. All four had previously received on-chain 'Notice to Owner' messages tied to a New York lawsuit seeking to have 39,069 dormant addresses treated as abandoned property. Reports do not establish common ownership, that the lawsuit prompted the transfers, or that any bitcoin was sold.",
+            "zh": "四个自2011年或2016年后长期未动的比特币地址，在12月17日晚至18日晨约8小时内合计转出2,037.79 BTC，按当时价格约值9,180万美元，其中最老地址自2011年5月持有500 BTC、当时仅值约4,111美元。四个地址此前都收到过与纽约一宗诉讼有关的链上“Notice to Owner”（通知所有者）信息，该诉讼试图把39,069个沉睡地址认定为无主财产（abandoned property）。报道未证实四者同属一人、转账由诉讼触发或任何比特币已被出售，链上转移不等于卖出。"
+          },
+          "time": "2026-12-18T10:42:08Z",
+          "title": {
+            "en": "Four Bitcoin addresses dormant for over a decade move 2,037.79 BTC after 'abandoned wallet' lawsuit notices",
+            "zh": "四个沉睡逾十年的比特币地址转出2,037.79 BTC，曾收到“无主钱包”诉讼通知"
+          }
+        }
+      ]
+    },
+    {
       "date": "2026-12-20",
       "items": [
         {
@@ -3445,288 +3688,7 @@
           ]
         }
       ]
-    },
-    {
-      "date": "2026-12-07",
-      "items": [
-        {
-          "id": "20261207-market-01",
-          "category": "market",
-          "time": "2026-12-06T20:15:00Z",
-          "title": {
-            "zh": "比特币周日反弹至46,400美元上方，但全市场仍创年内最差一周",
-            "en": "Bitcoin Rebounds Above $46,400 on Sunday but Crypto Market Logs Worst Week of 2026"
-          },
-          "summary": {
-            "zh": "比特币周日从42,500美元反弹近10%，一度突破47,000美元后站稳46,400美元上方，终结了由量子密码担忧引发的恐慌抛售。不过全市场总市值一周仍下跌约20%，为2026年最差一周，比特币市值跌破1万亿美元，较11月29日均值下跌超过22%。渣打银行（Standard Chartered）同日将比特币年底目标价从10万美元下调至6万美元。",
-            "en": "Bitcoin rebounded nearly 10% on Sunday from $42,500 to above $46,400, briefly topping $47,000, as developer progress on quantum-safe upgrades calmed the panic selling sparked by cryptography warnings. The total crypto market capitalization still fell about 20% on the week, its worst of 2026, with Bitcoin down more than 22% from its November 29 average and its market value below $1 trillion. Standard Chartered cut its year-end Bitcoin target to $60,000 from $100,000 on the same day."
-          },
-          "sources": [
-            {
-              "name": "Bitcoin.com News",
-              "url": "https://news.bitcoin.com/market-updates/crypto-market-sheds-20-in-a-week-despite-bitcoins-sunday-rebound/"
-            },
-            {
-              "name": "Kaupr",
-              "url": "https://www.kaupr.io/en/news/bitcoin-finally-found-firmer-footing"
-            }
-          ]
-        },
-        {
-          "id": "20261207-market-02",
-          "category": "market",
-          "time": "2026-12-06T16:31:00Z",
-          "title": {
-            "zh": "比特币恐慌指数BVIV创历史新高，超过FTX崩盘时期峰值",
-            "en": "Bitcoin Fear Gauge BVIV Hits All-Time High, Topping Its FTX-Collapse Peak"
-          },
-          "summary": {
-            "zh": "比特币波动率指数BVIV（Bitcoin VIX）周六飙升至146.56%的历史新高，超过2022年11月FTX崩盘时112%的前纪录，显示期权市场对未来30天价格波动的预期达到空前水平。该指数由Volmex Labs编制，本周初仅为58%左右，随后回落至95%附近，但仍远高于43%的200日均值。Glassnode指出，比特币看跌保护的成本已达到FTX崩盘以来最高水平。",
-            "en": "The Bitcoin volatility index BVIV surged to a record 146.56% on Saturday, topping its previous peak of 112% set during the FTX collapse in November 2022, as options traders priced in the largest expected 30-day move in the gauge's history. BVIV, published by Volmex Labs, had stood near 58% at the start of the week and later eased to around 95%, still far above its 200-day average of 43%. Glassnode said downside protection on Bitcoin now costs the most since the FTX collapse."
-          },
-          "sources": [
-            {
-              "name": "CoinDesk",
-              "url": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week"
-            },
-            {
-              "name": "crypto.ro",
-              "url": "https://crypto.ro/en/news/bitcoin-volatility-index-bviv-all-time-high-above-ftx-peak/"
-            }
-          ]
-        },
-        {
-          "id": "20261207-bitcoin-01",
-          "category": "bitcoin",
-          "time": "2026-12-06T01:33:56Z",
-          "title": {
-            "zh": "比特币跌至40,833美元，创2024年1月以来新低",
-            "en": "Bitcoin Falls to $40,833, Lowest Since January 2024"
-          },
-          "summary": {
-            "zh": "比特币周六在币安（Binance）一度跌至40,833美元，为2024年1月以来最低，较10月创下的126,200美元纪录高点下跌约66%。链上数据显示，持有者周五单日实现亏损50亿美元，创历史纪录；美国现货比特币ETF（Spot Bitcoin ETF）在截至12月4日的13个交易日内累计净流出52.4亿美元。14日相对强弱指数（RSI）跌至12.6，为2018年11月以来最低，50日均线也跌破200日均线，形成死亡交叉（Death Cross）。",
-            "en": "Bitcoin fell to $40,833 on Binance on Saturday, its lowest since January 2024 and about 66% below its October record of $126,200. Holders realized a record $5 billion in losses on Friday, according to Glassnode, while U.S. spot Bitcoin ETFs lost a net $5.24 billion over the 13 trading sessions through December 4, Farside Investors data show. The 14-day RSI fell to 12.6, its lowest since November 2018, and the 50-day moving average crossed below the 200-day average."
-          },
-          "sources": [
-            {
-              "name": "CryptoNews",
-              "url": "https://cryptonews.com/exclusives/bitcoin-falls-40833-lowest-since-january-2024/"
-            },
-            {
-              "name": "FinanceFeeds",
-              "url": "https://financefeeds.com/bitcoin-price-43728-sunday-down-26-percent-week-quantum-fears-bull-50000-bear-40833/"
-            }
-          ]
-        },
-        {
-          "id": "20261207-bitcoin-02",
-          "category": "bitcoin",
-          "time": "2026-12-05T16:24:53Z",
-          "title": {
-            "zh": "超1,200个沉睡七年以上的比特币钱包转移约2.8万枚BTC",
-            "en": "More Than 1,200 Dormant Bitcoin Wallets Move About 28,000 BTC"
-          },
-          "summary": {
-            "zh": "Kairos Research为彭博社（Bloomberg）编制的数据显示，周四至周六上午，超过1,200个至少七年未动用的钱包转移了近2.8万枚比特币，价值约12亿美元，其中约9,000枚自所谓“中本聪时代”以来从未移动过。周五为单日最高峰，570个沉睡钱包转移了14,383枚比特币，12月迄今的转移量已接近11月全月的两倍。Kairos指出，转移不一定意味着抛售，新地址虽然隐藏了公钥，但其密码学本身并非抗量子（Quantum-Proof）。",
-            "en": "More than 1,200 wallets inactive for at least seven years transferred nearly 28,000 Bitcoin worth about $1.2 billion from Thursday through Saturday morning, according to data Kairos Research compiled for Bloomberg. Friday was the busiest day, with 570 dormant wallets moving 14,383 Bitcoin, and December's activity so far is nearly double November's total. About 9,000 of the coins had not moved since the Satoshi era; Kairos noted the transfers do not necessarily indicate sales and that the new addresses are not quantum-proof."
-          },
-          "sources": [
-            {
-              "name": "Briefs.co",
-              "url": "https://www.briefs.co/news/dormant-bitcoin-wake-up-reignites-security-fears-as-price-sl/"
-            },
-            {
-              "name": "KuCoin",
-              "url": "https://www.kucoin.com/news/flash/old-bitcoin-wallets-transfer-1-2-billion-amid-rising-security-fears"
-            }
-          ]
-        },
-        {
-          "id": "20261207-regulation-02",
-          "category": "regulation",
-          "time": "2026-12-05T16:10:48Z",
-          "title": {
-            "zh": "伊朗央行限制八家加密货币交易所的法币提现，里亚尔跌破300万兑1美元",
-            "en": "Iran Restricts Bank Withdrawals at Eight Crypto Exchanges as Rial Slides Past 3 Million per Dollar"
-          },
-          "summary": {
-            "zh": "伊朗央行下令八家加密货币交易所自周六起暂停三天在线法币提现，至12月8日中午，理由是违反监管规定，但未点名交易所或说明具体违规行为。当地媒体点名的平台包括AbanTether、Exonix、BitBarg等。此举正值里亚尔跌破300万兑1美元、年通胀率达74.5%之际，可能加大伊朗民众将美元挂钩稳定币（Stablecoin）兑换回法币的难度。",
-            "en": "Iran's central bank ordered eight cryptocurrency exchanges to suspend online bank withdrawals for three days starting Saturday, until noon on December 8, citing regulatory violations without naming the platforms or detailing the offenses. Local media named AbanTether, Exonix, BitBarg, ArzPlus, Ramzinex, Nipoto, Affex and Iran Exchange. The move comes as the rial has weakened past 3 million per dollar and annual inflation stands at 74.5%, potentially making it harder for Iranians to cash out dollar-pegged stablecoins."
-          },
-          "sources": [
-            {
-              "name": "CoinDesk",
-              "url": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar"
-            },
-            {
-              "name": "ETHNews",
-              "url": "https://ethnews.com/irans-crypto-withdrawal-freeze-exposes-a-dollar-liquidity-gap/"
-            }
-          ]
-        },
-        {
-          "id": "20261207-regulation-03",
-          "category": "regulation",
-          "time": "2026-12-05T14:28:51Z",
-          "title": {
-            "zh": "FinCEN将MEXC转账禁令推迟30天至2027年1月9日",
-            "en": "FinCEN Delays MEXC Transfer Ban by 30 Days to January 9, 2027"
-          },
-          "summary": {
-            "zh": "美国金融犯罪执法网络（FinCEN）将针对加密货币交易所MEXC Global的转账限制令生效日推迟30天，从12月10日延至2027年1月9日，其余条款不变。FinCEN于11月6日将MEXC列为“主要洗钱担忧”机构，指控其在2021年5月至2026年5月期间促成了至少160亿美元的非法交易，其中近15亿美元与俄罗斯制裁规避有关。MEXC表示将继续与FinCEN沟通，并计划公开其制裁合规控制措施与储备证明（Proof of Reserves）。",
-            "en": "The U.S. Financial Crimes Enforcement Network (FinCEN) delayed by 30 days an order barring U.S. financial institutions from processing certain transfers involving crypto exchange MEXC Global, moving the effective date from December 10 to January 9, 2027, with all other terms unchanged. FinCEN designated MEXC a \"primary money laundering concern\" on November 6, alleging it facilitated at least $16 billion in illicit transactions between May 2021 and May 2026, including nearly $1.5 billion tied to Russian sanctions evasion. MEXC said it will keep working with FinCEN and plans to publish its sanctions controls and proof of reserves."
-          },
-          "sources": [
-            {
-              "name": "CoinDesk",
-              "url": "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns"
-            },
-            {
-              "name": "ForkLog",
-              "url": "https://forklog.com/en/fincen-delays-ban-on-mexc-transactions-by-30-days/"
-            }
-          ]
-        },
-        {
-          "id": "20261207-tech-01",
-          "category": "tech",
-          "time": "2026-12-05T14:01:04Z",
-          "title": {
-            "zh": "各大公链加速后量子迁移，比特币开发者承诺2027年1月底前起草提案",
-            "en": "Major Chains Accelerate Post-Quantum Plans as Bitcoin Developers Commit to Draft Proposals by End of January 2027"
-          },
-          "summary": {
-            "zh": "在美国国家安全局（NSA）敦促加速迁移至后量子密码学（Post-Quantum Cryptography）后，各大区块链纷纷收紧时间表：九位比特币核心开发者承诺在2027年1月底前起草抗量子交易提案；以太坊基金会将全面后量子安全的目标从2029年12月提前至2027年底前；Ripple也在重新评估XRP Ledger原定的2028年路线图。BNB Chain提出了四阶段迁移方案BEP-713，Polygon已在其开发网络上激活了两种后量子签名方案的验证功能。",
-            "en": "Blockchains are tightening their post-quantum timelines after the NSA urged a faster migration to post-quantum cryptography: nine Bitcoin developers committed to draft proposals for quantum-resistant transactions by the end of January 2027, and the Ethereum Foundation pulled its comprehensive post-quantum target forward from December 2029 to before the end of 2027. Ripple is reconsidering the XRP Ledger's 2028 roadmap, and BNB Chain introduced a four-phase migration proposal, BEP-713. No public attack on Bitcoin's or any other major chain's cryptography has been demonstrated."
-          },
-          "sources": [
-            {
-              "name": "Decrypt",
-              "url": "https://decrypt.co/384554/from-bitcoin-to-zcash-how-crypto-projects-are-moving-to-go-quantum-safe"
-            },
-            {
-              "name": "TEX Labs",
-              "url": "https://texlabs.org/blog/quantum-computing-and-crypto-what-changed-in-2026"
-            }
-          ]
-        },
-        {
-          "id": "20261207-ethereum-02",
-          "category": "ethereum",
-          "time": "2026-12-04T19:15:00Z",
-          "title": {
-            "zh": "Vitalik称以太坊隐私抗量子化需更久，EIP-8288可将验证成本降至约4,000 gas",
-            "en": "Buterin Says Ethereum Privacy Will Take Longer to Go Quantum-Safe; EIP-8288 Would Cut Verification to About 4,000 Gas"
-          },
-          "summary": {
-            "zh": "以太坊联合创始人Vitalik Buterin表示，隐私工具的抗量子化将耗时更久，因为抗量子证明的链上验证成本极高：一个抗量子STARK约需800万 gas，而一次ECDSA签名仅需4,160 gas。他与Thomas Coratger起草的EIP-8288提议将证明批量聚合至链下验证，可把验证成本降至25,000 gas以下，最终约4,000 gas。与此同时，以太坊第二个后量子开发网（pq-devnet-2）定于12月8日启动，验证者规模从1万个扩大至65,536个。",
-            "en": "Ethereum co-founder Vitalik Buterin said privacy tools will take longer to go quantum-safe because quantum-safe proofs are far costlier to verify: a quantum-safe STARK costs about 8 million gas, against 4,160 gas for an ECDSA signature. EIP-8288, drafted by Buterin and Thomas Coratger, would batch proofs offchain and cut verification to below 25,000 gas, ultimately about 4,000 gas. Ethereum's second post-quantum devnet, pq-devnet-2, is targeted to launch December 8 with 65,536 validators, up from 10,000 in the first."
-          },
-          "sources": [
-            {
-              "name": "CoinMarketCap",
-              "url": "https://coinmarketcap.com/academy/article/vitalik-buterin-privacy-quantum-safe-eip-8288"
-            },
-            {
-              "name": "Coin360",
-              "url": "https://coin360.com/news/ethereum-quantum-safe-devnet-eip-8288"
-            }
-          ]
-        },
-        {
-          "id": "20261207-solana-01",
-          "category": "solana",
-          "time": "2026-12-04T15:22:51Z",
-          "title": {
-            "zh": "Project Harmonia纳入29只代币化基金，覆盖22家资管机构",
-            "en": "Project Harmonia Admits 29 Tokenized Funds From 22 Asset Managers"
-          },
-          "summary": {
-            "zh": "Allfunds Blockchain与Solana基金会合作的Project Harmonia于12月4日纳入了首批29只代币化基金，来自22家资产管理机构，包括富达国际（Fidelity International）、施罗德（Schroders）、道富（State Street）和富兰克林邓普顿（Franklin Templeton）。这些基金将接入Allfunds覆盖逾3,300家机构、管理1.9万亿欧元资产的分销网络，产品涵盖货币市场、固定收益、私募信贷和多资产策略。第二轮纳入计划于2027年第一季度启动。",
-            "en": "Project Harmonia, the joint initiative of Allfunds Blockchain and the Solana Foundation, admitted its first 29 tokenized funds from 22 asset managers on December 4, including Fidelity International, Schroders, State Street and Franklin Templeton. The funds gain access to Allfunds' distribution network of more than 3,300 institutions overseeing €1.9 trillion in assets, spanning money-market, fixed-income, private-credit and multi-asset strategies. A second admission round is planned for the first quarter of 2027."
-          },
-          "sources": [
-            {
-              "name": "Ledger Insights",
-              "url": "https://www.ledgerinsights.com/fidelity-schroders-state-street-among-22-managers-in-allfunds-solana-tokenized-fund-venture/"
-            },
-            {
-              "name": "Crypto Briefing",
-              "url": "https://cryptobriefing.com/solana-institutional-interest-tokenized-funds/"
-            }
-          ]
-        },
-        {
-          "id": "20261207-ethereum-01",
-          "category": "ethereum",
-          "time": "2026-12-03T19:51:00Z",
-          "title": {
-            "zh": "以太坊Glamsterdam升级主网目标定为2027年1月26日",
-            "en": "Ethereum Developers Target January 26, 2027 for Glamsterdam Mainnet"
-          },
-          "summary": {
-            "zh": "以太坊核心开发者在12月3日的全体核心开发者执行层会议（ACDE #250）上，将Glamsterdam升级的主网激活目标定为2027年1月26日（epoch 505600），前提是12月15日在Hoodi测试网的升级顺利进行。Glamsterdam的核心内容包括写入协议的提议者-构建者分离（ePBS，EIP-7732）和区块级访问列表（EIP-7928），以及 gas 计价规则的调整。截至12月3日，七个执行层客户端中已有六个发布了Hoodi版本，客户端的主网版本预计年底前推出。",
-            "en": "Ethereum's core developers set Tuesday, January 26, 2027 as the target for Glamsterdam's mainnet activation during the All Core Devs Execution call on December 3, conditional on a clean Hoodi testnet fork on December 15. The upgrade's headliners are enshrined proposer-builder separation (ePBS, EIP-7732) and block-level access lists (EIP-7928), plus revised gas pricing. Six of seven execution clients had Hoodi releases ready as of December 3, with mainnet-ready releases due before year-end."
-          },
-          "sources": [
-            {
-              "name": "Bankless",
-              "url": "https://www.bankless.com/read/news/ethereum-devs-pencil-in-jan-26th-for-glamsterdam-mainnet"
-            },
-            {
-              "name": "ad-hoc-news",
-              "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/ethereum-price-glamsterdam-scheduled-for-hoodi-testnet-on-december-15/70573251"
-            }
-          ]
-        },
-        {
-          "id": "20261207-regulation-01",
-          "category": "regulation",
-          "time": "2026-12-03T11:18:48Z",
-          "title": {
-            "zh": "韩国第四次推迟加密货币征税至2029年",
-            "en": "South Korea Delays Crypto Income Tax to 2029 in Fourth Postponement"
-          },
-          "summary": {
-            "zh": "韩国国会12月2日通过《所得税法》修正案，将原定2027年1月1日开征的加密货币收益税再次推迟两年至2029年1月1日，这是自2020年确立该税制以来的第四次推迟。新规允许投资者将2029年起产生的年度净亏损向后结转三年抵扣，2.5百万韩元（约1,900美元）的年度基本扣除额保持不变。不过，虚拟资产服务提供商的交易数据报送义务仍将从2027年1月1日起实施。",
-            "en": "South Korea's National Assembly passed an amendment to the Income Tax Act on December 2 delaying the planned 22% tax on crypto income by two years to January 1, 2029, the fourth postponement since the framework was established in 2020. A new rule lets investors carry forward annual net losses for three years once the levy begins, while the 2.5 million won (about $1,900) annual deduction stays unchanged. Reporting obligations for virtual asset service providers still take effect on January 1, 2027."
-          },
-          "sources": [
-            {
-              "name": "CoinDesk",
-              "url": "https://www.coindesk.com/business/2026/12/03/south-korea-delays-crypto-income-tax-for-fourth-time"
-            },
-            {
-              "name": "Cointelegraph",
-              "url": "https://cointelegraph.com/news/south-korean-parliament-passes-bill-delaying-crypto-tax-until-2029"
-            }
-          ]
-        },
-        {
-          "id": "20261207-solana-02",
-          "category": "solana",
-          "time": "2026-12-02T13:10:45Z",
-          "title": {
-            "zh": "Solana主网激活SIMD-0512，链上程序获得原生SHA-512哈希调用",
-            "en": "Solana Activates SIMD-0512 on Mainnet, Giving Programs a Native SHA-512 Syscall"
-          },
-          "summary": {
-            "zh": "Solana主网在epoch 1103（12月2日）激活了SIMD-0512，链上程序现可调用原生SHA-512哈希系统调用sol_sha512，无需再自带软件实现。结合已有的Curve25519系统调用，链上Ed25519签名验证的成本降至5,000计算单元（CU）以下，原型测试平均约3,809 CU。Anza表示，这是朝着将Ed25519预编译（Precompile）迁移为普通链上程序迈出的一步。",
-            "en": "Solana activated SIMD-0512 on mainnet at epoch 1103 on December 2, giving on-chain programs a native SHA-512 hash syscall, sol_sha512, so they no longer need their own software implementations. Combined with the existing Curve25519 syscalls, on-chain Ed25519 signature verification now runs under 5,000 compute units, averaging about 3,809 CU in prototype tests. Anza called it a step toward migrating the Ed25519 precompile into an ordinary on-chain program."
-          },
-          "sources": [
-            {
-              "name": "Solana Compass",
-              "url": "https://solanacompass.com/news/simd-0512-is-live-on-solana-mainnet-giving-programs-a-native-sha-512-syscall-from-epoch-1103"
-            },
-            {
-              "name": "KuCoin",
-              "url": "https://www.kucoin.com/news/flash/solana-activates-simd-0512-to-reduce-on-chain-signature-costs"
-            }
-          ]
-        }
-      ]
     }
   ],
-  "updated": "2026-12-20"
+  "updated": "2026-12-21"
 }
