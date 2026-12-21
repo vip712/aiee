@@ -1,6 +1,218 @@
 {
   "days": [
     {
+      "date": "2026-12-22",
+      "items": [
+        {
+          "id": "20261222-regulation-chip-bill",
+          "category": "regulation",
+          "time": "2026-12-21T21:33:00Z",
+          "title": {
+            "zh": "众议院331比0通过芯片出口管制法案，送交特朗普签署",
+            "en": "House passes chip export-control bill 331-0, sending it to Trump"
+          },
+          "summary": {
+            "zh": "美国众议院12月21日以331比0通过《2026年出口管制现代化法案》(Export Controls Modernization Act, S.6088)，参议院已于前一日一致同意通过。法案将限制向受关注国家出售及远程出租先进人工智能芯片 (AI Chips)，并提高违规民事罚款上限，白宫尚未表明是否签署。",
+            "en": "The US House passed the Export Controls Modernization Act (S.6088) 331-0 on Dec. 21 after Senate passage by unanimous consent a day earlier. It would restrict sales and remote cloud access to advanced AI chips for countries of concern and raise civil penalties, with no White House signing statement yet."
+          },
+          "sources": [
+            {
+              "name": "Wall Street Outlook",
+              "url": "https://wallstreetoutlook.com/news/house-passes-chip-export-control-bill-sending-it-to-trump"
+            },
+            {
+              "name": "Securities.io",
+              "url": "https://www.securities.io/house-passes-export-controls-modernization-act-in-331-0-vote/"
+            }
+          ]
+        },
+        {
+          "id": "20261222-market-btc-etf",
+          "category": "market",
+          "time": "2026-12-21T19:35:00Z",
+          "title": {
+            "zh": "比特币跌破4.5万美元，周度现货ETF净流出9.02亿美元",
+            "en": "Bitcoin slips below $45,000 as weekly spot ETF outflows reach $902 million"
+          },
+          "summary": {
+            "zh": "比特币周一回落至约4.49万美元附近，美股科技股反弹未能带动加密资产，现货ETF (Spot ETF) 上周净流出约9.024亿美元。贝莱德与富达旗下基金合计流出约8.28亿美元，恐惧贪婪指数 (Fear & Greed Index) 仍处极度恐惧区间。",
+            "en": "Bitcoin fell back near $44,900 on Monday as a tech-led equity rebound failed to lift crypto, while US spot ETFs lost about $902.4 million last week. BlackRock and Fidelity funds accounted for roughly $828 million of outflows, with sentiment still in extreme fear."
+          },
+          "sources": [
+            {
+              "name": "Analytics Insight",
+              "url": "https://www.analyticsinsight.net/news/bitcoin-price-falls-as-wall-street-rallies-and-etf-outflows-hit-us902m"
+            },
+            {
+              "name": "Crypto Comparison",
+              "url": "https://cryptocomparison.net/news/bitcoin-etf-outflows-quantum-fears-december-2026"
+            }
+          ]
+        },
+        {
+          "id": "20261222-tech-synfutures",
+          "category": "tech",
+          "time": "2026-12-21T17:07:00Z",
+          "title": {
+            "zh": "SynFutures在Base上遭闪电贷攻击，约61万美元USDC被盗",
+            "en": "SynFutures drained of about $610,000 in USDC on Base via flash loans"
+          },
+          "summary": {
+            "zh": "安全公司Blockaid称，攻击者12月21日利用逾1.16亿美元闪电贷 (Flash Loan) 扭曲SynFutures V3永续合约市场价格，盗走约61万美元USDC。多个辅助合约反复存入2.5万美元并提取约4.55万美元，协议当时尚未公布正式复盘。",
+            "en": "Blockaid said an attacker used flash loans exceeding $116 million on Dec. 21 to distort SynFutures V3 perpetuals pricing on Base and drain about $610,000 in USDC. Helper contracts repeatedly deposited $25,000 and withdrew about $45,500, with no formal post-mortem yet."
+          },
+          "sources": [
+            {
+              "name": "BitcoinsNews",
+              "url": "https://bitcoinsnews.com/attacker-uses-116-5-million-usdc-flash-loan-to-drain-610-000-usdc-from-synfutures-v3-111807"
+            },
+            {
+              "name": "Crypto Bulletin",
+              "url": "https://cryptobulletin.info/synfutures-610k-usdc-drained-base-flash-loan-dec-21/"
+            }
+          ]
+        },
+        {
+          "id": "20261222-ethereum-bnb-hooke",
+          "category": "ethereum",
+          "time": "2026-12-21T06:30:00Z",
+          "title": {
+            "zh": "BNB Chain Hooke升级登陆测试网，加入后量子签名验证",
+            "en": "BNB Chain Hooke upgrade brings post-quantum signature checks to testnet"
+          },
+          "summary": {
+            "zh": "BNB Chain于12月21日在Chapel测试网激活Hooke硬分叉 (Hard Fork)，通过BEP-736加入ML-DSA-65与SLH-DSA两种后量子签名 (Post-Quantum Signature) 验证。普通账户无需迁移，主网目标为2027年1月中下旬。",
+            "en": "BNB Chain activated the Hooke hard fork on its Chapel testnet on Dec. 21, adding ML-DSA-65 and SLH-DSA post-quantum signature verification via BEP-736. Ordinary accounts need no migration, with mainnet targeted for mid-to-late January 2027."
+          },
+          "sources": [
+            {
+              "name": "Crypto Briefing",
+              "url": "https://cryptobriefing.com/bnb-chain-quantum-safe-transactions-testnet/"
+            },
+            {
+              "name": "OnchainBeat",
+              "url": "https://onchainbeat.com/news/2026/12/bnb-chain-sets-dec-21-testnet-for-post-quantum-signatures/"
+            }
+          ]
+        },
+        {
+          "id": "20261222-tech-tac-bridge",
+          "category": "tech",
+          "time": "2026-12-21T04:24:00Z",
+          "title": {
+            "zh": "TAC跨链桥疑遭497万美元攻击，项目方开出10%赏金",
+            "en": "TAC bridge hit by suspected $4.97 million exploit, 10% bounty offered"
+          },
+          "summary": {
+            "zh": "连接TON与TAC的跨链桥 (Bridge) 疑被盗约497万美元资产，包括约43亿枚TAC与43.9万USDT，为该项目2026年第三起重大安全事件。TAC已暂停跨链通道，并提出攻击者在12月23日前归还资金可保留约69.8 ETH赏金。",
+            "en": "The TON-TAC bridge was reportedly drained of about $4.97 million, including 4.3 billion TAC and 439,000 USDT, in the project's third major 2026 incident. TAC paused cross-chain routes and offered about 69.8 ETH if funds are returned by Dec. 23."
+          },
+          "sources": [
+            {
+              "name": "BeInCrypto",
+              "url": "https://beincrypto.com/tac-bridge-exploit-token-record-low/"
+            },
+            {
+              "name": "crypto.news",
+              "url": "https://crypto.news/tac-bridge-exploit-hacker-bounty/"
+            }
+          ]
+        },
+        {
+          "id": "20261222-solana-tokenized-stocks",
+          "category": "solana",
+          "time": "2026-12-19T07:10:00Z",
+          "title": {
+            "zh": "Solana代币化股票持有地址达235万，居各链之首",
+            "en": "Solana tokenized-stock holders reach 2.35 million, most of any chain"
+          },
+          "summary": {
+            "zh": "Solana称其代币化股票 (Tokenized Stocks) 持有地址已达235万，约占全市场三分之一以上，较年初约10万增长约23倍。该数字统计的是地址而非独立投资者，也不反映持有金额。",
+            "en": "Solana says tokenized-stock holders on its network reached 2.35 million addresses, over a third of the market total and about 23 times the roughly 100,000 at the start of the year. The count measures addresses, not unique investors or value held."
+          },
+          "sources": [
+            {
+              "name": "ProCoinNews",
+              "url": "https://procoinnews.com/solana-tokenized-stock-holders-xrp-ledger-funds/?utm_source=rss&utm_medium=rss&utm_campaign=solana-tokenized-stock-holders-xrp-ledger-funds"
+            },
+            {
+              "name": "Coiners News",
+              "url": "https://www.coiners.io/news/altcoins-december-flush-noise-and-speculation"
+            }
+          ]
+        },
+        {
+          "id": "20261222-ethereum-hegota",
+          "category": "ethereum",
+          "time": "2026-12-18T12:00:00Z",
+          "title": {
+            "zh": "以太坊Hegotá升级收窄至后量子账户迁移，Glamsterdam定于1月26日",
+            "en": "Ethereum narrows Hegotá to post-quantum account migration, Glamsterdam set for Jan. 26"
+          },
+          "summary": {
+            "zh": "以太坊核心开发者将Hegotá升级收窄至EIP-7851与EIP-8151两项后量子账户迁移 (Post-Quantum Account Migration) 提案，并否决约20项其他提案。Glamsterdam主网目标维持2027年1月26日，Hegotá规格冻结目标为12月29日。",
+            "en": "Ethereum core developers narrowed Hegotá to EIP-7851 and EIP-8151 for post-quantum account migration and declined about 20 other proposals. Glamsterdam mainnet remains targeted for Jan. 26, 2027, with a Hegotá spec-freeze target of Dec. 29."
+          },
+          "sources": [
+            {
+              "name": "Ethereum Institutional",
+              "url": "https://ethereuminstitutional.org/insights/hegota-narrows-to-post-quantum"
+            },
+            {
+              "name": "Blockchain Posts",
+              "url": "https://www.blockchainposts.com/en/blog/ethereum-hegota-drops-20-eips-post-quantum-glamsterdam"
+            }
+          ]
+        },
+        {
+          "id": "20261222-ethereum-sp-risk",
+          "category": "ethereum",
+          "time": "2026-12-17T16:28:00Z",
+          "title": {
+            "zh": "标普给予以太坊最低风险评分1分，Solana与Arbitrum为2分",
+            "en": "S&P gives Ethereum lowest-risk score of 1, Solana and Arbitrum score 2"
+          },
+          "summary": {
+            "zh": "标普全球评级 (S&P Global Ratings) 在12月16日报告中给予以太坊1分，为1至6分量表中的最低风险，Solana与Arbitrum为2分，Base为3分。该评估用于链上借贷金库 (Lending Vaults) 风险框架，并非正式信用评级。",
+            "en": "S&P Global Ratings scored Ethereum 1, the lowest risk on a 1-to-6 scale, in its Dec. 16 report, with Solana and Arbitrum at 2 and Base at 3. The assessment feeds its lending-vault risk framework and is not a formal credit rating."
+          },
+          "sources": [
+            {
+              "name": "The Block",
+              "url": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-earns-top-score-sp-global-blockchain-risk-report-base-ranks-last-455943"
+            },
+            {
+              "name": "Cointelegraph",
+              "url": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base"
+            }
+          ]
+        },
+        {
+          "id": "20261222-bitcoin-waystone",
+          "category": "bitcoin",
+          "time": "2026-12-17T12:00:00Z",
+          "title": {
+            "zh": "比特币开发者发布Waystone后量子提案，删除强制Tripwire机制",
+            "en": "Bitcoin developers publish Waystone post-quantum proposal, dropping Tripwire"
+          },
+          "summary": {
+            "zh": "比特币开发者发布修订版Waystone提案，新增Pay-to-Merkle-Root (P2MR) 输出类型，支持P-521与哈希型SHRINCS签名组合。修订版删除了引发社区反对的Tripwire强制禁用机制，尚无激活日期，草案BIP目标为2027年1月底。",
+            "en": "Bitcoin developers published the revised Waystone proposal adding a Pay-to-Merkle-Root (P2MR) output type supporting P-521 and hash-based SHRINCS signatures. It drops the controversial Tripwire disabling mechanism, with no activation date and draft BIPs targeted for late January 2027."
+          },
+          "sources": [
+            {
+              "name": "The Block",
+              "url": "https://www.theblock.co/news/ecosystems/2026-12-17-bitcoin-developers-revise-post-quantum-upgrade-proposal-456053"
+            },
+            {
+              "name": "Economic Times",
+              "url": "https://economictimes.indiatimes.com/world/business/bitcoin-developers-propose-waystone-upgrade-with-post-quantum-security-option-what-it-is-and-why-theres-no-start-date/articleshow/136926151.cms"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-21",
       "items": [
         {
@@ -3522,173 +3734,7 @@
           ]
         }
       ]
-    },
-    {
-      "date": "2026-12-08",
-      "items": [
-        {
-          "id": "20261208-bitcoin-01",
-          "category": "bitcoin",
-          "time": "2026-12-07T22:18:00Z",
-          "title": {
-            "zh": "Bitfinex：比特币或先下探36,000–40,000美元区间再见底",
-            "en": "Bitfinex: Bitcoin Could Test $36,000–$40,000 Before Finding a Bottom"
-          },
-          "summary": {
-            "zh": "交易所Bitfinex在周一发布的研究报告中表示，比特币跌破已实现价格 (Realized Price) 51,833美元后，参照2018年和2022年熊市底部较该指标低24%–30%的历史经验，价格可能下探36,000–40,000美元区间。报告同时指出，比特币已较周期高点下跌67%，仅用数日就完成了以往熊市数月才走完的跌幅，底部或在数日或数周内形成，但持续站回已实现价格上方可能需要等到2027年4月中旬至6月初。期权市场隐含的12月11日到期价格区间约为38,000–50,000美元。",
-            "en": "Bitfinex said in a Monday report that Bitcoin could test the $36,000–$40,000 range before bottoming, after falling below its realized price of $51,833. Applying the 24%–30% discounts below realized price seen at the 2018 and 2022 lows points to that range, though the report noted the decline covered in days what past bear markets took months to complete. A low could form within days or weeks, but a sustained recovery above realized price may take until mid-April to early June 2027, based on the last two bear markets. Options imply a roughly $38,000–$50,000 range for the December 11 expiry."
-          },
-          "sources": [
-            {
-              "name": "FXStreet",
-              "url": "https://www.fxstreet.com/cryptocurrencies/news/bitcoin-could-test-36k-before-finding-a-bottom-bitfinex-202612072218"
-            },
-            {
-              "name": "Bitfinex Blog",
-              "url": "https://blog.bitfinex.com/bitfinex-alpha/in-search-of-bitcoins-low/"
-            }
-          ]
-        },
-        {
-          "id": "20261208-ethereum-01",
-          "category": "ethereum",
-          "time": "2026-12-07T16:15:00Z",
-          "title": {
-            "zh": "以太坊基金会警告BN254曲线应被视为不安全，敦促Tornado Cash用户取款",
-            "en": "Ethereum Foundation Warns BN254 Curve Should Be Treated as Insecure, Urges Tornado Cash Users to Withdraw"
-          },
-          "summary": {
-            "zh": "以太坊基金会 (Ethereum Foundation) 研究员Justin Drake与Antonio Sanso在12月6日发布的安全公告中表示，用于验证零知识证明 (Zero-Knowledge Proof) 的BN254椭圆曲线“应被视为不安全，包括面对传统（非量子）攻击者”，并建议Tornado Cash用户在未来数周内冷静取款。基金会指出，攻击者若能伪造证明，理论上可从Tornado Cash等隐私协议中提取并未存入的资金；该协议目前锁定约4.8亿美元资产。基金会同时强调，以太坊主网与普通钱包不受影响，但Vitalik Buterin表示，另一条曲线BLS12-381的安全性也可能不再“令人安心”。",
-            "en": "Ethereum Foundation researchers Justin Drake and Antonio Sanso said in a December 6 security advisory that the BN254 elliptic curve used to verify zero-knowledge proofs \"should now be treated as insecure, including against classical, non-quantum attackers,\" and urged Tornado Cash users to withdraw their funds calmly over the coming weeks. An attacker able to forge proofs could potentially withdraw funds never deposited from privacy protocols such as Tornado Cash, which holds about $480 million in total value locked. The Foundation stressed that Ethereum's base layer and ordinary wallets are unaffected, though Vitalik Buterin added that the BLS12-381 curve may also no longer be \"comfortably safe.\""
-          },
-          "sources": [
-            {
-              "name": "The Register",
-              "url": "https://www.theregister.com/security/2026/12/07/ethereum-foundation-flags-bn254-as-insecure-and-urges-tornado-cash-withdrawals/5314941"
-            },
-            {
-              "name": "Cointelegraph",
-              "url": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says"
-            }
-          ]
-        },
-        {
-          "id": "20261208-solana-02",
-          "category": "solana",
-          "time": "2026-12-07T12:07:00Z",
-          "title": {
-            "zh": "Solana验证器客户端Agave v4.5进入主网全面采用阶段",
-            "en": "Solana Validator Client Agave v4.5 Reaches General Mainnet Adoption Date"
-          },
-          "summary": {
-            "zh": "Solana验证器客户端Agave v4.5于12月7日到达预定的主网全面采用日期，验证器开始普遍升级至新版本，而新功能激活 (Feature Activation) 目标定于12月14日。v4.5将批量账户查询类RPC方法标记为弃用，推动应用转向按需查询，并新增P-256系统调用 (Syscall)，为基于通行密钥 (Passkey) 的钱包铺路。采用与功能激活分阶段进行，激活需等待95%的质押 (Stake) 完成升级并经过两个完整纪元 (Epoch)。",
-            "en": "Solana validator client Agave v4.5 reached its scheduled general mainnet adoption date on December 7, with validators moving to the new release while feature activation is targeted for December 14. Version 4.5 deprecates bulk account-scanning RPC methods, pushing applications toward targeted queries, and adds a P-256 syscall that paves the way for passkey-based wallets. Adoption and activation are separate stages: activation begins once 95% of stake has upgraded and two full epochs have passed."
-          },
-          "sources": [
-            {
-              "name": "ad-hoc-news",
-              "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/solana-price-agave-v4-5-reaches-scheduled-mainnet-adoption-date/70654468"
-            },
-            {
-              "name": "Medium",
-              "url": "https://medium.com/@KishiTheMechanic/solana-agave-v4-5-update-what-changes-in-account-fetching-and-what-to-check-8a749a3ea03b"
-            }
-          ]
-        },
-        {
-          "id": "20261208-market-01",
-          "category": "market",
-          "time": "2026-12-07T11:05:00Z",
-          "title": {
-            "zh": "比特币周一反弹至48,700美元，创连续第九周下跌",
-            "en": "Bitcoin Rebounds to $48,700 on Monday After Ninth Straight Weekly Decline"
-          },
-          "summary": {
-            "zh": "比特币周一从周六约40,800美元的低点反弹，盘中一度触及48,700美元，较低点上涨约19%，周线收于46,390美元。尽管出现反弹，比特币上周仍下跌约23%，为连续第九周下跌，追平2022年创下的最长连跌纪录；美国现货比特币ETF (Spot Bitcoin ETF) 上周净流出18亿美元。CoinDesk指出，本轮反弹主要由空头回补 (Short Covering) 推动，而非新增杠杆，恐惧贪婪指数 (Fear and Greed Index) 仍处于极端恐惧区间。",
-            "en": "Bitcoin rebounded as much as 19% from Saturday's low near $40,800, touching $48,700 on Monday before settling around $47,800, with the weekly candle closing at $46,390. The bounce still left Bitcoin down about 23% for the week, its ninth consecutive weekly decline, matching the longest losing streak on record from 2022. U.S. spot Bitcoin ETFs lost $1.8 billion for the week, and CoinDesk noted the rebound was driven by positions closing rather than new leverage, with sentiment still in extreme fear."
-          },
-          "sources": [
-            {
-              "name": "Cointelegraph",
-              "url": "https://cointelegraph.com/markets/btc-price-rebounds-low-three-things-know-bitcoin-week"
-            },
-            {
-              "name": "CoinDesk",
-              "url": "https://www.coindesk.com/markets/2026/12/07/bitcoin-bounces-after-hitting-two-year-low-as-ai-firms-play-down-encryption-threat"
-            }
-          ]
-        },
-        {
-          "id": "20261208-solana-01",
-          "category": "solana",
-          "time": "2026-12-07T08:00:00Z",
-          "title": {
-            "zh": "BB84在Solana主网推出抗量子地址QAddress测试版",
-            "en": "BB84 Launches Quantum-Resistant QAddress on Solana Mainnet in Beta"
-          },
-          "summary": {
-            "zh": "BB84于12月6日在Solana主网上线了抗量子地址系统QAddress测试版，该系统以美国国家标准与技术研究院 (NIST) 选定的Falcon-512后量子签名方案取代Solana默认的Ed25519椭圆曲线签名，地址以字母Q开头。BB84表示该工具仍处于实验阶段且未经审计，建议用户先以小额资金尝试。尽管上线正值SOL周跌约13%、月跌约31%之际，市场反应平淡，SOL仍在62美元附近交易。",
-            "en": "BB84 launched QAddress, a quantum-resistant address system for Solana, in beta on mainnet on December 6, swapping Solana's standard Ed25519 elliptic-curve keys for Falcon-512 post-quantum signatures selected by NIST. Addresses begin with the letter Q, and BB84 calls the tool experimental and unaudited, advising users to start with small amounts. The launch drew little market response as SOL fell about 13% on the week and roughly 31% over the month, trading near $62."
-          },
-          "sources": [
-            {
-              "name": "Crypto Daily",
-              "url": "https://cryptodaily.co.uk/2026/12/sol-falls-13-this-week-even-as-bb84-launches-falcon-512-quantum-addresses"
-            },
-            {
-              "name": "CoinGabbar",
-              "url": "https://www.coingabbar.com/en/why-is-solana-up-today"
-            }
-          ]
-        },
-        {
-          "id": "20261208-tech-01",
-          "category": "tech",
-          "time": "2026-12-06T08:26:00Z",
-          "title": {
-            "zh": "耶鲁与纽约大学研究人员在比特币主网完成抗量子交易演示",
-            "en": "Yale and NYU Researchers Demonstrate Quantum-Resistant Bitcoin Transaction on Mainnet"
-          },
-          "summary": {
-            "zh": "耶鲁大学 (Yale University) 与纽约大学 (New York University) 的研究人员通过Espresso Systems演示了实用抗量子比特币 (Practical Quantum Safe Bitcoin, PQSB) 交易，在比特币主网上用一台普通笔记本电脑约17–20秒完成签名，手续费约2美元，交易被打包进第978,456号区块。PQSB采用基于哈希的一次性签名，在现有共识规则下运行，无需软分叉 (Soft Fork)，签名速度据称比此前方法快3万倍以上。该保护为自愿加入式，用户须将资金转入新的构造才能获得保护。",
-            "en": "Researchers from Yale University and New York University demonstrated a Practical Quantum Safe Bitcoin (PQSB) transaction on Bitcoin's main network, signing it in about 17 to 20 seconds on a standard laptop for roughly $2 in fees, with the transaction included in block 978,456. PQSB uses hash-based one-time signatures and works within Bitcoin's existing consensus rules, requiring no soft fork, with signing estimated to be more than 30,000 times faster than earlier approaches. Protection is opt-in: users must move funds into the new construction to obtain it."
-          },
-          "sources": [
-            {
-              "name": "The Cryptonomist",
-              "url": "https://en.cryptonomist.ch/2026/12/06/quantum-resistant-bitcoin-transaction-2/"
-            },
-            {
-              "name": "Mempool Brief",
-              "url": "https://mempoolbrief.com/articles/yale-and-nyu-cryptographers-execute-quantum-safe-bitcoin-transaction-on-mainnet"
-            }
-          ]
-        },
-        {
-          "id": "20261208-regulation-01",
-          "category": "regulation",
-          "time": "2026-12-05T11:23:00Z",
-          "title": {
-            "zh": "美国SEC加密托管规则意见征询12月7日截止，CFTC零售交易框架紧随其后",
-            "en": "SEC Crypto Custody Comment Window Closes December 7; CFTC Retail Framework Follows December 14"
-          },
-          "summary": {
-            "zh": "美国证券交易委员会 (SEC) 关于注册投资顾问与基金持有客户加密资产的托管规则提案于12月7日截止征求意见，该提案允许顾问在特定条件下自行托管客户加密资产，并允许州特许信托公司担任托管方。商品期货交易委员会 (CFTC) 关于零售加密商品交易的预先规则制定通知则将于12月14日截止征求意见，拟议内容包括《加密资产交易监管规则》与《加密资产市场监管规则》。在《CLARITY法案》立法停滞的背景下，两家机构正通过各自的规则制定推进加密监管框架。",
-            "en": "The U.S. Securities and Exchange Commission's proposed crypto custody rules for registered investment advisers and funds closed for public comment on December 7. The proposal would let advisers hold client crypto in self-custody under conditions including documented unavailability of a permitted custodian, and would allow state trust companies to serve as custodians. The Commodity Futures Trading Commission's advance notice on retail crypto commodity transactions follows with a December 14 comment deadline, contemplating new Regulation Crypto Asset Transactions and Regulation Crypto Asset Markets rules. With the CLARITY Act stalled in Congress, both agencies are advancing crypto oversight through their own rulemakings."
-          },
-          "sources": [
-            {
-              "name": "Impresiv AI",
-              "url": "https://www.impresivai.com/blog/congress-stalled-on-the-clarity-act-so-us-regulators-are-writing-cryptos-rules-themselves-the-se"
-            },
-            {
-              "name": "Web3Summits",
-              "url": "https://web3summits.io/sec-cftc-crypto-rules-clarity-act-stalls/"
-            }
-          ]
-        }
-      ]
     }
   ],
-  "updated": "2026-12-21"
+  "updated": "2026-12-22"
 }
