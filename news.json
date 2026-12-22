@@ -1,6 +1,241 @@
 {
   "days": [
     {
+      "date": "2026-12-23",
+      "items": [
+        {
+          "id": "20261223-bitmine-alliance",
+          "category": "ethereum",
+          "time": "2026-12-22T20:00:00Z",
+          "title": {
+            "zh": "Bitmine联合BNY、Coinbase等九家机构筹备以太坊抗量子升级",
+            "en": "Bitmine, BNY, Coinbase form nine-member Ethereum post-quantum alliance"
+          },
+          "summary": {
+            "zh": "Bitmine联合BNY、Coinbase、Kraken等共九家机构成立后量子机构联盟（Post-Quantum Institutional Alliance），帮助机构托管平台为验证者（Validator）换用抗量子密钥。公告未给出时间表或具约束力的迁移期限，以太坊抗量子交易目标为2027年上半年。",
+            "en": "Bitmine formed a nine-member Post-Quantum Institutional Alliance with BNY, Coinbase, Kraken and others to ready institutional custodians for quantum-resistant validator keys. No timeline or binding migration deadline was given; Ethereum targets quantum-resistant transactions in H1 2027."
+          },
+          "sources": [
+            {
+              "name": "Unchained",
+              "url": "https://unchainedcrypto.com/bny-coinbase-join-bitmine-alliance-to-ready-ethereum-validators-for-quantum-safe-keys/"
+            },
+            {
+              "name": "Bitcoin.com News",
+              "url": "https://news.bitcoin.com/crypto-news/bitmine-coinbase-banking-giant-bny-form-ethereum-post-quantum-alliance/"
+            }
+          ]
+        },
+        {
+          "id": "20261223-eth-etf-inflow",
+          "category": "ethereum",
+          "time": "2026-12-22T19:07:20Z",
+          "title": {
+            "zh": "美国以太坊现货ETF上周净流入约4780万美元，结束连续流出",
+            "en": "US spot ether ETFs log $47.8M weekly inflow, ending outflow streak"
+          },
+          "summary": {
+            "zh": "美国以太坊现货ETF（Spot ETF）在截至12月18日一周净流入约4780万美元，为多周流出后首个正流入周，其中贝莱德ETHA贡献主要份额。不过12月以来该类基金仍累计净流出约2.08亿美元，一周数据尚不足以确认需求转向。",
+            "en": "US spot ether ETFs took in about $47.8 million in the week to Dec. 18, their first positive week after a run of outflows, led by BlackRock's ETHA. December remains about $208 million negative, so one week does not confirm a demand turn."
+          },
+          "sources": [
+            {
+              "name": "FXStreet",
+              "url": "https://www.fxstreet.com/cryptocurrencies/news/investors-return-to-ether-but-will-the-recovery-last-202612221907"
+            },
+            {
+              "name": "Coinspeaker",
+              "url": "https://www.coinspeaker.com/ethereum-etfs-47-8m-weekly-inflow-eth-two-week-high/amp/"
+            }
+          ]
+        },
+        {
+          "id": "20261223-sol-strategies-sale",
+          "category": "solana",
+          "time": "2026-12-22T18:59:21Z",
+          "title": {
+            "zh": "SOL Strategies再卖7万枚SOL还债，股价跌近10%",
+            "en": "SOL Strategies sells another 70,000 SOL to repay debt, shares fall nearly 10%"
+          },
+          "summary": {
+            "zh": "Solana财库公司SOL Strategies宣布再出售7万枚SOL（Solana），均价约57.58美元、套现约403万美元，持仓降至约30.2万枚。所得将用于偿还250万美元可转债，并支付收购HoudiniSwap的最后一期款项；公司同时终止与Cantor Fitzgerald的股权发行协议。",
+            "en": "Solana treasury firm SOL Strategies sold another 70,000 SOL at about $57.58 for roughly $4.03 million, cutting holdings to about 302,000 SOL. Proceeds will fund a $2.5 million convertible-note repayment and the final HoudiniSwap installment, while its Cantor Fitzgerald equity program ends Dec. 28."
+          },
+          "sources": [
+            {
+              "name": "Protos",
+              "url": "https://protos.com/sol-strategies-sells-4m-in-sol-as-debt-exceeds-treasury-holdings/"
+            },
+            {
+              "name": "Crypto Briefing",
+              "url": "https://cryptobriefing.com/sol-token-sale-strategies-impact/"
+            }
+          ]
+        },
+        {
+          "id": "20261223-zksync-bn254",
+          "category": "tech",
+          "time": "2026-12-22T18:40:57Z",
+          "title": {
+            "zh": "ZKsync紧急升级弃用BN254曲线，改用哈希证明",
+            "en": "ZKsync fast-tracks upgrade to drop BN254 for hash-based proofs"
+          },
+          "summary": {
+            "zh": "ZKsync紧急升级委员会批准v0.34.2安全补丁，以基于哈希（Hash）的Airbender Prime取代依赖BN254椭圆曲线（Elliptic Curve）的证明系统。以太坊基金会12月6日已警告BN254不安全；目前无实际被利用证据，新验证器外部审计尚未完成。",
+            "en": "ZKsync's emergency board approved v0.34.2, replacing its BN254-dependent prover with hash-based Airbender Prime. The Ethereum Foundation warned on Dec. 6 that BN254 is insecure; there is no evidence of exploitation, and the new verifier's external audit is unfinished."
+          },
+          "sources": [
+            {
+              "name": "BlockBeats",
+              "url": "https://en.theblockbeats.news/flash/384207"
+            },
+            {
+              "name": "CoinStats",
+              "url": "https://coinstats.app/news/bede6f1ac8489c14c78e8a94ac74491b142a44ab50ca2b430ed1780df8ac4835_ZKsync-fasttracks-security-upgrade-as-crypto-networks-move-away-from-BN254/"
+            }
+          ]
+        },
+        {
+          "id": "20261223-leveraged-etf-delay",
+          "category": "regulation",
+          "time": "2026-12-22T14:11:07Z",
+          "title": {
+            "zh": "8只2倍杠杆加密ETF推迟至2027年1月20日生效",
+            "en": "Eight 2x leveraged crypto ETFs delayed to Jan. 20, 2027"
+          },
+          "summary": {
+            "zh": "Themes ETF Trust向美国证监会（SEC）提交文件，将覆盖比特币、以太坊、XRP和Solana的8只2倍做多/做空杠杆ETF（Leveraged ETF）注册生效日由12月23日推迟28天至2027年1月20日。文件未披露原因，生效也不保证届时开始交易。",
+            "en": "Themes ETF Trust postponed registration effectiveness for eight 2x long/short leveraged ETFs on Bitcoin, Ether, XRP and Solana from Dec. 23 to Jan. 20, 2027. The SEC filing gave no reason, and effectiveness does not guarantee a trading launch."
+          },
+          "sources": [
+            {
+              "name": "Coinpaper",
+              "url": "https://coinpaper.com/41037/xrp-bitcoin-eth-and-solana-8-leveraged-crypto-et-fs-delayed-until-jan-2027"
+            },
+            {
+              "name": "Volatales",
+              "url": "https://volatales.com/news/92540/themes-postpones-eight-2x-xrp-bitcoin-ethereum-and-solana-etfs-to-jan-2027/"
+            }
+          ]
+        },
+        {
+          "id": "20261223-btc-stall",
+          "category": "market",
+          "time": "2026-12-22T13:32:00Z",
+          "title": {
+            "zh": "比特币在4.55万美元附近徘徊，圣诞约99亿美元期权到期在即",
+            "en": "Bitcoin stalls near $45,500 ahead of $9.9B Christmas options expiry"
+          },
+          "summary": {
+            "zh": "比特币（Bitcoin）周二亚洲时段在45,500美元上方窄幅徘徊，年内跌幅约48%，美国现货ETF（Spot ETF）今年累计净流出约76.7亿美元。约99亿美元比特币期权（Options）将于12月25日到期，假期流动性偏薄或放大波动。",
+            "en": "Bitcoin held just above $45,500 in Asian trading Tuesday, down about 48% in 2026, as US spot ETFs reached roughly $7.67 billion in yearly net outflows. About $9.9 billion in BTC options expire Dec. 25, when thin holiday liquidity could amplify swings."
+          },
+          "sources": [
+            {
+              "name": "CoinDesk",
+              "url": "https://www.coindesk.com/markets/2026/12/22/bitcoin-stalls-near-usd45-500-as-asian-chip-stocks-slide-on-new-china-curbs"
+            },
+            {
+              "name": "CoinCodex",
+              "url": "https://coincodex.com/article/97354/bitcoin-price-update-btc-holds-near-45k-as-76b-yearly-etf-outflows-deepen-market-pressure/"
+            }
+          ]
+        },
+        {
+          "id": "20261223-sovico-solana",
+          "category": "solana",
+          "time": "2026-12-22T10:43:57Z",
+          "title": {
+            "zh": "越南Sovico与Solana基金会签意向书，探索资产代币化",
+            "en": "Vietnam's Sovico signs LOI with Solana Foundation on asset tokenization"
+          },
+          "summary": {
+            "zh": "越南综合企业Sovico集团与Solana基金会签署无约束力意向书（Letter of Intent），研究在胡志明市国际金融中心发行、验证和转移代币化资产（Tokenized Assets）。协议无出资承诺、未点名首批资产，具体项目仍需牌照与监管批准。",
+            "en": "Vietnam's Sovico Group signed a nonbinding letter of intent with the Solana Foundation to study issuing, verifying and transferring tokenized assets at Ho Chi Minh City's international financial center. It carries no funding commitment and names no first assets; projects still need licenses and approvals."
+          },
+          "sources": [
+            {
+              "name": "ETHNews",
+              "url": "https://ethnews.com/solana-eyes-50b-vietnam-bond-gap-in-new-tokenization-push/"
+            },
+            {
+              "name": "Chain Insider",
+              "url": "https://chaininsider.org/news/vietnam-s-sovico-group-signs-solana-tokenization-letter-of-intent"
+            }
+          ]
+        },
+        {
+          "id": "20261223-korea-stablecoin",
+          "category": "regulation",
+          "time": "2026-12-22T10:02:17Z",
+          "title": {
+            "zh": "韩国拟2027年下半年修外汇法，为稳定币跨境支付立规",
+            "en": "South Korea to revise FX law in H2 2027 for stablecoin cross-border payments"
+          },
+          "summary": {
+            "zh": "韩国政府12月22日表示，拟在2027年下半年修订《外汇交易法》，为稳定币（Stablecoin）汇款和国际贸易结算建立法律基础。发行规则仍在草案阶段，初期拟限银行占多数的财团发行，实际落地可能晚于修法时间。",
+            "en": "South Korea said Dec. 22 it will revise its Foreign Exchange Transactions Act in H2 2027 to create a legal basis for stablecoin remittances and trade settlement. Issuer rules remain a draft favoring bank-majority consortia, so practical access may come later."
+          },
+          "sources": [
+            {
+              "name": "AInvest",
+              "url": "https://www.ainvest.com/news/south-koreas-2027-stablecoin-legalization-is-really-a-foreign-exchange-bill-2612/"
+            },
+            {
+              "name": "IndustryLink",
+              "url": "https://industrylink.online/news/japan-south-korea-stablecoin-rules-compared/"
+            }
+          ]
+        },
+        {
+          "id": "20261223-cardano-cap12",
+          "category": "tech",
+          "time": "2026-12-22T09:00:00Z",
+          "title": {
+            "zh": "Cardano开启CAP-12投票，为Dijkstra升级15项参数设限",
+            "en": "Cardano opens CAP-12 vote on limits for 15 Dijkstra parameters"
+          },
+          "summary": {
+            "zh": "Cardano链上投票CAP-12于12月22日开启、至2027年1月24日，拟为Dijkstra升级引入的15项协议参数（Protocol Parameters）写入宪法护栏。通过需75%活跃DRep投票权及宪法委员会7席中至少5席同意；该案不改现值、也不启动硬分叉（Hard Fork）。",
+            "en": "Cardano's CAP-12 on-chain vote opened Dec. 22 and runs to Jan. 24, 2027, setting constitutional guardrails for 15 parameters introduced by the Dijkstra upgrade. It needs 75% of active DRep voting power and five of seven Constitutional Committee members, and neither changes values nor activates the hard fork."
+          },
+          "sources": [
+            {
+              "name": "Block Matrix",
+              "url": "https://blockmatrixweb3.com/2026/12/22/cardano-opens-cap-12-vote-on-limits-for-15-dijkstra-settings/"
+            },
+            {
+              "name": "Intersect",
+              "url": "https://intersectmbo.org/weekly-update-142-dec-20-2026/"
+            }
+          ]
+        },
+        {
+          "id": "20261223-strategy-buy",
+          "category": "bitcoin",
+          "time": "2026-12-21T15:30:40Z",
+          "title": {
+            "zh": "Strategy再买1500枚比特币，持仓升至85.5万枚",
+            "en": "Strategy buys 1,500 more BTC, holdings reach 855,000"
+          },
+          "summary": {
+            "zh": "Strategy于12月14至20日以均价45,551美元买入1,500枚比特币（Bitcoin），花费约6,830万美元，总持仓升至85.5万枚。同周其出售普通股筹资6.295亿美元，其中3.283亿美元用于回购STRC优先股，买币仅占约11%。",
+            "en": "Strategy bought 1,500 BTC between Dec. 14 and 20 at an average $45,551 for about $68.3 million, lifting holdings to 855,000 BTC. It raised $629.5 million selling common stock that week, spending $328.3 million on STRC buybacks and only about 11% on bitcoin."
+          },
+          "sources": [
+            {
+              "name": "CryptoSlate",
+              "url": "https://cryptoslate.com/strategys-biggest-bitcoin-purchase-of-q4-is-overshadowed-by-growing-strc-repurchases/"
+            },
+            {
+              "name": "crypto.news",
+              "url": "https://crypto.news/strategy-buys-1500-bitcoin-holdings-reach-855000-btc/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-22",
       "items": [
         {
@@ -3522,219 +3757,7 @@
           ]
         }
       ]
-    },
-    {
-      "date": "2026-12-09",
-      "items": [
-        {
-          "id": "20261209-ethereum-02",
-          "category": "ethereum",
-          "time": "2026-12-08T20:54:00Z",
-          "title": {
-            "zh": "以太币回落至1,400美元附近，现货ETF连续第15个交易日净流出",
-            "en": "Ether Back Near $1,400 as Spot Ether ETFs Log 15th Straight Day of Outflows"
-          },
-          "summary": {
-            "zh": "以太币周二在1,417美元附近交易，12月以来已下跌约15%，自周末低点附近的反弹在1,500美元下方受阻。美国现货以太币ETF (Spot Ether ETF) 周一再流出3,360万美元，为连续第15个交易日净流出，12月前五个交易日累计流出2.676亿美元。期权市场对以太币的短期前景同样谨慎，12月18日行权价800美元的看跌期权成为最活跃合约。",
-            "en": "Ether traded near $1,417 on Tuesday, down about 15% so far in December, as its rebound from near $1,245 stalled below $1,500. U.S. spot Ether ETFs lost $33.6 million on Monday, a 15th consecutive session of net outflows, taking December's total to $267.6 million over the first five sessions. Options traders were also cautious, with a December 18 put at the $800 strike the most active Ether contract."
-          },
-          "sources": [
-            {
-              "name": "Crypto.News",
-              "url": "https://crypto.news/ethereum-price-1400-rebound-december-8/"
-            },
-            {
-              "name": "StockVolt",
-              "url": "https://stockvolt.com/stories/bitcoin-hovers-near-47-000-as-etf-inflows-return-and-options-traders-hedge-befor-4b1f8e"
-            }
-          ]
-        },
-        {
-          "id": "20261209-solana-01",
-          "category": "solana",
-          "time": "2026-12-08T18:56:00Z",
-          "title": {
-            "zh": "Solana公布抗量子路线图，Anza首席执行官称有望提前完成",
-            "en": "Solana Sets Post-Quantum Targets; Anza CEO Says Team Could Beat Them"
-          },
-          "summary": {
-            "zh": "Solana基金会12月3日公布了两阶段抗量子路线图：2027年3月31日前让用户能够以抗量子签名保护资产，2027年底前通过Quantumglow升级将验证者共识签名改为基于哈希的方案。开发公司Anza首席执行官Brennan Watt表示，团队有望大幅提前于这些期限完成升级，抗量子安全已成为首要任务。路线图回应了美国安全机构上周关于加快采用抗量子密码学的呼吁。",
-            "en": "The Solana Foundation outlined a two-phase post-quantum roadmap on December 3: letting users secure assets with quantum-resistant signatures by March 31, 2027, and moving validator consensus signatures to the hash-based Quantumglow scheme by the end of 2027. Brennan Watt, CEO of development firm Anza, said the team could finish well ahead of those deadlines, calling post-quantum security the top priority. The plan follows last week's call from U.S. security agencies to speed up the shift to quantum-resistant cryptography."
-          },
-          "sources": [
-            {
-              "name": "Cointelegraph",
-              "url": "https://cointelegraph.com/news/crypto-protocols-accelerate-post-quantum-upgrades-nsa-warning"
-            },
-            {
-              "name": "The Block",
-              "url": "https://www.theblock.co/news/ecosystems/2026-12-08-solana-track-smash-post-quantum-security-deadlines-anza-ceo-says-451564"
-            }
-          ]
-        },
-        {
-          "id": "20261209-regulation-02",
-          "category": "regulation",
-          "time": "2026-12-08T17:15:00Z",
-          "title": {
-            "zh": "美国敲定401(k)新规，为加密基金打开大门",
-            "en": "U.S. Finalizes 401(k) Rule Opening Door to Crypto Funds"
-          },
-          "summary": {
-            "zh": "美国劳工部敲定了最终规则，为401(k)退休计划受托人选择另类投资（包括投资数字资产的主动管理基金）提供安全港，覆盖规模约10.8万亿美元的美国退休市场。规则列出业绩、费用、流动性、估值、基准与复杂性六项考量因素，生效时间为在《联邦公报》发布后65天，但不强制任何计划纳入加密资产。参议员沃伦批评该规则让私募巨头得以进入普通民众的退休账户。",
-            "en": "The U.S. Department of Labor finalized a rule giving 401(k) plan fiduciaries a legal safe harbor when selecting alternative investments, including actively managed funds that invest in digital assets, opening a market of about $10.8 trillion in U.S. retirement assets. The rule lists six factors for fiduciaries to weigh — performance, fees, liquidity, valuation, benchmarks and complexity — and takes effect 65 days after publication in the Federal Register, though no plan is required to add crypto. Senator Elizabeth Warren criticized the rule for giving private equity access to Americans' retirement accounts."
-          },
-          "sources": [
-            {
-              "name": "CoinDesk",
-              "url": "https://www.coindesk.com/policy/2026/12/08/u-s-finalizes-401-k-rule-allowing-crypto-in-retirement-plans-even-as-market-slides"
-            },
-            {
-              "name": "Cointelegraph",
-              "url": "https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks"
-            }
-          ]
-        },
-        {
-          "id": "20261209-tech-01",
-          "category": "tech",
-          "time": "2026-12-08T16:30:00Z",
-          "title": {
-            "zh": "微软警告人工智能或先于量子计算机破解加密，呼吁立法",
-            "en": "Microsoft Warns AI Could Crack Encryption Ahead of Quantum Computers, Urges New Laws"
-          },
-          "summary": {
-            "zh": "微软总裁Brad Smith在白皮书中呼吁各国政府限制可用于破解加密的人工智能，并要求美国国会于2027年上半年通过全面的人工智能安全立法。微软警告，人工智能的进展可能比量子计算机更早威胁现有加密体系，甚至最终威胁抗量子加密技术。提案还包括对前沿模型进行政府安全测试，以及对提供强大算力的云服务商实施类似银行的客户身份核查(KYC)。",
-            "en": "Microsoft President Brad Smith called on governments to limit AI systems designed to break encryption and urged Congress to pass comprehensive AI safety legislation in the first half of 2027, in a white paper published Tuesday. Microsoft warned that AI advances could threaten current encryption sooner than quantum computers, and might eventually defeat even post-quantum encryption. The proposals also include mandatory government safety testing of frontier models and bank-style know-your-customer (KYC) checks for cloud providers selling access to powerful AI compute."
-          },
-          "sources": [
-            {
-              "name": "CoinDesk",
-              "url": "https://www.coindesk.com/markets/2026/12/08/microsoft-warns-ai-could-crack-encryption-ahead-of-quantum-computers-seeks-new-laws"
-            },
-            {
-              "name": "Bitcoin Magazine",
-              "url": "https://bitcoinmagazine.com/news/microsoft-calls-for-legal-limits-on-ai"
-            }
-          ]
-        },
-        {
-          "id": "20261209-regulation-01",
-          "category": "regulation",
-          "time": "2026-12-08T16:18:00Z",
-          "title": {
-            "zh": "美国SEC提议经纪交易商加密资产托管与资本规则",
-            "en": "SEC Proposes Broker-Dealer Custody and Capital Rules for Crypto"
-          },
-          "summary": {
-            "zh": "美国证券交易委员会(SEC)提议修订经纪交易商财务责任规则，为代币化证券与非证券类加密资产建立全面框架，并新增针对非证券类加密资产的客户保护规则15c3-6。提案为符合条件的非证券类加密资产设定了20%净资本折扣率的客观标准，符合《GENIUS法案》的支付型稳定币适用2%折扣率。公众意见征询期为在《联邦公报》发布后60天。",
-            "en": "The U.S. Securities and Exchange Commission proposed amendments to broker-dealer financial responsibility rules, creating a comprehensive framework for tokenized securities and non-security crypto assets, plus a new customer protection rule, Rule 15c3-6, for non-security crypto. The proposal sets objective criteria for non-security crypto assets to qualify for the existing 20% net capital haircut, and a 2% haircut for payment stablecoins that comply with the GENIUS Act. The public comment period runs 60 days after publication in the Federal Register."
-          },
-          "sources": [
-            {
-              "name": "SEC",
-              "url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets"
-            },
-            {
-              "name": "The Block",
-              "url": "https://www.theblock.co/news/markets/2026-12-08-sec-proposes-broker-dealer-financial-responsibility-rules-crypto-assets-451551"
-            }
-          ]
-        },
-        {
-          "id": "20261209-market-01",
-          "category": "market",
-          "time": "2026-12-08T11:37:00Z",
-          "title": {
-            "zh": "比特币受阻48,000美元下方，现货ETF恢复净流入，美联储决议在即",
-            "en": "Bitcoin Holds Below $48,000 as Spot Bitcoin ETFs Return to Inflows Ahead of Fed Decision"
-          },
-          "summary": {
-            "zh": "比特币周二在47,900美元附近窄幅波动，未能守住48,000美元关口，市场等待美联储周三的利率决议。美国现货比特币ETF (Spot Bitcoin ETF) 周一录得2.14亿美元净流入，为近一周来首次，其中富达旗下FBTC吸金3.40亿美元，贝莱德IBIT则流出1.20亿美元。期权市场仍偏向防守，短期隐含波动率高于80%，投资者为决议后的波动做准备。",
-            "en": "Bitcoin traded in a narrow range near $47,900 on Tuesday, failing to hold above $48,000 as traders waited for the Federal Reserve's rate decision on Wednesday. U.S. spot Bitcoin ETFs took in $214 million in net inflows on Monday, their first since the previous Wednesday, led by $340 million into Fidelity's FBTC while BlackRock's IBIT lost $120 million. Options markets stayed defensive, with near-term implied volatility above 80%, as traders positioned for post-decision moves."
-          },
-          "sources": [
-            {
-              "name": "CoinDesk",
-              "url": "https://www.coindesk.com/markets/2026/12/08/bitcoin-little-changed-as-etf-inflows-return-and-fear-lingers-in-options-before-fed-decision"
-            },
-            {
-              "name": "CoinCentral",
-              "url": "https://coincentral.com/bitcoin-btc-price-fights-back-to-48700-as-whales-buy-the-dip-before-fed-verdict/"
-            }
-          ]
-        },
-        {
-          "id": "20261209-bitcoin-01",
-          "category": "bitcoin",
-          "time": "2026-12-08T06:43:00Z",
-          "title": {
-            "zh": "四家上市公司抛售逾1,100枚比特币偿还贷款",
-            "en": "Four Listed Firms Sold or Handed Over More Than 1,100 BTC to Repay Loans"
-          },
-          "summary": {
-            "zh": "随着比特币跌至约40,800美元，四家上市公司在过去一周出售或移交了逾1,100枚比特币以偿还债务。英国Smarter Web公司出售805枚比特币，全额偿还了Coinbase信贷额度；Matador Technologies移交约139枚比特币以了结一笔1,050万美元贷款，债权人承担约460万美元损失。Empery Digital也出售了剩余持仓，显示以比特币抵押借贷的企业正承受巨大压力。",
-            "en": "Four publicly traded companies sold or handed over more than 1,100 bitcoin over the past week to repay loans as BTC fell to about $40,800. Britain's Smarter Web Company sold 805 BTC to repay its Coinbase credit line in full, while Matador Technologies handed over about 139 BTC to settle a $10.5 million loan, leaving its lender with a roughly $4.6 million loss. Empery Digital also sold its remaining holdings, showing how firms that borrowed against bitcoin are under strain."
-          },
-          "sources": [
-            {
-              "name": "CoinDesk",
-              "url": "https://www.coindesk.com/markets/2026/12/08/bitcoin-crash-prompted-four-firms-to-sell-or-hand-over-1-100-btc-to-repay-loans"
-            },
-            {
-              "name": "Cointelegraph",
-              "url": "https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn"
-            }
-          ]
-        },
-        {
-          "id": "20261209-bitcoin-02",
-          "category": "bitcoin",
-          "time": "2026-12-08T01:27:00Z",
-          "title": {
-            "zh": "十名比特币开发者提出抗量子密码学升级方案",
-            "en": "Ten Bitcoin Developers Propose Quantum-Resistant Cryptography Upgrade"
-          },
-          "summary": {
-            "zh": "以Antoine Poinsot为首的十名比特币开发者公布了一项密码学升级的高层设计，旨在防范量子计算与经典算法攻击。方案引入一种基于默克尔树的新型输出类型，提供两条花费路径：基于哈希的抗量子签名方案SHRINCS，以及更大的标准化椭圆曲线P-521，并设有“触发开关”(Tripwire)以便在P-521受威胁时将其停用。开发者计划在2027年1月底前完成改进提案(BIP)草案及代码，激活仍需软分叉与社区共识。",
-            "en": "Ten Bitcoin developers led by Antoine Poinsot published a high-level design for a cryptography upgrade to defend against quantum and classical attacks. It introduces a new Merkle-tree-based output type with two spending paths: SHRINCS, a hash-based quantum-resistant signature scheme, and P-521, a larger standardized elliptic curve, with a “tripwire” that would let a later soft fork disable P-521 if threatened. The group aims to produce Bitcoin Improvement Proposal (BIP) drafts with code by the end of January 2027; activation would still need a soft fork and community agreement."
-          },
-          "sources": [
-            {
-              "name": "CoinDesk",
-              "url": "https://www.coindesk.com/business/2026/12/07/bitcoin-developers-propose-new-security-upgrade-as-cryptography-fears-rock-markets"
-            },
-            {
-              "name": "SeedCrypt",
-              "url": "https://www.seedcrypt.io/blog/bitcoin-cryptography-upgrade-design-shrincs-p521-tripwire"
-            }
-          ]
-        },
-        {
-          "id": "20261209-ethereum-01",
-          "category": "ethereum",
-          "time": "2026-12-07T12:00:00Z",
-          "title": {
-            "zh": "以太坊Glamsterdam升级主网暂定2027年1月26日",
-            "en": "Ethereum Developers Pencil In January 26, 2027 for Glamsterdam Mainnet"
-          },
-          "summary": {
-            "zh": "以太坊核心开发者在12月3日的执行层会议上将Glamsterdam升级的主网激活目标定为2027年1月26日，前提是12月15日的Hoodi测试网升级顺利进行。Glamsterdam包含协议内提案者—构建者分离(ePBS, EIP-7732)与区块级访问列表(EIP-7928)，并将Gas上限提升至2亿。下一代升级Hegotá的范围正在重新调整，重点转向抗量子签名，FOCIL提案可能被移除。",
-            "en": "Ethereum core developers penciled in January 26, 2027 as the target for the Glamsterdam upgrade's mainnet activation at the December 3 execution-layer call, conditional on a clean Hoodi testnet fork on December 15. Glamsterdam enshrines proposer-builder separation (ePBS, EIP-7732) and block-level access lists (EIP-7928), and raises the gas limit to 200 million. The scope of the following upgrade, Hegotá, is being reworked around post-quantum signatures, with the FOCIL proposal likely to be dropped."
-          },
-          "sources": [
-            {
-              "name": "Bankless",
-              "url": "https://www.bankless.com/read/news/ethereum-devs-pencil-in-jan-26th-for-glamsterdam-mainnet"
-            },
-            {
-              "name": "Ethereum Institutional",
-              "url": "https://www.ethereuminstitutional.org/insights/glamsterdam-mainnet-26-january"
-            }
-          ]
-        }
-      ]
     }
   ],
-  "updated": "2026-12-22"
+  "updated": "2026-12-23"
 }
