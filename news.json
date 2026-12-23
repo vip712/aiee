@@ -1,6 +1,310 @@
 {
   "days": [
     {
+      "date": "2026-12-24",
+      "items": [
+        {
+          "id": "20261224-treasury-genius-rule",
+          "category": "regulation",
+          "time": "2026-12-23T20:11:11Z",
+          "title": {
+            "zh": "美国财政部发布 GENIUS 法案最终规则，州级稳定币发行商获最长12个月过渡期",
+            "en": "Treasury issues GENIUS Act final rule with 12-month transition for state stablecoin issuers"
+          },
+          "summary": {
+            "zh": "美国财政部（U.S. Treasury）12月23日发布最终规则，明确各州支付型稳定币（Payment Stablecoin）监管与联邦框架“实质相似”的判定原则，发行规模不超过100亿美元的发行商可选择州级监管。符合条件、已在12月1日前获州批准并发行稳定币的机构，可自2027年1月18日起在州认证期间继续运营最长12个月，但新增发行不得超过此前一年发行量的两倍。",
+            "en": "The U.S. Treasury published a final rule on Dec. 23 setting principles for judging whether state payment-stablecoin regimes are substantially similar to the federal framework, with issuers of up to $10 billion able to opt for state oversight. Eligible issuers approved and already issuing before Dec. 1 may keep operating for up to 12 months from Jan. 18, 2027 while state certification proceeds, capped at twice their prior year's new issuance."
+          },
+          "sources": [
+            {
+              "name": "U.S. Department of the Treasury",
+              "url": "https://content.govdelivery.com/accounts/USTREAS/bulletins/4377ee9"
+            },
+            {
+              "name": "Crypto Lived",
+              "url": "https://cryptolived.com/2026/12/23/treasury-sets-terms-for-state-stablecoin-oversight-and-a-one-year-issuance-window/"
+            }
+          ]
+        },
+        {
+          "id": "20261224-cftc-existing-authority",
+          "category": "regulation",
+          "time": "2026-12-23T19:57:30Z",
+          "title": {
+            "zh": "CFTC 主席称将用现有权力推进加密规则，国会市场结构法案仍未通过",
+            "en": "CFTC chair says agency will use existing authority for crypto rules as Congress stalls"
+          },
+          "summary": {
+            "zh": "美国商品期货交易委员会（CFTC）主席 Michael Selig 表示，国会未能通过全面的加密资产市场结构（Market Structure）立法，CFTC 正利用现有权力为加密市场建立联邦监管路径。拟议规则主要覆盖零售客户使用杠杆（Leverage）、保证金或融资的交易，涉及注册、客户保护与市场监督，普通现货买入大体不在其权限内，正式提案日期尚未公布。",
+            "en": "CFTC Chairman Michael Selig said Congress failed to enact comprehensive crypto market-structure legislation, so the agency is using its existing authority to establish a federal regulatory pathway. The developing rules focus on leveraged, margined or financed retail trading and would cover registration, customer protection and market oversight, while ordinary spot purchases largely fall outside the CFTC's reach and no proposal date has been set."
+          },
+          "sources": [
+            {
+              "name": "Mempool Brief",
+              "url": "https://mempoolbrief.com/articles/cftc-advances-crypto-rules-under-existing-powers-after-congress-stalls"
+            },
+            {
+              "name": "FinancialMarkets.com",
+              "url": "https://www.financialmarkets.com/article/the-cftc-is-writing-crypto-rules-without-waiting-for-congress-its-reach-stops-sh"
+            }
+          ]
+        },
+        {
+          "id": "20261224-paribu-hack",
+          "category": "tech",
+          "time": "2026-12-23T19:45:00Z",
+          "title": {
+            "zh": "土耳其交易所 Paribu 热钱包被盗约1360万美元，提现已恢复",
+            "en": "Turkey's Paribu restores withdrawals after $13.6M hot-wallet theft"
+          },
+          "summary": {
+            "zh": "土耳其加密交易所 Paribu 称，攻击者12月22日在12分钟内通过39笔交易从其热钱包（Hot Wallet）转走约1360万美元，随后托管系统的规则引擎拒绝了进一步的未授权请求。约990万美元被盗资金仍停留在以太坊网络的17个钱包中，Paribu 表示将全额承担损失，并已于12月23日恢复里拉与加密资产提现。",
+            "en": "Turkish exchange Paribu said an attacker moved about $13.6 million from its hot wallets in 39 transactions over 12 minutes on Dec. 22 before its custody policy engine rejected further unauthorized requests. About $9.9 million remained unmoved across 17 Ethereum wallets, and Paribu said it will cover the loss in full and restored lira and crypto withdrawals on Dec. 23."
+          },
+          "sources": [
+            {
+              "name": "Cointelegraph",
+              "url": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals"
+            },
+            {
+              "name": "CoinMarketCap",
+              "url": "https://coinmarketcap.com/academy/article/paribu-withdrawals-restored-hot-wallet-hack"
+            }
+          ]
+        },
+        {
+          "id": "20261224-pce-btc-slip",
+          "category": "market",
+          "time": "2026-12-23T17:54:51Z",
+          "title": {
+            "zh": "核心 PCE 同比升至3.4%，比特币回落至4.7万美元下方",
+            "en": "Core PCE rises to 3.4% year over year as Bitcoin slips below $47,000"
+          },
+          "summary": {
+            "zh": "美国11月核心个人消费支出价格指数（Core PCE）同比上涨3.4%，高于10月的3.3%，整体 PCE 同比上涨3.8%，数据强化了美联储（Federal Reserve）2027年初继续加息的预期。比特币（BTC）回落至约46,700至46,800美元区间，以太坊（ETH）与 Solana（SOL）亦下跌，假期前流动性（Liquidity）偏薄放大了波动。",
+            "en": "U.S. core PCE inflation rose 3.4% year over year in November, up from 3.3% in October, while headline PCE rose 3.8%, reinforcing expectations that the Federal Reserve will keep hiking in early 2027. Bitcoin slipped to roughly $46,700-$46,800, with ether and Solana also lower as thin pre-holiday liquidity amplified moves."
+          },
+          "sources": [
+            {
+              "name": "CoinDesk",
+              "url": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data"
+            },
+            {
+              "name": "FXStreet",
+              "url": "https://www.fxstreet.com/cryptocurrencies/news/hot-pce-erases-bitcoins-anthropic-squeeze-closing-out-a-rollercoaster-202612231754"
+            }
+          ]
+        },
+        {
+          "id": "20261224-solana-simd0772",
+          "category": "solana",
+          "time": "2026-12-23T16:07:00Z",
+          "title": {
+            "zh": "Solana 后量子最终性提案 SIMD-0772 已合并入仓库，仍为草案",
+            "en": "Solana post-quantum finality proposal SIMD-0772 merged as draft"
+          },
+          "summary": {
+            "zh": "Solana 改进文档提案 SIMD-0772 于12月23日合并入官方仓库，但状态仍为草案（Draft），并未在主网激活。该提案拟为 Alpenglow 共识增加可选的后量子最终性信号（Post-Quantum Finality Signal），验证者注册 ML-DSA-44 公钥后额外投票，同一批签名者须在当前及下一纪元均代表至少60%的准入质押（Stake）。",
+            "en": "Solana improvement proposal SIMD-0772 was merged into the official repository on Dec. 23, but remains a draft and has not been activated on mainnet. It would add an opt-in post-quantum finality signal to Alpenglow, with validators registering ML-DSA-44 keys and casting extra votes, requiring the same signers to represent at least 60% of admitted stake in both the current and next epoch."
+          },
+          "sources": [
+            {
+              "name": "SOLANA·HUB",
+              "url": "https://solanahub.de/en/news/simd-0772-post-quantum-consensus-safety/"
+            },
+            {
+              "name": "ad-hoc-news.de",
+              "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/solana-price-anza-approval-advances-simd-0772-post-quantum-proposal/70697189"
+            }
+          ]
+        },
+        {
+          "id": "20261224-anthropic-btc-quantum",
+          "category": "bitcoin",
+          "time": "2026-12-23T13:50:10Z",
+          "title": {
+            "zh": "Anthropic 的 Claude 指出比特币抗量子升级方案两处缺陷",
+            "en": "Anthropic's Claude flags two flaws in Bitcoin's quantum-resistant upgrade plan"
+          },
+          "summary": {
+            "zh": "Anthropic 发布由其 AI 模型 Claude 撰写的222份密码学研究笔记，其中17章评审了十位比特币开发者12月7日提出的抗量子备份（Quantum-Resistant Backup）方案。评审认为钱包可能满足规则却未给用户提供真正可用的备份，且某项规则变更在最坏情况下可使区块验证时间由约3秒升至33秒；不过其底层备份密码学被认为在数学上仍然可靠，方案尚未在比特币网络激活。",
+            "en": "Anthropic published 222 cryptography research notes written by its Claude model, including a 17-chapter review of the quantum-resistant backup design proposed by ten Bitcoin developers on Dec. 7. The review found wallets could meet the rules without giving users a working backup, and that one rule change could stretch worst-case block verification from about three seconds to 33 seconds, while the underlying backup cryptography was judged mathematically sound and nothing has been activated."
+          },
+          "sources": [
+            {
+              "name": "CoinDesk",
+              "url": "https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers"
+            },
+            {
+              "name": "FXStreet",
+              "url": "https://www.fxstreet.com/cryptocurrencies/news/anthropic-shifts-bitcoins-quantum-debate-toward-solutions-202612231350"
+            }
+          ]
+        },
+        {
+          "id": "20261224-solana-etf-flat",
+          "category": "solana",
+          "time": "2026-12-23T12:08:41Z",
+          "title": {
+            "zh": "美国 Solana 现货 ETF 单日零流动，12月流出明显放缓",
+            "en": "U.S. Solana spot ETFs see zero flows as December outflows slow"
+          },
+          "summary": {
+            "zh": "美国 Solana 现货 ETF（Spot ETF）12月22日无净流入或流出，前一日则流出约639万美元，12月11日以来八个交易日中仅有一天录得流入。尽管需求仍弱，12月累计流出约1900万美元，远低于11月的6480万美元与10月的1.437亿美元，基金资产约7.86亿美元。",
+            "en": "U.S. spot Solana ETFs recorded no net flows on Dec. 22 after losing about $6.39 million the prior session, with only one inflow day in the eight sessions since Dec. 11. Demand remains weak, but December outflows of about $19 million are far below November's $64.8 million and October's $143.7 million, with fund assets around $786 million."
+          },
+          "sources": [
+            {
+              "name": "TradingNEWS",
+              "url": "https://www.tradingnews.com/news/solana-price-forecast-sol-usd-59-34-misses-60-44-breakout-64-76-usd-target"
+            },
+            {
+              "name": "SatoshiNakamoto.TV",
+              "url": "https://satoshinakamoto.tv/article/bitcoin-etfs-see-77-million-outflow-as-ether-funds-turn-negative-23dec"
+            }
+          ]
+        },
+        {
+          "id": "20261224-options-expiry",
+          "category": "market",
+          "time": "2026-12-23T11:26:15Z",
+          "title": {
+            "zh": "约106亿美元比特币与以太坊期权将于圣诞日到期",
+            "en": "About $10.6B in Bitcoin and ether options expire on Christmas Day"
+          },
+          "summary": {
+            "zh": "Deribit 数据显示，约106亿美元名义价值（Notional Value）的比特币与以太坊期权将于12月25日到期，其中比特币合约超过19.5万份、约92.6亿美元，以太坊合约约86.9万份、约12.6亿美元。比特币看跌期权（Put）集中于45,000、40,000与35,000美元行权价，而6万至12万美元的高行权价看涨期权（Call）多数预计将无价值到期。",
+            "en": "Deribit data show about $10.6 billion in notional Bitcoin and ether options expiring on Dec. 25, including over 195,000 BTC contracts worth about $9.26 billion and 868,629 ETH contracts worth about $1.26 billion. Bitcoin puts are stacked at $45,000, $40,000 and $35,000 strikes, while most high-strike calls between $60,000 and $120,000 are expected to expire worthless."
+          },
+          "sources": [
+            {
+              "name": "CoinDesk",
+              "url": "https://www.coindesk.com/markets/2026/12/23/bitcoin-traders-cling-to-hedges-down-to-usd35-000-as-usd10-6-billion-expiry-nears"
+            },
+            {
+              "name": "OnchainBeat",
+              "url": "https://onchainbeat.com/news/2026/12/10-6b-in-bitcoin-and-ether-options-expire-on-christmas/"
+            }
+          ]
+        },
+        {
+          "id": "20261224-btc-etf-outflow",
+          "category": "bitcoin",
+          "time": "2026-12-23T09:07:57Z",
+          "title": {
+            "zh": "比特币大涨当日美国现货 ETF 仍净流出7730万美元",
+            "en": "U.S. spot Bitcoin ETFs lose $77.3M on day BTC rallied"
+          },
+          "summary": {
+            "zh": "Farside Investors 数据显示，美国比特币现货 ETF（Spot ETF）12月22日净流出7730万美元，连续第二个交易日流出，两日合计流出约2.939亿美元，尽管比特币当日上涨约6%。Bitwise 的 BITB 流出4500万美元、ARK 21Shares 产品流出3050万美元，贝莱德 IBIT 则逆势流入830万美元；以太坊现货 ETF 同日流出3250万美元，全部来自贝莱德 ETHA。",
+            "en": "Farside Investors data show U.S. spot Bitcoin ETFs lost $77.3 million on Dec. 22, a second straight outflow session totaling about $293.9 million over two days, even as Bitcoin rose about 6%. Bitwise's BITB lost $45 million and the ARK 21Shares fund $30.5 million, while BlackRock's IBIT took in $8.3 million; spot ether ETFs lost $32.5 million, all from BlackRock's ETHA."
+          },
+          "sources": [
+            {
+              "name": "CoinPaper",
+              "url": "https://coinpaper.com/41130/bitcoin-et-fs-extend-outflow-streak-as-investors-withdraw-77-million"
+            },
+            {
+              "name": "CryptoWatchDesk",
+              "url": "https://cryptowatchdesk.com/news/etf-desk-dec-22-bitcoin-etfs-77-3-million-outflow-ether-32-5-million-snaps-streak"
+            }
+          ]
+        },
+        {
+          "id": "20261224-bitmax-sale",
+          "category": "bitcoin",
+          "time": "2026-12-23T08:08:00Z",
+          "title": {
+            "zh": "韩国 Bitmax 已卖出全部551.5枚比特币，换得约2507万 USDT",
+            "en": "South Korea's Bitmax sells all 551.5 BTC for about 25.07M USDT"
+          },
+          "summary": {
+            "zh": "韩国上市公司 Bitmax 12月23日提交的完成报告显示，其已于12月21至22日在交易所卖出全部551.5558枚比特币，获得25,074,507.11 USDT，约为其约702.9亿韩元成本的一半。该公司此前称比特币年内下跌约51.8%、短期反弹难以预测，并提到 AI 与量子计算对加密安全的担忧以及美联储紧缩，决定转入 USDT 以稳定财务。",
+            "en": "South Korean listed firm Bitmax said in a Dec. 23 completion filing that it sold all 551.5558 BTC on exchanges on Dec. 21-22 for 25,074,507.11 USDT, about half its roughly 70.29 billion won cost. The company had cited Bitcoin's roughly 51.8% fall this year, an unpredictable near-term rebound, AI and quantum-computing security concerns and Federal Reserve tightening in deciding to convert into USDT."
+          },
+          "sources": [
+            {
+              "name": "CryptoNews",
+              "url": "https://cryptonews.mobile/news/bitmax-sells-all-bitcoin-half-cost-usdt"
+            },
+            {
+              "name": "CoinDesk",
+              "url": "https://www.coindesk.com/markets/2026/12/22/korea-s-bitmax-rode-the-bitcoin-buying-boom-now-its-stock-jumps-30-as-it-plans-to-sell-all-btc"
+            }
+          ]
+        },
+        {
+          "id": "20261224-eth-pq-orbit",
+          "category": "ethereum",
+          "time": "2026-12-23T06:02:00Z",
+          "title": {
+            "zh": "以太坊核心开发者选定 PQ Orbit 抗量子投票方案",
+            "en": "Ethereum core developers select PQ Orbit quantum-resistant voting plan"
+          },
+          "summary": {
+            "zh": "以太坊核心开发者12月22日同意采用 PQ Orbit 方案，为后续升级引入抗量子签名（Quantum-Resistant Signatures），由质押量最大的至多6,144名验证者决定区块最终性（Finality），另有2,048个席位每轮随机抽取但不计入最终性。方案同时拟将单个验证者上限由2,048 ETH 提高至8,192 ETH，相关数字仍为暂定，最终规范与主网日期尚未锁定。",
+            "en": "Ethereum core developers agreed on Dec. 22 to adopt PQ Orbit for a later upgrade, moving validators to quantum-resistant signatures with up to 6,144 of the largest validators deciding block finality and 2,048 randomly drawn seats voting without counting toward finality. The plan would also raise the per-validator cap from 2,048 ETH to 8,192 ETH, with the numbers provisional and no final specification or mainnet date locked."
+          },
+          "sources": [
+            {
+              "name": "CoinDesk",
+              "url": "https://www.coindesk.com/tech/2026/12/23/ethereum-s-plan-to-survive-quantum-computers-favors-its-biggest-eth-stakers"
+            },
+            {
+              "name": "NRB",
+              "url": "https://nrb.bg/en/ethereum-developers-back-interim-plan-for-quantum-voting/"
+            }
+          ]
+        },
+        {
+          "id": "20261224-eclipse-shutdown",
+          "category": "ethereum",
+          "time": "2026-12-22T21:30:07Z",
+          "title": {
+            "zh": "以太坊二层网络 Eclipse 将于2027年3月31日关闭",
+            "en": "Ethereum layer-2 Eclipse to shut down on March 31, 2027"
+          },
+          "summary": {
+            "zh": "Eclipse 基金会12月22日宣布逐步关闭 Eclipse 主网，该以太坊二层网络（Layer 2）使用 Solana 虚拟机执行交易，交易处理将于2027年3月31日中午（UTC）停止。官方跨链桥（Bridge）存款将于1月15日关闭，用户须在2月15日前发起 ETH 提现并在2月28日前领取；开发公司 Eclipse Labs 此前共融资6500万美元，将继续运营其他项目。",
+            "en": "The Eclipse Foundation said on Dec. 22 it will wind down Eclipse Mainnet, the Ethereum layer-2 using the Solana Virtual Machine, with transaction processing ending at noon UTC on March 31, 2027. Bridge deposits close Jan. 15, users must initiate ETH withdrawals by Feb. 15 and claim them by Feb. 28, and Eclipse Labs, which raised $65 million in total, will continue with other projects."
+          },
+          "sources": [
+            {
+              "name": "Cointelegraph",
+              "url": "https://cointelegraph.com/news/eclipse-wind-down-two-years-mainnet-launch"
+            },
+            {
+              "name": "CryptoSlate",
+              "url": "https://cryptoslate.com/ethereums-layer-2-shakeout-deepens-as-eclipse-becomes-the-latest-blockchain-to-shut-down/"
+            }
+          ]
+        },
+        {
+          "id": "20261224-vaneck-vltxx",
+          "category": "ethereum",
+          "time": "2026-12-22T12:23:00Z",
+          "title": {
+            "zh": "VanEck 推出代币化政府货币市场基金 VLTXX，首发以太坊",
+            "en": "VanEck launches tokenized government money market fund VLTXX, first on Ethereum"
+          },
+          "summary": {
+            "zh": "资产管理公司 VanEck 与 Superstate 推出代币化（Tokenized）政府货币市场基金 VLTXX，份额以 VAULT 代币形式记录在链上，首发以太坊，投资现金、93天内到期的美国国债及国债抵押的隔夜回购协议。该基金最低投资1000美元、管理费0.20%，面向稳定币发行商与支付平台，背景是 GENIUS 法案将于2027年1月18日生效并要求合格储备资产。",
+            "en": "Asset manager VanEck launched the tokenized government money market fund VLTXX with Superstate, recording shares onchain as VAULT tokens first on Ethereum and investing in cash, Treasuries maturing within 93 days and Treasury-backed overnight repos. The fund has a $1,000 minimum and 0.20% fee, targets stablecoin issuers and payment platforms, and arrives ahead of the GENIUS Act taking effect on Jan. 18, 2027."
+          },
+          "sources": [
+            {
+              "name": "CoinDesk",
+              "url": "https://www.coindesk.com/tokenization/2026/12/22/vaneck-targets-fintechs-stablecoin-firms-with-new-tokenized-money-market-fund"
+            },
+            {
+              "name": "VanEck",
+              "url": "https://www.vaneck.com/us/en/press-releases/vaneck-launches-tokenized-money-market-fund-vltxx-deepening-its-capabilities-where-traditional-and-digital-assets-converge"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-23",
       "items": [
         {
@@ -3568,196 +3872,7 @@
           }
         }
       ]
-    },
-    {
-      "date": "2026-12-10",
-      "items": [
-        {
-          "id": "20261210-market-01",
-          "category": "market",
-          "time": "2026-12-09T23:30:00Z",
-          "title": {
-            "zh": "美联储加息25个基点至4.00%–4.25%，比特币重回5万美元",
-            "en": "Fed Hikes 25bp to 4.00%–4.25% as Bitcoin Reclaims $50,000"
-          },
-          "summary": {
-            "zh": "美联储周三一致决定加息25个基点，将基准利率上调至4.00%–4.25%，为2026年第二次加息，官员们的中值预测显示2027年还将再加息两次。比特币在决议公布前一度触及50,900美元，随后短暂回落至49,400美元附近，之后收复5万美元关口；自12月5日40,833美元的低点以来，比特币已反弹约24%。不过加密恐惧与贪婪指数 (Crypto Fear & Greed Index) 仍为5，处于“极度恐惧”区间，市场接下来关注周四公布的美国11月CPI (Consumer Price Index)。",
-            "en": "The Federal Reserve voted unanimously to raise its benchmark rate by 25 basis points to 4.00%–4.25%, its second hike of 2026, with officials' median projection pointing to two more hikes in 2027. Bitcoin touched $50,900 just before the announcement, dipped to about $49,400, then climbed back above $50,000, extending its rebound from the $40,833 low on December 5 to roughly 24%. The Crypto Fear & Greed Index remained at 5, deep in \"Extreme Fear,\" with Thursday's U.S. November CPI the next catalyst."
-          },
-          "sources": [
-            {
-              "name": "The Coin Graph",
-              "url": "https://thecoingraph.com/news/bitcoin-reclaims-50000-fed-rate-hike/"
-            },
-            {
-              "name": "Crypto Briefing",
-              "url": "https://www.tradingview.com/news/cryptobriefing:aa897314e094b:0-bitcoin-flirts-with-50-000-despite-quantum-concerns-and-looming-fed-hike/"
-            }
-          ]
-        },
-        {
-          "id": "20261210-bitcoin-01",
-          "category": "bitcoin",
-          "time": "2026-12-09T20:35:00Z",
-          "title": {
-            "zh": "美国现货比特币ETF两日净流入6.32亿美元，机构买盘回暖",
-            "en": "U.S. Spot Bitcoin ETFs Draw $632 Million in Two Days as Institutional Buying Returns"
-          },
-          "summary": {
-            "zh": "美国现货比特币ETF (Spot Bitcoin ETF) 周一和周二分别净流入2.14亿美元和4.181亿美元，合计约6.32亿美元，修复了12月3日至4日12.5亿美元净流出的一半左右。机构买盘叠加约3.2亿美元的空头回补，推动比特币周三一度突破5万美元。周三美联储决议后的ETF数据将检验这轮买盘是持续配置还是短线抄底。",
-            "en": "U.S. spot Bitcoin ETFs took in $214 million on Monday and $418.1 million on Tuesday, about $632 million across two sessions, repairing roughly half of the $1.25 billion that left on December 3 and 4. Institutional buying, plus roughly $320 million in short liquidations, helped push Bitcoin back above $50,000 on Wednesday. Wednesday's post-Fed ETF print will show whether the bid is sustained allocation or a short-term dip trade."
-          },
-          "sources": [
-            {
-              "name": "Crypto Bulletin",
-              "url": "https://cryptobulletin.info/bitcoin-price-today-dec-10/"
-            },
-            {
-              "name": "Pluang",
-              "url": "https://pluang.com/en/news-feed/bitcoin-kembali-ke-51000-winklevoss-bela-btc-di-tengah-arus-masuk-etf"
-            }
-          ]
-        },
-        {
-          "id": "20261210-bitcoin-02",
-          "category": "bitcoin",
-          "time": "2026-12-09T19:41:00Z",
-          "title": {
-            "zh": "CryptoQuant：比特币走势取决于抗量子升级进展，686万枚BTC公钥已暴露",
-            "en": "CryptoQuant: Bitcoin's Outlook Hinges on Quantum-Resistance Progress; 6.86M BTC Have Exposed Public Keys"
-          },
-          "summary": {
-            "zh": "CryptoQuant在12月9日的报告中表示，比特币的价格前景将很大程度上取决于开发者和用户向抗量子签名 (Quantum-Resistant Signatures) 迁移的进展，整个过程可能需要2027年全年甚至更久。约686万枚比特币（占流通量的34.1%）存放在公钥已公开的地址中，这是椭圆曲线签名若被攻破时理论上的最大风险敞口，但目前并不意味着这些资金处于风险之中。报告还指出，12月3日至7日约有18,800枚早期（中本聪时代）比特币转移至新地址，币安12月6日将340,526枚比特币转入新的冷钱包，使其暴露公钥的储备占比从91.5%降至49.7%。",
-            "en": "CryptoQuant said in a December 9 report that Bitcoin's price outlook will largely depend on how quickly developers and users migrate to quantum-resistant signatures, a process that could take all of 2027 or longer. Around 6.86 million BTC, or 34.1% of circulating supply, sits in addresses with public keys already visible onchain — the theoretical maximum exposure if elliptic-curve signatures were broken, though the coins are not currently at risk. The report also noted about 18,800 Satoshi-era coins moved to newer addresses between December 3 and 7, and Binance moved 340,526 BTC to new cold wallets on December 6, cutting the share of its reserves with exposed public keys from 91.5% to 49.7%."
-          },
-          "sources": [
-            {
-              "name": "The Block",
-              "url": "https://www.theblock.co/news/markets/2026-12-09-cryptoquant-bitcoin-price-outlook-depends-progress-toward-quantum-resistance-452685"
-            },
-            {
-              "name": "Coin Edition",
-              "url": "https://coinedition.com/bitcoin-recovery-depends-on-quantum-resistance-says-cryptoquant/"
-            }
-          ]
-        },
-        {
-          "id": "20261210-solana-01",
-          "category": "solana",
-          "time": "2026-12-09T18:33:00Z",
-          "title": {
-            "zh": "Solana联合万事达卡、Stripe与Coinbase成立抗量子工作组，目标2027年3月上主网",
-            "en": "Solana Taps Mastercard, Stripe and Coinbase for Post-Quantum Working Group, Targets March 2027 Mainnet"
-          },
-          "summary": {
-            "zh": "Solana基金会宣布成立抗量子工作组 (Post-Quantum Working Group)，成员包括万事达卡 (Mastercard)、Stripe、Coinbase、Circle、Tether、Kraken、Paxos以及托管机构Anchorage Digital、BitGo与Fireblocks等，共同协调钱包、应用与基础设施的抗量子升级。Solana计划在2027年3月31日前在主网推出抗量子资产保护，并在当年年底前升级共识系统。SOL周三反弹约4%至62美元附近，但美国现货SOL ETF周二仍净流出1,220万美元。",
-            "en": "The Solana Foundation announced a post-quantum working group with Mastercard, Stripe, Coinbase, Circle, Tether, Kraken, Paxos and custodians including Anchorage Digital, BitGo and Fireblocks, to coordinate quantum-resistant upgrades across wallets, apps and infrastructure. Solana aims to bring quantum-resistant asset protection to mainnet by March 31, 2027, followed by upgrades to its consensus system by year-end. SOL rebounded about 4% to around $62 on Wednesday, though U.S. spot SOL ETFs still lost $12.2 million on Tuesday."
-          },
-          "sources": [
-            {
-              "name": "CoinDesk",
-              "url": "https://www.coindesk.com/business/2026/12/09/solana-aims-to-get-ahead-of-quantum-threats-with-mastercard-stripe-coinbase-on-board"
-            },
-            {
-              "name": "The Coin Republic",
-              "url": "https://www.thecoinrepublic.com/2026/12/09/solana-sets-2027-mainnet-targets-for-post-quantum-security/"
-            }
-          ]
-        },
-        {
-          "id": "20261210-ethereum-01",
-          "category": "ethereum",
-          "time": "2026-12-09T16:08:00Z",
-          "title": {
-            "zh": "以太坊自12月低点反弹约16%，在1,500美元阻力位前受阻",
-            "en": "Ethereum Rebounds About 16% From December Low, Faces $1,500 Resistance"
-          },
-          "summary": {
-            "zh": "以太坊自12月5日1,266.47美元的低点反弹约16.3%，12月9日交易于1,509.50美元附近，24小时上涨5.8%，但仍低于8月创下的4,946.50美元历史高点约70%。分析师Ali Martinez指出，以太坊周线TD Sequential指标自2025年6月以来首次发出买入信号，并认为可能反弹至2,800美元附近；不过现货以太坊ETF (Spot Ether ETF) 周二仍净流出1,040万美元，机构需求依然疲软。以太坊基金会已将抗量子与抗AI安全列为全组织优先事项，目标是在2027年第一季度部署Hegotá升级。",
-            "en": "Ethereum has climbed about 16.3% from its December 5 low of $1,266.47, trading near $1,509.50 on December 9, up 5.8% in 24 hours, but still about 70% below its August all-time high of $4,946.50. Analyst Ali Martinez flagged the first weekly TD Sequential buy signal since June 2025 and pointed to a possible recovery toward $2,800, though U.S. spot Ether ETFs still lost $10.40 million on Tuesday as institutional demand stayed weak. The Ethereum Foundation has made post-quantum and post-AI security an organization-wide priority, targeting the Hegotá upgrade for the first quarter of 2027."
-          },
-          "sources": [
-            {
-              "name": "COINTURK",
-              "url": "https://en.coin-turk.com/?p=262040"
-            },
-            {
-              "name": "crypto.news",
-              "url": "https://crypto.news/ethereum-price-2800-recovery-weekly-buy-signal/"
-            }
-          ]
-        },
-        {
-          "id": "20261210-tech-01",
-          "category": "tech",
-          "time": "2026-12-09T10:47:00Z",
-          "title": {
-            "zh": "谷歌量子AI论文称联网量子计算机可在21秒内破解比特币私钥，业界称仍属理论",
-            "en": "Google Quantum AI Paper Models 21-Second Bitcoin Key Recovery by Networked Quantum Fleet; Industry Calls It Theoretical"
-          },
-          "summary": {
-            "zh": "谷歌量子AI (Google Quantum AI) 与瑞典皇家理工学院的研究人员12月8日在arXiv发表的预印本论文估计，13台通过量子网络连接的量子计算机，或37台通过传统网络协同的量子计算机，可在约21秒内恢复椭圆曲线私钥，将比特币“消费时攻击”(On-Spend Attack) 的成功率从61%提升至约96%，并可能将此类攻击扩展至以太坊。比特币安全联盟 (Bitcoin Security Consortium) 回应称，该论文纯属理论研究，不涉及新的机器或实验，所需机群目前并不存在，多数专家预计此类机器在2030年代之前不会出现。Coinbase首席安全官也表示，目前不存在有能力的量子计算机。",
-            "en": "A preprint posted December 8 by Google Quantum AI researchers and Sweden's KTH Royal Institute of Technology estimates that 13 quantum computers linked by a quantum network, or 37 machines working over classical networks, could recover an elliptic-curve private key in about 21 seconds, lifting the success rate of \"on-spend\" attacks on Bitcoin from about 61% to about 96% and extending the threat to Ethereum. The Bitcoin Security Consortium responded that the paper is theoretical, involves no new machine or experiment, and describes a fleet that does not exist today, with most experts not expecting one before the 2030s. Coinbase's chief security officer added that no capable quantum computers exist today."
-          },
-          "sources": [
-            {
-              "name": "Crypto Briefing",
-              "url": "https://cryptobriefing.com/google-quantum-ai-bitcoin-key-recovery-21-seconds/"
-            },
-            {
-              "name": "PYMNTS",
-              "url": "https://www.pymnts.com/blockchain/bitcoin/2026/google-quantum-paper-eases-bitcoin-threat-fears/"
-            }
-          ]
-        },
-        {
-          "id": "20261210-regulation-01",
-          "category": "regulation",
-          "time": "2026-12-09T09:00:00Z",
-          "title": {
-            "zh": "CFTC主席Selig拟为加密开发者提供保护，推进两项零售交易规则",
-            "en": "CFTC Chair Selig Plans Developer Protections, Advances Two Retail Crypto Rules"
-          },
-          "summary": {
-            "zh": "美国商品期货交易委员会 (CFTC) 主席Michael Selig在区块链协会政策峰会上表示，CFTC将建立框架，保护仅提供开发服务的加密软件开发者免于被强制注册为中介机构，以弥补在参议院受阻的《CLARITY法案》未能提供的保护。CFTC还计划完成两项拟议规则——《加密资产交易监管规则》(Regulation Crypto Asset Transactions) 与《加密资产市场监管规则》(Regulation Crypto Asset Markets)，并最终确定针对钱包服务商Phantom的不采取行动函 (No-Action Letter)。不过Selig目前是CFTC唯一的在任委员，两项规则的正式表决需等参议院确认Matthew Rowland与Nathan Anonick两位提名人，预计在2026年年底前完成。",
-            "en": "CFTC Chair Michael Selig told the Blockchain Association Policy Summit that the agency will build a framework to protect crypto software developers who only provide development services from being forced to register as intermediaries, delivering protections the stalled CLARITY Act failed to codify. The CFTC also plans to finalize two proposed rules — Regulation Crypto Asset Transactions and Regulation Crypto Asset Markets — and a no-action letter for wallet provider Phantom on broker registration. Selig is currently the CFTC's sole sitting commissioner, so formal votes on both rules await Senate confirmation of nominees Matthew Rowland and Nathan Anonick, expected by year-end 2026."
-          },
-          "sources": [
-            {
-              "name": "Blockonomi",
-              "url": "https://blockonomi.com/cftc-moves-to-shield-crypto-developers-as-clarity-act-stalls-in-senate/"
-            },
-            {
-              "name": "TokenTopNews",
-              "url": "https://tokentopnews.com/article/regulation-asia-session-roundup-2026-12-09/"
-            }
-          ]
-        },
-        {
-          "id": "20261210-solana-02",
-          "category": "solana",
-          "time": "2026-12-08T08:12:00Z",
-          "title": {
-            "zh": "最大上市SOL财库Forward Industries向FalconX转入63.6万枚SOL，公司否认抛售",
-            "en": "Largest Listed SOL Treasury Forward Industries Moves 636,000 SOL to FalconX, Denies Selling"
-          },
-          "summary": {
-            "zh": "链上数据显示，最大上市Solana财库公司Forward Industries于12月7日向交易商FalconX的充值地址转入63.6万枚SOL，按当时价格约合3,865万美元，相当于其11月9日公布的872.7万枚SOL财库的约7.3%。公司随后表示，相关存款源于其流动性质押代币fwdSOL的赎回，属于持续的财库管理，并非出售所持SOL，但声明未点名FalconX，也未说明具体金额与后续去向。公司定于12月17日召开财报电话会，届时将更新其SOL财库策略。",
-            "en": "On-chain data showed Forward Industries, the largest listed Solana treasury company, moved 636,000 SOL — worth about $38.65 million at the time — to a FalconX deposit address on December 7, equal to roughly 7.3% of the 8.73 million SOL treasury it reported on November 9. The company said the deposits stemmed from redemptions of its fwdSOL liquid staking token and were part of ongoing treasury management, not a sale, though its statement did not name FalconX or specify amounts. Forward is scheduled to update investors on its SOL treasury strategy at its earnings call on December 17."
-          },
-          "sources": [
-            {
-              "name": "Bitcoinist",
-              "url": "https://bitcoinist.com/solana-treasury-forward-industries-falconx-transfer/"
-            },
-            {
-              "name": "DaveFinances",
-              "url": "https://davefinances.com/forward-industries-says-38-65m-sol-transfer-was-not-a-sale/"
-            }
-          ]
-        }
-      ]
     }
   ],
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
 }
