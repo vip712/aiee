@@ -1,6 +1,310 @@
 {
   "days": [
     {
+      "date": "2026-12-25",
+      "items": [
+        {
+          "category": "market",
+          "id": "20261225-coindesk-btc-christmas-push",
+          "sources": [
+            {
+              "name": "CoinDesk",
+              "url": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000"
+            },
+            {
+              "name": "TheStreet",
+              "url": "https://www.thestreet.com/crypto/markets/before-the-bell-crypto-turns-green-just-in-time-for-christmas"
+            }
+          ],
+          "summary": {
+            "en": "Bitcoin rose about 2.7% over 24 hours to roughly $48,500 in thin pre-Christmas trading, up about 10% on the week but still down about 18% in December. Ether, Solana and XRP rose by similar amounts as U.S. equities closed early for Christmas.",
+            "zh": "比特币（Bitcoin）在圣诞前交易清淡时反弹，24小时涨约2.7%至约48,500美元，一周涨约10%，但12月仍跌约18%。以太坊（Ethereum）、Solana与XRP同步上涨，美股则提前收市并在圣诞日休市。"
+          },
+          "time": "2026-12-24T20:17:50Z",
+          "title": {
+            "en": "Bitcoin rebounds to about $48,500 before Christmas, still short of $50,000",
+            "zh": "比特币圣诞前反弹至约4.85万美元，仍未收复5万美元"
+          }
+        },
+        {
+          "category": "tech",
+          "id": "20261225-walletconnect-breach",
+          "sources": [
+            {
+              "name": "Finwire",
+              "url": "https://finwire.io/news/crypto-news/walletconnect-breach-exposes-pay-user-and-dashboard-data"
+            },
+            {
+              "name": "OnchainBeat",
+              "url": "https://onchainbeat.com/news/2026/12/walletconnect-data-breach-exposes-some-pay-users-details/"
+            }
+          ],
+          "summary": {
+            "en": "WalletConnect said an unauthorized party accessed internal systems on December 21 and 22, exposing personal details of some WalletConnect Pay users plus contact details and project IDs from two developer dashboards. The company said it found no evidence that wallet connections or transactions were compromised and warned users about impersonation phishing.",
+            "zh": "WalletConnect称，未授权方在12月21日至22日进入其内部系统，访问了部分WalletConnect Pay用户的个人信息，以及两个开发者仪表盘（Dashboard）的联系方式和项目编号。公司称没有证据显示钱包连接或交易被攻破，并警告用户警惕冒充官方的钓鱼（Phishing）信息。"
+          },
+          "time": "2026-12-24T19:06:00Z",
+          "title": {
+            "en": "WalletConnect discloses breach exposing some Pay users' personal details",
+            "zh": "WalletConnect披露数据泄露，部分Pay用户个人信息被访问"
+          }
+        },
+        {
+          "category": "ethereum",
+          "id": "20261225-scroll-binance-cutoff",
+          "sources": [
+            {
+              "name": "CryptoNews",
+              "url": "https://cryptonews.mobile/news/binance-ends-scroll-transfers-scr-ethereum"
+            },
+            {
+              "name": "MyBTC.World",
+              "url": "https://mybtc.world/blog/?post=binance-to-end-scroll-transfers-as-network-sets-january-6-ai-upgrade"
+            }
+          ],
+          "summary": {
+            "en": "Scroll's DAO approved turning the Ethereum layer-2 network into a permissioned, privacy-focused AI network with about 8.18 million SCR in favor and none against, with the upgrade planned for January 6, 2027. Binance will stop Scroll-network deposits and withdrawals of SCR, USDT and ETH at 02:00 UTC on December 30 and migrate SCR balances 1:1 to Ethereum.",
+            "zh": "Scroll DAO以约818万SCR赞成、0票反对，批准把这一以太坊二层网络（Layer 2）转为许可制的私密人工智能（AI）网络，升级计划在2027年1月6日。币安将在12月30日02:00 UTC停止Scroll网络上的SCR、USDT与ETH充提，并把SCR余额1:1迁移至以太坊。"
+          },
+          "time": "2026-12-24T19:03:00Z",
+          "title": {
+            "en": "Scroll DAO approves private AI network as Binance sets December 30 transfer cutoff",
+            "zh": "Scroll DAO批准转私密AI网络，币安12月30日停Scroll网络转账"
+          }
+        },
+        {
+          "category": "ethereum",
+          "id": "20261225-eth-supply-record",
+          "sources": [
+            {
+              "name": "CryptoSlate",
+              "url": "https://cryptoslate.com/ethereum-added-nearly-1-million-eth-how-much-did-that-dilute-holders/"
+            },
+            {
+              "name": "ETH Navigator",
+              "url": "https://ethnavigator.com/2026/12/24/ether-supply-hits-122-33-million-as-fee-burns-offset-just-1-08-of-weekly-issuance/"
+            }
+          ],
+          "summary": {
+            "en": "Ethereum's supply reached a record about 122.33 million ETH, up nearly 1 million since the start of 2026. Over the past week about 20,967 ETH was issued in validator rewards while only about 226 ETH was burned through transaction fees, offsetting roughly 1.08% of new issuance.",
+            "zh": "以太坊（Ethereum）供应量升至创纪录的约1.2233亿枚ETH，2026年以来增加近100万枚。过去一周验证者（Validator）奖励发行约20,967枚ETH，而交易费销毁（Fee Burn）仅约226枚，销毁只抵消约1.08%的新增发行。"
+          },
+          "time": "2026-12-24T18:00:31Z",
+          "title": {
+            "en": "Ether supply hits record 122.33 million as burns offset about 1% of issuance",
+            "zh": "以太坊供应量创新高至1.2233亿枚，销毁仅抵消约1%新增发行"
+          }
+        },
+        {
+          "category": "bitcoin",
+          "id": "20261225-btc-etf-inflow",
+          "sources": [
+            {
+              "name": "FinanceFeeds",
+              "url": "https://financefeeds.com/bitcoin-price-today-near-49000-on-christmas-eve-with-19-8-million-back-into-etfs/"
+            },
+            {
+              "name": "Centvora",
+              "url": "https://www.centvora.com/2026/12/bitcoin-48000-christmas-etf-inflows-options-expiry.html"
+            }
+          ],
+          "summary": {
+            "en": "U.S. spot Bitcoin ETFs recorded a net inflow of $19.8 million on December 23, ending two sessions of outflows and marking the first inflow since December 18. BlackRock's IBIT took in $58.7 million against $39.2 million leaving Grayscale's GBTC, though the week remained about $274.1 million negative.",
+            "zh": "美国现货比特币ETF（Spot Bitcoin ETF）在12月23日净流入1,980万美元，结束连续两个交易日的净流出，也是12月18日以来首次净流入。贝莱德IBIT流入5,870万美元，抵消了灰度GBTC流出的3,920万美元，但本周累计仍净流出约2.741亿美元。"
+          },
+          "time": "2026-12-24T16:53:39Z",
+          "title": {
+            "en": "U.S. spot Bitcoin ETFs take in $19.8 million, first inflow since December 18",
+            "zh": "美国现货比特币ETF净流入1980万美元，为12月18日以来首次"
+          }
+        },
+        {
+          "category": "market",
+          "id": "20261225-crypto-liquidations",
+          "sources": [
+            {
+              "name": "Bitcoinist",
+              "url": "https://bitcoinist.com/crypto-liquidations-anthropic-short/"
+            },
+            {
+              "name": "Block Beacon Chain",
+              "url": "https://blockbeaconchain.com/2026/12/24/shorts-account-for-260-million-of-301-million-in-crypto-liquidations/"
+            }
+          ],
+          "summary": {
+            "en": "CoinGlass data showed about $319.79 million in crypto derivatives liquidations in the 24 hours to 16:30 UTC on December 24, with shorts accounting for about $271.61 million, or 84.9%. Bitcoin and Ether shorts together made up about $177 million, and the largest single order was a roughly $26.4 million ANTUSDT short on Binance.",
+            "zh": "CoinGlass数据显示，截至12月24日16:30 UTC的24小时内，加密衍生品（Derivatives）爆仓约3.198亿美元，其中空头（Short）约2.716亿美元，占84.9%。比特币与以太坊空头合计约1.77亿美元，最大单笔是币安ANTUSDT约2,640万美元的空头爆仓。"
+          },
+          "time": "2026-12-24T16:45:10Z",
+          "title": {
+            "en": "Crypto liquidations reach about $320 million in 24 hours, 85% from shorts",
+            "zh": "加密爆仓24小时约3.2亿美元，空头占约85%"
+          }
+        },
+        {
+          "category": "tech",
+          "id": "20261225-butter-exploit",
+          "sources": [
+            {
+              "name": "OnchainBeat",
+              "url": "https://onchainbeat.com/news/2026/12/butter-network-exploit-drains-at-least-2-8m-from-wallets/"
+            },
+            {
+              "name": "The Crypto Guardian",
+              "url": "https://thecryptoguardian.com/crypto-incidents/butter-network-2026-12-24/"
+            }
+          ],
+          "summary": {
+            "en": "An attacker exploited a flaw in Butter Network's legacy Router V3 contract to drain tokens from wallets that had previously approved it, with loss estimates ranging from about $2.8 million to over $4 million across Ethereum, BNB Chain, Base, Arbitrum, Polygon, Tron and other networks. Butter shut off swaps through the old router and urged users to revoke approvals on every chain.",
+            "zh": "攻击者利用Butter Network旧版路由器（Router V3）合约的漏洞，从此前授权过的钱包中转走代币，损失估计约280万至400多万美元，涉及以太坊、BNB Chain、Base、Arbitrum、Polygon与Tron等网络。Butter已关闭旧路由的兑换功能并敦促用户在所有链上撤销授权（Approval）。"
+          },
+          "time": "2026-12-24T10:26:35Z",
+          "title": {
+            "en": "Butter Network legacy router exploited, losses estimated at $2.8 million to over $4 million",
+            "zh": "Butter Network旧路由被利用，损失估计约280万至400多万美元"
+          }
+        },
+        {
+          "category": "solana",
+          "id": "20261225-stake-solana-real-estate",
+          "sources": [
+            {
+              "name": "Solana Compass",
+              "url": "https://solanacompass.com/news/dubais-stake-opens-tokenized-us-healthcare-real-estate-on-solana-from-500"
+            },
+            {
+              "name": "Exchange.news",
+              "url": "https://exchange.news/news/solana-getstake-us-healthcare-real-estate-live-500-minimum/"
+            }
+          ],
+          "summary": {
+            "en": "Dubai property platform Stake launched its first tokenized product on Solana, giving holders a share of payouts from a fund owning four U.S. healthcare properties, with a $500 minimum. The token is a contractual claim on fund distributions rather than ownership of the buildings or fund units, U.S. persons cannot buy, and tokens cannot be sold in the app at launch.",
+            "zh": "迪拜房产平台Stake在Solana上线首个代币化（Tokenized）产品，标的为四处美国医疗地产组成的基金收益份额，最低投资500美元。代币代表的是基金分派收益的合同权益而非房产或基金份额本身，美国人士不可购买，初期也不能在应用内出售。"
+          },
+          "time": "2026-12-24T10:05:17Z",
+          "title": {
+            "en": "Stake launches tokenized U.S. healthcare real estate on Solana from $500",
+            "zh": "Stake在Solana上线代币化美国医疗地产，500美元起投"
+          }
+        },
+        {
+          "category": "ethereum",
+          "id": "20261225-aave-dynamic-caps",
+          "sources": [
+            {
+              "name": "Unchained",
+              "url": "https://unchainedcrypto.com/aave-caps-borrowing-bursts-at-15-million-per-asset-after-binance-hackers-rapid-draw/"
+            },
+            {
+              "name": "OnchainBeat",
+              "url": "https://onchainbeat.com/news/2026/12/aave-borrow-caps-cut-by-702m-on-ethereum-as-limiter-starts/"
+            }
+          ],
+          "summary": {
+            "en": "Aave activated dynamic borrow caps on its Ethereum V3 core market, keeping available borrowing room near 10% of each asset's outstanding debt, capped at about $15 million, with raises at most once every 30 minutes. The mechanism follows October's incident in which hackers borrowed about $44.6 million in WETH in roughly three minutes, and is meant to give the Protocol Guardian time to respond.",
+            "zh": "Aave在以太坊V3核心市场（Ethereum Core）启用动态借款上限（Dynamic Borrow Caps），每种资产的可用借款空间被限制在现有债务的10%左右，最高约1,500万美元，上调间隔至少30分钟。该机制源于10月黑客在约三分钟内借走约4,460万美元WETH的事件，目的是为协议守护者（Protocol Guardian）争取反应时间。"
+          },
+          "time": "2026-12-24T10:00:00Z",
+          "title": {
+            "en": "Aave activates dynamic borrow caps on Ethereum core market, about $15 million burst limit per asset",
+            "zh": "Aave以太坊主市场启用动态借款上限，单资产突发借款约1500万美元封顶"
+          }
+        },
+        {
+          "category": "bitcoin",
+          "id": "20261225-sberbank-btc-eth",
+          "sources": [
+            {
+              "name": "Cointelegraph",
+              "url": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+            },
+            {
+              "name": "Anadolu Agency",
+              "url": "https://www.aa.com.tr/en/eurasia/russia-s-largest-bank-sber-launches-cryptocurrency-trading/4169754"
+            }
+          ],
+          "summary": {
+            "en": "Russia's largest bank, Sberbank, has launched ruble trading of Bitcoin and Ether inside its banking app, receiving more than 40,000 crypto wallet applications since its phased rollout began on December 1, with a 500-ruble minimum purchase. Non-qualified investors face a 300,000-ruble annual limit, and the bank plans to add USDT trading and external wallet transfers in early 2027.",
+            "zh": "俄罗斯最大银行联邦储蓄银行（Sberbank）已在银行应用内上线比特币（Bitcoin）与以太坊（Ether）的卢布交易，自12月1日逐步推出以来收到逾4万份加密钱包（Crypto Wallet）申请，最低购买额500卢布。非合格投资者每年限额30万卢布，银行计划在2027年初加入USDT交易与外部钱包转账。"
+          },
+          "time": "2026-12-24T09:00:00Z",
+          "title": {
+            "en": "Russia's Sberbank launches Bitcoin and Ether trading after 40,000 wallet applications",
+            "zh": "俄罗斯联邦储蓄银行上线比特币与以太坊交易，钱包申请超4万份"
+          }
+        },
+        {
+          "category": "regulation",
+          "id": "20261225-wlfi-uae-exit",
+          "sources": [
+            {
+              "name": "Business Standard",
+              "url": "https://www.business-standard.com/world-news/uae-investors-exit-trump-linked-crypto-stake-ahead-of-democrat-takeover-126122400255_1.html"
+            },
+            {
+              "name": "BusinessToday",
+              "url": "https://www.businesstoday.in/amp/crypto/story/uae-investor-exits-trump-linked-crypto-firm-hands-49-stake-to-us-charitable-trust-575563-2026-12-24"
+            }
+          ],
+          "summary": {
+            "en": "Investors linked to the UAE government have exited the Trump family's crypto firm World Liberty Financial, donating their 49% stake, initially bought for $500 million, to a charitable trust overseen by former Senator Tom Harkin. The move comes weeks before Democrats take control of Congress in January and prepare to investigate Trump's crypto ventures.",
+            "zh": "与阿联酋政府关联的投资者已退出特朗普家族的加密公司World Liberty Financial，把最初以5亿美元购入的49%股权捐给由前参议员汤姆·哈金（Tom Harkin）监督的慈善信托（Charitable Trust）。此举发生在民主党即将在1月掌控国会并准备调查特朗普加密业务之际。"
+          },
+          "time": "2026-12-24T05:38:40Z",
+          "title": {
+            "en": "UAE-linked investors exit Trump family's World Liberty, donating 49% stake to charitable trust",
+            "zh": "阿联酋关联投资者退出特朗普家族World Liberty，49%股权捐给慈善信托"
+          }
+        },
+        {
+          "category": "solana",
+          "id": "20261225-sol-strategies-sales",
+          "sources": [
+            {
+              "name": "CoinDesk",
+              "url": "https://www.coindesk.com/markets/2026/12/24/sol-strategies-has-sold-35-of-its-solana-tokens-since-september-to-keep-its-lenders-paid"
+            },
+            {
+              "name": "crypto.news",
+              "url": "https://crypto.news/sol-strategies-sells-solana-holdings-repay-debt/"
+            }
+          ],
+          "summary": {
+            "en": "Nasdaq-listed SOL Strategies has sold about 35% of its SOL holdings since the end of September, offloading 162,037 tokens in three December rounds for roughly $9.5 million to repay debt and acquisition costs, leaving about 302,000 SOL. Its annual loss widened to about $71 million, and about 208,000 SOL collateralize a $7.4 million Kamino loan with an estimated liquidation price near $44.",
+            "zh": "纳斯达克上市的SOL Strategies自9月底以来卖出约35%的SOL持仓，12月三轮共卖出162,037枚、筹得约950万美元，用于偿还债务与收购款项，剩余约302,000枚。其年度亏损扩大至约7,100万美元，另有约208,000枚SOL抵押于740万美元Kamino贷款，清算价（Liquidation Price）估计约44美元。"
+          },
+          "time": "2026-12-24T05:28:00Z",
+          "title": {
+            "en": "SOL Strategies has sold about 35% of its SOL since September to service debt, annual loss about $71 million",
+            "zh": "SOL Strategies自9月底卖出约35%持仓偿债，年亏约7100万美元"
+          }
+        },
+        {
+          "category": "regulation",
+          "id": "20261225-ukraine-crypto-law",
+          "sources": [
+            {
+              "name": "SUD.UA",
+              "url": "https://sud.ua/en/news/laws/381151-kryptovaliuta-v-ukraini-vykhodyt-iz-tini-zelenskyi-pidpysav-zakon-pro-lehalizatsiiu-ta-opodatkuvannia-kryptoaktyviv"
+            },
+            {
+              "name": "ETH Navigator",
+              "url": "https://ethnavigator.com/2026/12/23/ukraine-signs-crypto-law-setting-a-23-tax-on-net-gains-and-a-temporary-option-for-older-holdings/"
+            }
+          ],
+          "summary": {
+            "en": "Ukrainian President Zelenskyy signed virtual-assets Law No. 5085-IX, whose main provisions take effect on July 1, 2027, taxing individuals' annual net crypto profits at 18% income tax plus a 5% military levy, 23% in total. Assets acquired before then and sold by the end of 2028 may instead elect a transitional 10% levy on gross proceeds, and exchanges and custodians will require authorization.",
+            "zh": "乌克兰总统泽连斯基（Zelenskyy）签署第5085-IX号虚拟资产（Virtual Assets）法，主要条款2027年7月1日生效，个人年度加密净利将按18%所得税加5%军事税、合计23%征税。生效前购入的资产在2028年底前卖出可选择按售价全额缴10%的过渡税率（Transitional Rate），交易所与托管商则须取得授权。"
+          },
+          "time": "2026-12-23T10:10:00Z",
+          "title": {
+            "en": "Ukraine's president signs crypto law, 23% tax on net gains from July 2027",
+            "zh": "乌克兰总统签署加密法，2027年7月起净利征税23%"
+          }
+        }
+      ]
+    },
+    {
       "date": "2026-12-24",
       "items": [
         {
@@ -3591,288 +3895,7 @@
           ]
         }
       ]
-    },
-    {
-      "date": "2026-12-11",
-      "items": [
-        {
-          "category": "ethereum",
-          "id": "20261211-ethereum-pq-orbit",
-          "sources": [
-            {
-              "name": "The Block",
-              "url": "https://www.theblock.co/news/ecosystems/2026-12-10-ethereum-shelves-non-critical-upgrades-race-quantum-safe-consensus-buterin-says-454252"
-            },
-            {
-              "name": "Vibe Math Lab",
-              "url": "https://vibemathlab.com/news/ethereum-pqai-consensus-fast-track-pq-orbit-ai-2026-12"
-            }
-          ],
-          "summary": {
-            "en": "Ethereum core developers agreed to remove non-critical EIPs from the Hegotá fork to fast-track post-quantum-safe consensus. The Orbit design has larger validators attest every block while smaller stakers are randomly selected, limiting quantum-resistant signature size, with a first-quarter 2027 target.",
-            "zh": "以太坊 (Ethereum) 核心开发者同意从 Hegotá 升级中移除非关键提案 (EIPs)，以加速转向抗量子共识 (Post-Quantum Consensus)。新方案 Orbit 让大额验证者 (Validators) 每块投票、小额质押者随机抽选，以控制哈希签名 (Hash-based Signatures) 的数据体积，目标为 2027 年第一季度。"
-          },
-          "time": "2026-12-10T18:41:19Z",
-          "title": {
-            "en": "Ethereum Core Developers Clear Hegotá to Fast-Track Quantum-Safe Consensus",
-            "zh": "以太坊核心开发者为抗量子共识腾出 Hegotá 升级空间"
-          }
-        },
-        {
-          "category": "market",
-          "id": "20261211-market-btc-below-48k-cpi",
-          "sources": [
-            {
-              "name": "Decrypt",
-              "url": "https://decrypt.co/384952/bitcoin-price-below-48000-sticky-us-inflation"
-            },
-            {
-              "name": "CoinDesk",
-              "url": "https://www.coindesk.com/markets/2026/12/10/bitcoin-falls-back-to-usd49-000-ahead-of-u-s-cpi-inflation-report"
-            }
-          ],
-          "summary": {
-            "en": "US November CPI rose 3.7% year over year with core inflation at 2.9%, matching forecasts but staying above the Fed's target. Bitcoin fell about 6.2% to roughly $47,660 and total crypto market capitalization shed about $67 billion to $1.72 trillion.",
-            "zh": "美国 11 月消费者物价指数 (CPI) 同比上涨 3.7%、核心 CPI 上涨 2.9%，符合预期但仍高于美联储目标。比特币 (Bitcoin) 下跌约 6.2% 至约 47,660 美元，加密市场总市值 (Market Capitalization) 缩水约 670 亿美元至 1.72 万亿美元。"
-          },
-          "time": "2026-12-10T17:06:00Z",
-          "title": {
-            "en": "Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Markets",
-            "zh": "美国通胀黏性未退，比特币跌破 4.8 万美元"
-          }
-        },
-        {
-          "category": "regulation",
-          "id": "20261211-regulation-fdic-genius",
-          "sources": [
-            {
-              "name": "FDIC",
-              "url": "https://www.fdic.gov/news/press-releases/2026/fdic-board-approves-final-rule-implementing-genius-act"
-            },
-            {
-              "name": "CoinDesk",
-              "url": "https://www.coindesk.com/policy/2026/12/10/u-s-fdic-s-approval-of-genius-act-rule-means-most-regulators-are-set-for-stablecoins"
-            }
-          ],
-          "summary": {
-            "en": "The FDIC approved its final GENIUS Act rule, letting supervised institutions issue payment stablecoins through subsidiaries under reserve, redemption and capital standards. Reserve deposits will not be insured to holders on a pass-through basis, and the rule takes effect January 18, 2027.",
-            "zh": "美国联邦存款保险公司 (FDIC) 通过实施 GENIUS 法案的最终规则，允许其监管机构通过子公司发行支付稳定币 (Payment Stablecoins)，并设定储备、赎回与资本标准。规则明确储备存款不向持币人提供穿透式存款保险 (Pass-Through Insurance)，2027 年 1 月 18 日生效。"
-          },
-          "time": "2026-12-10T16:25:10Z",
-          "title": {
-            "en": "FDIC Approves Final GENIUS Act Rule; Stablecoin Reserves Get No Pass-Through Insurance",
-            "zh": "FDIC 通过 GENIUS 法案最终规则，稳定币储备无穿透保险"
-          }
-        },
-        {
-          "category": "tech",
-          "id": "20261211-tech-nyse-clear-street",
-          "sources": [
-            {
-              "name": "CoinDesk",
-              "url": "https://www.coindesk.com/tokenization/2026/12/10/nyse-picks-clear-street-to-handle-tokenized-stock-trades-in-race-with-nasdaq"
-            },
-            {
-              "name": "The Block",
-              "url": "https://www.theblock.co/news/markets/2026-12-10-nyse-taps-clear-street-as-clearing-broker-on-upcoming-tokenized-stock-platform-avalanche-453180"
-            }
-          ],
-          "summary": {
-            "en": "The NYSE selected Clear Street as clearing broker for its tokenized equity ATS, covering clearing, settlement and custody. Pending regulatory approval, the venue plans to use an Avalanche-based settlement ledger for atomic settlement of tokenized shares against stablecoins.",
-            "zh": "纽约证券交易所 (NYSE) 选定 Clear Street 担任其代币化股票另类交易系统 (ATS) 的清算经纪商，负责清算、结算与托管。该平台仍待监管批准，计划用 Avalanche 结算账本 (Settlement Ledger) 实现代币化股票与稳定币的原子结算 (Atomic Settlement)。"
-          },
-          "time": "2026-12-10T14:00:00Z",
-          "title": {
-            "en": "NYSE Picks Clear Street to Clear Tokenized Stock Trades on Avalanche",
-            "zh": "纽交所选定 Clear Street 为代币化股票平台清算商"
-          }
-        },
-        {
-          "category": "bitcoin",
-          "id": "20261211-bitcoin-dormant-568",
-          "sources": [
-            {
-              "name": "CoinDesk",
-              "url": "https://www.coindesk.com/markets/2026/12/10/dormant-bitcoin-address-moves-usd28-million-after-15-years"
-            },
-            {
-              "name": "Decrypt",
-              "url": "https://decrypt.co/384935/og-bitcoin-miner-wakes-after-15-years-to-move-27m-in-btc"
-            }
-          ],
-          "summary": {
-            "en": "A wallet tied to an early mining pool moved about 568 BTC, worth roughly $27 million to $28 million, after more than 15 years dormant, with no funds sent to an exchange. Analysts read the transfer as a custody and address-format upgrade against quantum-computing risk rather than a prelude to selling.",
-            "zh": "一个与早期矿池相关的钱包在沉睡逾 15 年后转移约 568 枚比特币 (BTC)，价值约 2,700 万至 2,800 万美元，资金未流入交易所。分析机构称此举更像为应对量子计算 (Quantum Computing) 风险而升级托管与地址格式，而非准备出售。"
-          },
-          "time": "2026-12-10T11:48:00Z",
-          "title": {
-            "en": "Dormant Early-Miner Wallet Moves 568 BTC After 15 Years",
-            "zh": "沉睡 15 年的早期矿工钱包转移 568 枚比特币"
-          }
-        },
-        {
-          "category": "solana",
-          "id": "20261211-solana-forward-loans",
-          "sources": [
-            {
-              "name": "Cryptopolitan",
-              "url": "https://www.cryptopolitan.com/forward-industries-borrows-to-refinance-debt/"
-            },
-            {
-              "name": "RootData",
-              "url": "https://www.rootdata.com/news/863227"
-            }
-          ],
-          "summary": {
-            "en": "Forward Industries, the largest listed Solana treasury firm, disclosed about $141.4 million in zero-interest loans from Galaxy Digital and FalconX secured by roughly 2.89 million SOL. The collar-structured loans carry no margin-call exposure, and $133.1 million repaid existing debt.",
-            "zh": "Solana 最大上市财库公司 Forward Industries 披露以约 288.7 万枚 SOL 为抵押，从 Galaxy Digital 与 FalconX 借入合计约 1.414 亿美元零息贷款 (Zero-Interest Loans)。贷款采用领口结构 (Collar) 且不触发追加保证金，其中 1.331 亿美元用于偿还既有债务。"
-          },
-          "time": "2026-12-10T11:30:00Z",
-          "title": {
-            "en": "Forward Industries Borrows $141.4M Against 2.89M SOL in Zero-Interest Loans",
-            "zh": "Forward Industries 以 289 万枚 SOL 抵押借入 1.414 亿美元零息贷款"
-          }
-        },
-        {
-          "category": "tech",
-          "id": "20261211-tech-83-firms-quantum",
-          "sources": [
-            {
-              "name": "CoinDesk",
-              "url": "https://www.coindesk.com/business/2026/12/10/coinbase-paypal-among-crypto-firms-pledging-to-publish-quantum-security-roadmaps"
-            },
-            {
-              "name": "Unchained",
-              "url": "https://unchainedcrypto.com/crypto-industry-letter-commits-83-groups-including-paypal-to-publish-post-quantum-plans/"
-            }
-          ],
-          "summary": {
-            "en": "The Blockchain Association and 83 organizations signed a joint letter pledging open research, building on NIST post-quantum cryptography standards, and public post-quantum roadmaps. The letter sets no deadline for the roadmaps and names no specific signature scheme.",
-            "zh": "区块链协会 (Blockchain Association) 与 83 家机构签署联合信，承诺支持开放研究、采用美国国家标准与技术研究院 (NIST) 的后量子密码标准，并公开各自的抗量子路线图 (Post-Quantum Roadmaps)。信件未设定路线图期限，也未指定具体签名方案。"
-          },
-          "time": "2026-12-10T10:56:00Z",
-          "title": {
-            "en": "Coinbase, PayPal and 81 Other Firms Pledge Post-Quantum Security Roadmaps",
-            "zh": "Coinbase、PayPal 等 83 家机构承诺发布抗量子安全路线图"
-          }
-        },
-        {
-          "category": "bitcoin",
-          "id": "20261211-bitcoin-upbit-cold-wallets",
-          "sources": [
-            {
-              "name": "The Block",
-              "url": "https://www.theblock.co/news/business/2026-12-10-upbit-moves-bitcoin-holdings-to-new-wallets-453197"
-            },
-            {
-              "name": "crypto.news",
-              "url": "https://crypto.news/upbit-bitcoin-cold-wallet-migration-quantum-security/"
-            }
-          ],
-          "summary": {
-            "en": "South Korean exchange Upbit completed an internal transfer of its bitcoin to new cold-wallet addresses, calling it a preemptive measure against changes in the cryptographic environment, with user balances and services unaffected. Upbit said over 99% of user assets by value sit in offline cold wallets and warned against fake quantum-upgrade scams.",
-            "zh": "韩国交易所 Upbit 完成比特币 (BTC) 向新冷钱包地址 (Cold Wallets) 的内部转移，称这是针对密码技术环境变化的预防措施，用户余额与服务不受影响。Upbit 表示其用户数字资产逾 99% 以价值计存放在与互联网隔离的冷钱包中，并警告提防冒充的“量子升级”诈骗。"
-          },
-          "time": "2026-12-10T10:51:39Z",
-          "title": {
-            "en": "Upbit Moves Bitcoin to New Cold Wallets Over Cryptographic Risks",
-            "zh": "Upbit 将比特币迁往新冷钱包，应对密码学风险"
-          }
-        },
-        {
-          "category": "regulation",
-          "id": "20261211-regulation-hong-kong-tax",
-          "sources": [
-            {
-              "name": "The Block",
-              "url": "https://www.theblock.co/news/regulation/2026-12-10-hong-kong-crypto-tax-break-bill-453183"
-            },
-            {
-              "name": "AInvest",
-              "url": "https://www.ainvest.com/news/hong-kongs-crypto-tax-break-pays-fund-managers-not-coin-holders-2612/"
-            }
-          ],
-          "summary": {
-            "en": "Hong Kong's Legislative Council passed a bill extending tax exemptions for eligible private funds and family offices to profits from qualifying crypto investments, retroactive to the tax year beginning April 1, 2025. The relief carries substance requirements, with at least HK$240 million under management for the family-office route.",
-            "zh": "香港立法会通过法案，将合资格私募基金 (Private Funds) 与家族办公室 (Family Offices) 的加密投资利润纳入现有税务豁免，追溯至 2025 年 4 月 1 日开始的税年。豁免附带实质经营要求，家族办公室路径需至少 2.4 亿港元资产管理规模。"
-          },
-          "time": "2026-12-10T09:37:13Z",
-          "title": {
-            "en": "Hong Kong Passes Crypto Tax Break for Private Funds and Family Offices",
-            "zh": "香港通过法案，私募基金与家族办公室加密利润纳入免税"
-          }
-        },
-        {
-          "category": "ethereum",
-          "id": "20261211-ethereum-etf-inflow",
-          "sources": [
-            {
-              "name": "MaxBit",
-              "url": "https://maxbit.cc/news/spot-ether-etfs-6-million-inflow-ends-outflow-streak"
-            },
-            {
-              "name": "COINOTAG",
-              "url": "https://en.coinotag.com/blackrock-etha-ethereum-etf-6-1m-inflow-ends-16-day-outflow-streak"
-            }
-          ],
-          "summary": {
-            "en": "US spot ether ETFs took in a net $6.1 million on December 9, their first inflow since November 4, ending 16 straight sessions of outflows. BlackRock's ETHA added $33.7 million, outweighing roughly $13.8 million of outflows each from ETHB and Fidelity's FETH.",
-            "zh": "美国现货以太币 ETF (Spot Ether ETFs) 12 月 9 日净流入 610 万美元，为 11 月 4 日以来首次净流入，结束连续 16 个交易日的资金流出。贝莱德 ETHA 净流入 3,370 万美元，抵消了 ETHB 与富达 FETH 各约 1,380 万美元的流出。"
-          },
-          "time": "2026-12-10T07:10:02Z",
-          "title": {
-            "en": "US Spot Ether ETFs Take In $6.1M, Ending 16-Session Outflow Run",
-            "zh": "美国现货以太币 ETF 净流入 610 万美元，结束 16 个交易日流出"
-          }
-        },
-        {
-          "category": "regulation",
-          "id": "20261211-regulation-digital-euro",
-          "sources": [
-            {
-              "name": "CoinDesk",
-              "url": "https://www.coindesk.com/policy/2026/12/10/eu-announces-digital-euro-deal-laying-groundwork-for-future-offline-payments"
-            },
-            {
-              "name": "PYMNTS",
-              "url": "https://www.pymnts.com/cbdc/2026/eu-lawmakers-back-digital-euro-and-mandate-cash-acceptance/"
-            }
-          ],
-          "summary": {
-            "en": "The European Council and Parliament reached a political agreement on a digital euro CBDC supporting online and offline payments, with a public pilot expected in 2027. The package also safeguards cash by requiring shops to accept euro notes and coins in principle, pending formal endorsement of the legal texts.",
-            "zh": "欧盟理事会与欧洲议会就数字欧元 (Digital Euro) 达成政治协议，该央行数字货币 (CBDC) 将支持线上与离线支付，公众试点预计 2027 年进行。协议同时保障现金地位，要求商家原则上接受欧元纸币与硬币，法律文本仍需正式批准。"
-          },
-          "time": "2026-12-10T06:15:00Z",
-          "title": {
-            "en": "EU Reaches Digital Euro Deal, Paving Way for 2027 Pilot",
-            "zh": "欧盟就数字欧元达成政治协议，2027 年试点"
-          }
-        },
-        {
-          "category": "solana",
-          "id": "20261211-solana-rent-cut",
-          "sources": [
-            {
-              "name": "crypto.news",
-              "url": "https://crypto.news/solana-cuts-account-storage-costs-by-63-as-third-rent-reduction-goes-live/"
-            },
-            {
-              "name": "Solana Compass",
-              "url": "https://solanacompass.com/news/solana-rent-reduction-step-3-is-live-on-mainnet-nearly-halving-new-account-deposits"
-            }
-          ],
-          "summary": {
-            "en": "Solana activated SIMD-0437 step three, cutting account rent from 5,080 to 2,575 lamports per byte, 63% below the original rate. A standard token account now needs a refundable deposit of about 0.00075 SOL, with two further steps targeting a 90% total reduction.",
-            "zh": "Solana 激活 SIMD-0437 第三阶段，账户租金 (Rent) 从每字节 5,080 lamports 降至 2,575 lamports，较初始费率低 63%。标准代币账户 (Token Account) 所需可退还存款降至约 0.00075 SOL，后续两阶段最终目标为累计下调 90%。"
-          },
-          "time": "2026-12-09T19:48:00Z",
-          "title": {
-            "en": "Solana's Third Rent Cut Goes Live, Account Deposits Down 63% From Original Rate",
-            "zh": "Solana 第三阶段租金下调上线，账户存款较初始费率降 63%"
-          }
-        }
-      ]
     }
   ],
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
 }
