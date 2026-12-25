@@ -9,7 +9,7 @@
 <link rel="canonical" href="https://vip712.github.io/aiee/">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="author" content="CryptoPulse">
-<meta name="theme-color" content="#0b0e17">
+<meta name="theme-color" content="#0a0d14">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="CryptoPulse 加密脉动">
 <meta property="og:title" content="CryptoPulse 加密脉动 — 每日加密货币资讯 | Daily Crypto News">
@@ -30,136 +30,140 @@
 </script>
 <style>
 :root{
-  --bg:#0b0e17; --bg2:#111524; --card:#151a2e; --card2:#1a2036;
-  --border:#232a45; --text:#e8ecf5; --muted:#8b93b0; --accent:#f0b90b;
-  --accent2:#627eea; --green:#22c55e; --red:#ef4444;
+  --paper:#0a0d14; --paper2:#101623; --ink:#ece7db; --ink2:#b9b4a6;
+  --muted:#7d8496; --rule:#232b3f; --rule-dark:#c9a84c;
+  --accent:#e0524d; --gold:#c9a84c; --blue:#7aa7e0; --green:#4ade80;
+  --serif:Georgia,"Times New Roman","Songti SC","STSong","SimSun",serif;
+  --sans:-apple-system,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",Roboto,sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
-body{background:var(--bg);color:var(--text);font-family:-apple-system,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",Roboto,sans-serif;line-height:1.65;min-height:100vh}
-a{color:var(--accent2);text-decoration:none}
+[hidden]{display:none!important}
+body{background:radial-gradient(1200px 500px at 50% -100px,#16203a 0%,var(--paper) 60%);color:var(--ink);font-family:var(--sans);line-height:1.65;min-height:100vh}
+a{color:var(--blue);text-decoration:none}
 a:hover{text-decoration:underline}
-.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
-/* header */
-header{background:linear-gradient(135deg,#0b0e17 0%,#141a33 60%,#1a1440 100%);border-bottom:1px solid var(--border);padding:34px 0 26px;position:sticky;top:0;z-index:50;backdrop-filter:blur(8px)}
-.topbar{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
-.logo{font-size:26px;font-weight:800;letter-spacing:.5px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+/* masthead */
+header{background:var(--paper);padding:14px 0 0}
+.topbar{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;
+  border-bottom:1px solid var(--rule);padding-bottom:10px;font-size:12.5px;color:var(--muted)}
+.masthead{text-align:center;padding:26px 0 18px;border-bottom:4px double var(--rule-dark)}
+.logo{font-family:var(--serif);color:var(--ink);font-size:52px;font-weight:900;letter-spacing:.5px;line-height:1.1;color:var(--ink)}
 .logo .dot{color:var(--accent)}
-.tagline{color:var(--muted);font-size:13px;margin-top:6px}
-.lang-toggle{display:flex;background:var(--card);border:1px solid var(--border);border-radius:999px;overflow:hidden}
-.lang-toggle button{background:transparent;border:0;color:var(--muted);padding:9px 22px;font-size:14px;cursor:pointer;font-weight:600}
-.lang-toggle button.active{background:var(--accent);color:#111}
-.toolbox-link{display:inline-block;border:1px solid var(--accent);color:var(--accent);border-radius:999px;padding:8px 18px;font-size:14px;font-weight:700;white-space:nowrap}
-.toolbox-link:hover{background:var(--accent);color:#111;text-decoration:none}
+.tagline{color:var(--ink2);font-size:13px;letter-spacing:6px;margin-top:10px;text-transform:uppercase}
+.lang-toggle{display:flex;border:1px solid var(--ink);border-radius:999px;overflow:hidden}
+.lang-toggle button{background:transparent;border:0;color:var(--muted);padding:6px 18px;font-size:13px;cursor:pointer;font-weight:700}
+.lang-toggle button.active{background:var(--ink);color:var(--paper)}
+.toolbox-link{display:inline-block;border:1px solid var(--ink);color:var(--ink);border-radius:999px;padding:5px 16px;font-size:13px;font-weight:700;white-space:nowrap}
+.toolbox-link:hover{background:var(--ink);color:var(--paper);text-decoration:none}
 .topbar-right{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
-/* date + cats */
-.datebar{display:flex;justify-content:space-between;align-items:center;margin:26px 0 14px;flex-wrap:wrap;gap:10px}
-.datelabel{font-size:15px;color:var(--muted)}
-.datelabel b{color:var(--text)}
-.cats{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
-.cat{border:1px solid var(--border);background:var(--card);color:var(--muted);border-radius:999px;padding:7px 16px;font-size:13.5px;cursor:pointer;transition:all .15s}
-.cat:hover{border-color:var(--accent);color:var(--text)}
-.cat.active{background:var(--accent);border-color:var(--accent);color:#111;font-weight:700}
-/* cards */
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px;padding-bottom:10px}
-.card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:10px;transition:transform .15s,border-color .15s}
-.card:hover{transform:translateY(-3px);border-color:#3a4570}
+.topbar-left{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.datebar{display:flex;justify-content:space-between;align-items:baseline;margin:16px 0 4px;flex-wrap:wrap;gap:10px;
+  border-bottom:1px solid var(--rule);padding-bottom:12px}
+.datelabel{font-family:var(--serif);font-size:21px;font-weight:800;color:var(--ink)}
+.datelabel b{color:var(--accent)}
+.updated{font-size:12.5px;color:var(--muted)}
+/* category nav */
+.cats{position:sticky;top:0;z-index:40;background:var(--paper);display:flex;gap:4px;flex-wrap:wrap;
+  border-bottom:2px solid var(--rule-dark);margin-bottom:26px;padding:4px 0 0}
+.cat{border:0;background:transparent;color:var(--ink2);padding:10px 14px;font-size:14.5px;font-weight:700;cursor:pointer;
+  border-bottom:3px solid transparent;margin-bottom:-2px;font-family:var(--sans)}
+.cat:hover{color:var(--accent)}
+.cat.active{color:var(--accent);border-bottom-color:var(--accent)}
+/* news grid — editorial */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0 34px;padding-bottom:10px}
+.card{border-top:1px solid var(--rule);padding:20px 0 22px;display:flex;flex-direction:column;gap:9px}
 .card .meta{display:flex;justify-content:space-between;align-items:center}
-.badge{font-size:12px;font-weight:700;padding:3px 12px;border-radius:999px;background:#232a45;color:var(--accent)}
-.badge.market{background:rgba(240,185,11,.14)}
-.badge.bitcoin{background:rgba(247,147,26,.16);color:#f7931a}
-.badge.ethereum{background:rgba(98,126,234,.16)}
-.badge.solana{background:rgba(20,241,149,.13);color:#14f195}
-.badge.regulation{background:rgba(239,68,68,.13);color:#f87171}
-.badge.tech{background:rgba(34,197,94,.13);color:#4ade80}
+.badge{font-size:11.5px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:var(--accent)}
+.badge.market{color:var(--gold)} .badge.bitcoin{color:#f7931a} .badge.ethereum{color:var(--blue)}
+.badge.solana{color:#14f195} .badge.regulation{color:var(--accent)} .badge.tech{color:var(--green)}
 .time{font-size:12px;color:var(--muted)}
-.card h2{font-size:17px;line-height:1.5;font-weight:700}
-.card p{font-size:14px;color:#c3c9de;flex:1}
-.sources{font-size:12.5px;color:var(--muted);border-top:1px solid var(--border);padding-top:10px}
-.sources a{margin-right:12px}
-/* footer */
-footer{margin-top:44px;border-top:1px solid var(--border);padding:26px 0 40px;color:var(--muted);font-size:12.5px}
-footer p{margin-bottom:8px}
-.updated{font-size:13px;color:var(--muted);margin-bottom:18px}
-.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:60px 0}
-/* about / SEO */
-.about{margin:44px 0 8px;padding:26px 24px;background:var(--bg2);border:1px solid var(--border);border-radius:14px}
-.about h2{font-size:18px;margin-bottom:12px}
-.about p{font-size:13.5px;color:var(--muted);margin-bottom:10px;line-height:1.8}
-.about p:last-child{margin-bottom:0}
-/* donate */
-.donate{margin:36px 0 8px;padding:26px 24px;background:linear-gradient(135deg,#141a33 0%,#1a1440 100%);border:1px solid var(--border);border-radius:14px}
-.donate h2{font-size:18px;margin-bottom:8px}
-.donate-sub{font-size:13.5px;color:var(--muted);margin-bottom:18px}
-.donate-body{display:flex;gap:26px;align-items:flex-start;flex-wrap:wrap}
-.donate-meme{width:300px;max-width:100%;border-radius:12px;border:1px solid var(--border);background:#fff}
-.donate-panel{flex:1;min-width:270px}
-.donate-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
-.donate-tab{border:1px solid var(--border);background:var(--card);color:var(--muted);border-radius:999px;padding:7px 16px;font-size:13px;cursor:pointer;font-weight:600}
-.donate-tab.active{background:var(--accent);border-color:var(--accent);color:#111}
-.donate-qrwrap{display:flex;gap:18px;align-items:center;margin-bottom:14px;flex-wrap:wrap}
-.donate-qr{background:#fff;border-radius:12px;padding:10px;width:180px;height:180px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
-.donate-qr svg{width:160px;height:160px;display:block}
-.donate-chain{font-size:14px;font-weight:700}
-.donate-chain small{display:block;font-weight:400;color:var(--muted);font-size:12px;margin-top:4px}
-.donate-addr-row{display:flex;gap:10px;align-items:stretch;margin-bottom:10px;flex-wrap:wrap}
-.donate-addr-row code{flex:1;min-width:220px;background:#0b0e17;border:1px solid var(--border);border-radius:8px;padding:9px 12px;font-size:11.5px;word-break:break-all;color:var(--text);font-family:ui-monospace,Menlo,Consolas,monospace}
-.donate-addr-row button{background:var(--accent);border:0;border-radius:8px;padding:9px 20px;font-weight:700;cursor:pointer;color:#111;font-size:14px;white-space:nowrap}
-.donate-addr-row button:active{transform:scale(.96)}
-.donate-note{font-size:12.5px;color:var(--muted);line-height:1.7}
-@media(max-width:640px){
-  header{padding:20px 0 16px}
-  .logo{font-size:21px}
-  .tagline{font-size:12px}
-  .wrap{padding:0 16px}
-  .grid{grid-template-columns:1fr;gap:14px}
-  .card{padding:16px}
-  .card h2{font-size:16px}
-  .datebar{margin:18px 0 12px}
-  .cats{margin-bottom:16px}
-  .cat{padding:6px 13px;font-size:12.5px}
-}
-
-/* keenable search */
-.ksearch{margin:6px 0 24px;padding:22px 24px;background:linear-gradient(135deg,#111524 0%,#171233 100%);border:1px solid var(--border);border-radius:14px}
-.ksearch h2{font-size:18px;margin-bottom:6px}
+.card h2{font-family:var(--serif);font-size:20px;line-height:1.42;font-weight:800;color:var(--ink)}
+.card p{font-size:14px;color:var(--ink2);flex:1;line-height:1.75}
+.sources{font-size:12.5px;color:var(--muted)}
+.sources a{margin-right:12px;color:var(--muted);border-bottom:1px dotted var(--rule)}
+.sources a:hover{color:var(--accent);text-decoration:none}
+/* lead story */
+.card.featured{grid-column:span 2;border-top:3px solid var(--rule-dark);padding-top:24px}
+.card.featured h2{font-size:36px;line-height:1.3}
+.card.featured p{font-size:16.5px;line-height:1.85;color:var(--ink2)}
+.card.featured .badge{font-size:13px}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:60px 0;font-family:var(--serif)}
+/* search */
+.ksearch{margin:22px 0 8px;padding:22px 26px;background:#0e1320;border:1px solid var(--rule);border-top:3px solid var(--gold)}
+.ksearch h2{font-family:var(--serif);font-size:21px;margin-bottom:5px}
 .ksearch-sub{font-size:13px;color:var(--muted);margin-bottom:16px}
 .ksearch-row{display:flex;gap:10px;flex-wrap:wrap}
-.ksearch-row input[type=text]{flex:1;min-width:220px;background:#0b0e17;border:1px solid var(--border);border-radius:10px;padding:12px 16px;color:var(--text);font-size:15px}
-.ksearch-row input[type=text]:focus{outline:none;border-color:var(--accent)}
-.ksearch-row button{background:var(--accent);border:0;border-radius:10px;padding:12px 28px;font-weight:800;cursor:pointer;color:#111;font-size:15px}
+.ksearch-row input[type=text]{flex:1;min-width:220px;background:var(--paper);border:1px solid var(--ink);border-radius:2px;padding:12px 16px;color:var(--ink);font-size:15px}
+.ksearch-row input[type=text]:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.ksearch-row button{background:var(--gold);border:0;border-radius:2px;padding:12px 30px;font-weight:800;cursor:pointer;color:#14100a;font-size:15px;letter-spacing:2px}
+.ksearch-row button:hover{background:#dcbc66}
 .ksearch-row button:disabled{opacity:.55;cursor:wait}
 .ksearch-adv{margin-top:14px}
 .ksearch-adv summary{cursor:pointer;color:var(--accent);font-size:13.5px;font-weight:700}
 .ksearch-params{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px;margin-top:14px}
 .ksearch-params label{display:flex;flex-direction:column;gap:5px;font-size:12.5px;color:var(--muted)}
-.ksearch-params select,.ksearch-params input,.ksearch-params textarea{background:#0b0e17;border:1px solid var(--border);border-radius:8px;padding:9px 11px;color:var(--text);font-size:13.5px;font-family:inherit}
+.ksearch-params select,.ksearch-params input,.ksearch-params textarea{background:var(--paper);border:1px solid var(--rule);border-radius:2px;padding:9px 11px;color:var(--ink);font-size:13.5px;font-family:inherit}
 .ksearch-params textarea{resize:vertical;min-height:38px}
 .ksearch-check{flex-direction:row!important;align-items:center;gap:8px!important;padding-top:22px}
 .ksearch-status{font-size:13px;color:var(--muted);margin-top:14px;min-height:18px}
-.ksearch-results{margin-top:8px;display:flex;flex-direction:column;gap:12px}
-.kresult{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px 18px}
+.ksearch-results{margin-top:8px;display:flex;flex-direction:column}
+.kresult{border-top:1px solid var(--rule);padding:16px 0}
 .kresult .kmeta{font-size:12px;color:var(--muted);margin-bottom:5px;word-break:break-all}
-.kresult h3{font-size:16px;line-height:1.5;margin-bottom:6px}
-.kresult p{font-size:13.5px;color:#c3c9de;white-space:pre-wrap;word-break:break-word}
+.kresult h3{font-family:var(--serif);font-size:18px;line-height:1.45;margin-bottom:6px}
+.kresult h3 a{color:var(--ink)} .kresult h3 a:hover{color:var(--accent)}
+.kresult p{font-size:13.5px;color:var(--ink2);white-space:pre-wrap;word-break:break-word}
 .ksearch-note{font-size:12px;color:var(--muted);margin-top:14px;line-height:1.7}
-@media(max-width:640px){.ksearch{padding:18px 16px}.ksearch-row button{width:100%}}
+/* about / donate / footer */
+.about{margin:44px 0 8px;padding:28px 0 6px;border-top:4px double var(--rule-dark)}
+.about h2{font-family:var(--serif);font-size:22px;margin-bottom:14px}
+.about p{font-size:14px;color:var(--ink2);margin-bottom:12px;line-height:1.9;max-width:860px}
+.donate{margin:36px 0 8px;padding:28px 26px;background:var(--paper2);border:1px solid var(--rule)}
+.donate h2{font-family:var(--serif);font-size:21px;margin-bottom:8px}
+.donate-sub{font-size:13.5px;color:var(--muted);margin-bottom:18px}
+.donate-body{display:flex;gap:26px;align-items:flex-start;flex-wrap:wrap}
+.donate-meme{width:300px;max-width:100%;border:1px solid var(--rule);background:#fff}
+.donate-panel{flex:1;min-width:270px}
+.donate-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.donate-tab{border:1px solid var(--ink);background:transparent;color:var(--ink2);border-radius:999px;padding:6px 16px;font-size:13px;cursor:pointer;font-weight:700}
+.donate-tab.active{background:var(--ink);color:var(--paper)}
+.donate-qrwrap{display:flex;gap:18px;align-items:center;margin-bottom:14px;flex-wrap:wrap}
+.donate-qr{background:#fff;border:1px solid var(--rule);padding:10px;width:180px;height:180px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.donate-qr svg{width:160px;height:160px;display:block}
+.donate-chain{font-size:14px;font-weight:700}
+.donate-chain small{display:block;font-weight:400;color:var(--muted);font-size:12px;margin-top:4px}
+.donate-addr-row{display:flex;gap:10px;align-items:stretch;margin-bottom:10px;flex-wrap:wrap}
+.donate-addr-row code{flex:1;min-width:220px;background:#0a0d14;border:1px solid var(--rule);padding:9px 12px;font-size:11.5px;word-break:break-all;color:var(--ink);font-family:ui-monospace,Menlo,Consolas,monospace}
+.donate-addr-row button{background:var(--gold);border:0;padding:9px 20px;font-weight:700;cursor:pointer;color:#14100a;font-size:14px;white-space:nowrap}
+.donate-note{font-size:12.5px;color:var(--muted);line-height:1.7}
+footer{margin-top:44px;border-top:4px double var(--rule-dark);padding:24px 0 42px;color:var(--muted);font-size:12.5px;text-align:center}
+footer p{margin-bottom:8px}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}.card.featured{grid-column:span 2}.card.featured h2{font-size:29px}}
+@media(max-width:640px){
+  .wrap{padding:0 16px}.logo{font-size:34px}.tagline{letter-spacing:3px;font-size:11px}
+  .masthead{padding:18px 0 14px}.grid{grid-template-columns:1fr}
+  .card.featured{grid-column:span 1}.card.featured h2{font-size:25px}
+  .card h2{font-size:18px}.cats{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.cats::-webkit-scrollbar{display:none}.cat{padding:8px 9px;font-size:13px;white-space:nowrap}
+  .ksearch{padding:18px 16px}.ksearch-row button{width:100%}
+  .topbar{justify-content:center}
+}
 </style>
 </head>
 <body>
 <header>
   <div class="wrap">
     <div class="topbar">
-      <div>
-        <h1 class="logo">CryptoPulse <span class="dot">·</span> <span data-i18n="site_sub">加密脉动</span></h1>
-        <div class="tagline" data-i18n="tagline">每日核实的加密货币资讯</div>
-      </div>
+      <div class="topbar-left"><span id="topbar-date"></span></div>
       <div class="topbar-right">
-      <a class="toolbox-link" href="https://vip712.github.io/aioo/" target="_blank" rel="noopener" data-i18n="toolbox">🧰 工具箱</a>
-      <div class="lang-toggle">
-        <button id="btn-zh" class="active" onclick="setLang('zh')">中文</button>
-        <button id="btn-en" onclick="setLang('en')">EN</button>
+        <a class="toolbox-link" href="https://vip712.github.io/aioo/" target="_blank" rel="noopener" data-i18n="toolbox">🧰 工具箱</a>
+        <div class="lang-toggle">
+          <button id="btn-zh" class="active" onclick="setLang('zh')">中文</button>
+          <button id="btn-en" onclick="setLang('en')">EN</button>
+        </div>
       </div>
-      </div>
+    </div>
+    <div class="masthead">
+      <h1 class="logo">CryptoPulse <span class="dot">·</span> <span data-i18n="site_sub">加密脉动</span></h1>
+      <div class="tagline" data-i18n="tagline">每日核实的加密货币资讯</div>
     </div>
   </div>
 </header>
@@ -174,7 +178,7 @@ footer p{margin-bottom:8px}
     <h2 data-i18n="ks_title">🔍 Keenable 搜索引擎</h2>
     <p class="ksearch-sub" data-i18n="ks_sub">在全网索引中搜索加密货币与宏观资讯，一次最多返回 50 条结果。</p>
     <form class="ksearch-row" id="ks-form">
-      <input type="text" id="ks-query" data-i18n-ph="ks_ph" placeholder="例如：Bitcoin ETF 资金流向 / Solana 生态最新进展" autocomplete="off">
+      <input type="text" id="ks-query" data-i18n-ph="ks_ph" placeholder="例如：Bitcoin ETF 资金流向" autocomplete="off">
       <button type="submit" id="ks-btn" data-i18n="ks_btn">搜索</button>
     </form>
     <details class="ksearch-adv">
@@ -276,7 +280,7 @@ const I18N = {
       sources_note:'资讯来源：CoinDesk、Cointelegraph、The Block、Decrypt、Bloomberg 等主流媒体，每条经 ≥2 独立来源核实。',
       disclaimer:'免责声明：本站内容仅为资讯整理，不构成投资建议。加密货币市场波动剧烈，请自行研究并咨询专业人士。',
       footer_update:'每日 08:00 JST 更新',sources:'来源',empty:'该分类今日暂无资讯。',footer_links:'🔗 友情链接：',footer_aiee:'AIEE 英文加密指南',
-      ks_title:'🔍 Keenable 搜索引擎',ks_sub:'在全网索引中搜索加密货币与宏观资讯，一次最多返回 50 条结果。',ks_ph:'例如：Bitcoin ETF 资金流向 / Solana 生态最新进展',ks_btn:'搜索',ks_adv:'高级参数',ks_mode:'搜索模式',ks_mode_pro:'深度检索 (pro)',ks_mode_rt:'实时突发 (realtime)',ks_max:'结果数量（最多 50）',ks_after:'发布时间不早于',ks_any:'不限',ks_1d:'最近 24 小时',ks_7d:'最近 7 天',ks_30d:'最近 30 天',ks_before:'发布时间不晚于（日期）',ks_site:'只搜某个网站',ks_exclude:'排除网站（逗号分隔）',ks_snippet:'摘要长度',ks_objective:'搜索目的（可选，提高相关性）',ks_obj_ph:'例如：只看主流媒体报道的资金流数据，不要价格预测',ks_nocards:'只要网页结果（不要卡片）',ks_note:'搜索由 Keenable 索引提供，结果为第三方网页，未经本站核实，不构成投资建议。查询会发送至 Keenable 并按其政策记录，请勿输入个人信息。',ks_searching:'搜索中…',ks_found:'找到 {n} 条结果',ks_none:'没有找到结果，换个说法或放宽参数试试。',ks_error:'搜索失败（{e}），稍后再试。',ks_published:'发布',ks_indexed:'索引',donate_title:'☕ 请作者喝杯咖啡',donate_sub:'如果 CryptoPulse 对你有帮助，欢迎用加密货币请作者喝杯咖啡，支持网站持续更新。点击下方主链切换地址，二维码扫码即付。',copy:'复制地址',copied:'已复制 ✓',toolbox:'🧰 工具箱'},
+      ks_title:'🔍 Keenable 搜索引擎',ks_sub:'在全网索引中搜索加密货币与宏观资讯，一次最多返回 50 条结果。',ks_ph:'例如：Bitcoin ETF 资金流向',ks_btn:'搜索',ks_adv:'高级参数',ks_mode:'搜索模式',ks_mode_pro:'深度检索 (pro)',ks_mode_rt:'实时突发 (realtime)',ks_max:'结果数量（最多 50）',ks_after:'发布时间不早于',ks_any:'不限',ks_1d:'最近 24 小时',ks_7d:'最近 7 天',ks_30d:'最近 30 天',ks_before:'发布时间不晚于（日期）',ks_site:'只搜某个网站',ks_exclude:'排除网站（逗号分隔）',ks_snippet:'摘要长度',ks_objective:'搜索目的（可选，提高相关性）',ks_obj_ph:'例如：只看主流媒体报道的资金流数据，不要价格预测',ks_nocards:'只要网页结果（不要卡片）',ks_note:'搜索由 Keenable 索引提供，结果为第三方网页，未经本站核实，不构成投资建议。查询会发送至 Keenable 并按其政策记录，请勿输入个人信息。',ks_searching:'搜索中…',ks_found:'找到 {n} 条结果',ks_none:'没有找到结果，换个说法或放宽参数试试。',ks_error:'搜索失败（{e}），稍后再试。',ks_published:'发布',ks_indexed:'索引',donate_title:'☕ 请作者喝杯咖啡',donate_sub:'如果 CryptoPulse 对你有帮助，欢迎用加密货币请作者喝杯咖啡，支持网站持续更新。点击下方主链切换地址，二维码扫码即付。',copy:'复制地址',copied:'已复制 ✓',toolbox:'🧰 工具箱'},
   en:{site_sub:'Daily Crypto News',tagline:'Daily verified crypto news',today:"Today's Headlines",updated:'Updated',
       sources_note:'Sources: CoinDesk, Cointelegraph, The Block, Decrypt, Bloomberg and other mainstream outlets; every story verified by ≥2 independent sources.',
       disclaimer:'Disclaimer: This site curates news for informational purposes only and is not investment advice. Crypto markets are volatile — do your own research.',
@@ -394,9 +398,9 @@ function renderGrid(){
   items.sort((a,b) => new Date(b.time) - new Date(a.time));
   items = items.filter(it => ACTIVE_CAT==='all' || it.category===ACTIVE_CAT);
   if(!items.length){ grid.innerHTML = '<div class="empty">'+I18N[LANG].empty+'</div>'; return; }
-  items.forEach(it=>{
+  items.forEach((it,idx)=>{
     const card = document.createElement('article');
-    card.className = 'card';
+    card.className = 'card' + (idx===0 && ACTIVE_CAT==='all' ? ' featured' : '');
     const srcs = (it.sources||[]).map(s=>'<a href="'+s.url+'" target="_blank" rel="noopener">'+s.name+'</a>').join('');
     card.innerHTML =
       '<div class="meta"><span class="badge '+it.category+'">'+catName(it.category)+'</span>'+
@@ -427,6 +431,7 @@ function injectNewsJsonLd(items){
   s.textContent = JSON.stringify({"@context":"https://schema.org","@graph":graph});
   document.head.appendChild(s);
 }
+document.getElementById('topbar-date').textContent = new Date().toLocaleDateString(LANG==='zh'?'zh-CN':'en-US',{year:'numeric',month:'long',day:'numeric',weekday:'long'});
 fetch('news.json').then(r=>r.json()).then(d=>{ DATA=d; setLang(LANG); })
   .catch(()=>{ document.getElementById('grid').innerHTML='<div class="empty">Failed to load news.</div>'; });
 document.getElementById('donate-copy').onclick = ()=>{
