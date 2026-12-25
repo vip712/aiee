@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -159,8 +159,8 @@ footer p{margin-bottom:8px}
       <div class="topbar-right">
         <a class="toolbox-link" href="https://vip712.github.io/aioo/" target="_blank" rel="noopener" data-i18n="toolbox">🧰 工具箱</a>
         <div class="lang-toggle">
-          <button id="btn-zh" class="active" onclick="setLang('zh')">中文</button>
-          <button id="btn-en" onclick="setLang('en')">EN</button>
+          <button id="btn-zh" onclick="setLang('zh')">中文</button>
+          <button id="btn-en" class="active" onclick="setLang('en')">EN</button>
         </div>
       </div>
     </div>
@@ -307,11 +307,13 @@ const I18N = {
       footer_update:'Updated daily at 08:00 JST',sources:'Sources',empty:'No stories in this category today.',footer_links:'🔗 Friendly links: ',footer_aiee:'AIEE English Crypto Guides',
       ks_title:'🔍 Keenable Search',ks_sub:'Search the web index for crypto and macro coverage, up to 50 results at a time.',ks_ph:'e.g. Bitcoin ETF flows / latest Solana ecosystem news',ks_btn:'Search',ks_adv:'Advanced parameters',ks_mode:'Search mode',ks_mode_pro:'Deep retrieval (pro)',ks_mode_rt:'Realtime (realtime)',ks_max:'Results (max 50)',ks_after:'Published after',ks_any:'Any time',ks_1d:'Last 24 hours',ks_7d:'Last 7 days',ks_30d:'Last 30 days',ks_before:'Published before (date)',ks_site:'Only this site',ks_exclude:'Exclude sites (comma-separated)',ks_snippet:'Snippet length',ks_objective:'Objective (optional, improves relevance)',ks_obj_ph:'e.g. mainstream outlets reporting flow figures, no price predictions',ks_nocards:'Web pages only (no cards)',ks_note:'Search is provided by the Keenable index. Results are third-party pages, not verified by this site, and are not investment advice. Queries are sent to Keenable and logged under its policy; do not enter personal information.',ks_searching:'Searching…',ks_found:'{n} results',ks_none:'No results. Try different wording or looser parameters.',ks_error:'Search failed ({e}). Try again later.',ks_published:'Published',ks_indexed:'Indexed',donate_title:'☕ Buy Me a Coffee',donate_sub:'If CryptoPulse is useful to you, consider tipping the author in crypto to keep the site running. Switch chains below — scan the QR to pay.',copy:'Copy address',copied:'Copied ✓',toolbox:'🧰 Toolbox'},
 };
-let LANG = localStorage.getItem('cp-lang') || 'zh';
+let LANG = localStorage.getItem('cp-lang2') || 'en';
 let DATA = null, ACTIVE_CAT = 'all';
 
 function setLang(l){
-  LANG = l; localStorage.setItem('cp-lang', l);
+  const td=document.getElementById('topbar-date');
+  if(td) td.textContent=new Date().toLocaleDateString(l==='zh'?'zh-CN':'en-US',{year:'numeric',month:'long',day:'numeric',weekday:'long'});
+  LANG = l; localStorage.setItem('cp-lang2', l);
   document.documentElement.lang = l==='zh'?'zh-CN':'en';
   document.getElementById('btn-zh').classList.toggle('active', l==='zh');
   document.getElementById('btn-en').classList.toggle('active', l==='en');
@@ -451,7 +453,7 @@ function injectNewsJsonLd(items){
   s.textContent = JSON.stringify({"@context":"https://schema.org","@graph":graph});
   document.head.appendChild(s);
 }
-document.getElementById('topbar-date').textContent = new Date().toLocaleDateString(LANG==='zh'?'zh-CN':'en-US',{year:'numeric',month:'long',day:'numeric',weekday:'long'});
+setLang(LANG);
 fetch('news.json').then(r=>r.json()).then(d=>{ DATA=d; setLang(LANG); })
   .catch(()=>{ document.getElementById('grid').innerHTML='<div class="empty">Failed to load news.</div>'; });
 document.getElementById('donate-copy').onclick = ()=>{
