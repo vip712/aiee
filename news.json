@@ -1,6 +1,287 @@
 {
   "days": [
     {
+      "date": "2026-12-26",
+      "items": [
+        {
+          "id": "20261226-btc-etf-christmas-eve",
+          "category": "bitcoin",
+          "time": "2026-12-25T20:47:28Z",
+          "title": {
+            "en": "U.S. spot Bitcoin ETFs take in $281.7 million on Christmas Eve, best day since Dec. 8",
+            "zh": "美国现货比特币ETF平安夜净流入2.817亿美元，为12月8日以来最佳"
+          },
+          "summary": {
+            "en": "U.S. spot Bitcoin ETFs took in $281.7 million on Dec. 24 in a shortened session, their strongest day since Dec. 8, led by Fidelity's FBTC at $140.8 million and BlackRock's IBIT at $135.7 million, with Bitwise's BITB adding $5.2 million. Two straight inflow days left the Christmas week about $7.6 million positive, though December remained about $1.7 billion negative after a record roughly $6.2 billion November outflow.",
+            "zh": "美国现货比特币ETF（Spot Bitcoin ETF）12月24日在缩短的交易时段净流入2.817亿美元，为12月8日以来最强单日，富达FBTC流入1.408亿美元、贝莱德IBIT流入1.357亿美元，Bitwise的BITB流入520万美元。连续两日流入使圣诞周转为净流入约760万美元，但12月累计仍净流出约17亿美元，此前11月更创纪录流出约62亿美元。"
+          },
+          "sources": [
+            {
+              "name": "BitCorner",
+              "url": "https://www.bitcorner.co/en/news/2026-12-25/bitcoin-etfs-take-in-282-million-on-christmas-eve-but-2-2ed2/"
+            },
+            {
+              "name": "BSCN",
+              "url": "https://bsc.news/news/bitcoin-etfs-282-million-christmas-eve"
+            }
+          ]
+        },
+        {
+          "id": "20261226-coinbase-exploit",
+          "category": "tech",
+          "time": "2026-12-25T14:24:30Z",
+          "title": {
+            "en": "Coinbase exploited through deposit-processing bug on Christmas Day, about $80 million in company funds taken",
+            "zh": "Coinbase圣诞日遭存款处理漏洞攻击，公司资金被盗约8000万美元"
+          },
+          "summary": {
+            "en": "Coinbase said an attacker exploited a deposit-processing bug to take corporate cash, that the bug has been patched, and that customer assets and operations were unaffected, without disclosing the amount. Onchain analysts estimated $80 million to $86 million was withdrawn, mostly USDC with some cbBTC, then swapped into ether and DAI; Coinbase has not confirmed those withdrawals were linked to the exploit.",
+            "zh": "Coinbase称攻击者利用存款处理（Deposit Processing）漏洞盗走公司自有现金，漏洞已修复，客户资产与公司运营未受影响，公司未披露具体金额。链上分析师估计约8000万至8600万美元被转出，主要为USDC及少量cbBTC，随后被换成以太坊（Ether）与DAI；Coinbase未确认这些转出与漏洞的关联。"
+          },
+          "sources": [
+            {
+              "name": "CoinDesk",
+              "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million"
+            },
+            {
+              "name": "Cointelegraph",
+              "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe"
+            }
+          ]
+        },
+        {
+          "id": "20261226-xrpl-quantum",
+          "category": "tech",
+          "time": "2026-12-25T11:30:00Z",
+          "title": {
+            "en": "Ripple brings forward XRP Ledger quantum upgrade, targeting validator vote proposal by end of March 2027",
+            "zh": "Ripple提前XRP Ledger抗量子升级，目标2027年3月底前提交验证者投票"
+          },
+          "summary": {
+            "en": "Ripple and the XRP Ledger Foundation moved the full post-quantum signature transition target from 2028 to 2027, aiming to put code before validators by the end of March 2027, with four candidate schemes running on the AlphaNet test network and none yet selected. The change needs more than 80% of trusted validators for two consecutive weeks, and holders need take no action now.",
+            "zh": "Ripple与XRP Ledger基金会把后量子签名（Post-Quantum Signatures）的完整迁移目标从2028年提前至2027年，计划在2027年3月底前把代码提交验证者（Validator）审议投票，四种候选签名方案已在AlphaNet测试网运行但尚未选定。规则变更需超过80%的受信任验证者连续两周支持，官方称XRP持有者目前无需采取行动。"
+          },
+          "sources": [
+            {
+              "name": "CoinDesk",
+              "url": "https://www.coindesk.com/tech/2026/12/24/ripple-brings-forward-xrp-s-quantum-security-upgrade-with-march-2027-vote-target"
+            },
+            {
+              "name": "crypto.news",
+              "url": "https://crypto.news/xrp-ledger-post-quantum-upgrade-2027/"
+            }
+          ]
+        },
+        {
+          "id": "20261226-btc-50k-christmas",
+          "category": "market",
+          "time": "2026-12-25T11:15:00Z",
+          "title": {
+            "en": "Bitcoin returns above $50,000 on Christmas Day to a two-week high as Zcash leads major coins",
+            "zh": "比特币圣诞日重返5万美元上方，创两周新高，Zcash领涨主要币种"
+          },
+          "summary": {
+            "en": "Bitcoin rose almost 5% over 24 hours in thin Christmas trading to above $50,600, a two-week high, with the CoinDesk 20 Index up 2.5% on the day. Zcash led major cryptocurrencies, jumping about 15% to over $800, while XRP and Solana rose about 4% and ether about 3% as most traditional markets closed for Christmas.",
+            "zh": "比特币（Bitcoin）在圣诞日清淡交易中24小时涨近5%，一度升至5.06万美元上方，为两周新高，CoinDesk 20指数当日涨2.5%。隐私币Zcash（ZEC）涨约15%至800美元上方领涨主要加密货币，XRP与Solana各涨约4%，以太坊（Ether）涨约3%；多数传统市场圣诞休市。"
+          },
+          "sources": [
+            {
+              "name": "CoinDesk",
+              "url": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce"
+            },
+            {
+              "name": "Cointelegraph",
+              "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds"
+            }
+          ]
+        },
+        {
+          "id": "20261226-eth-etf-inflow",
+          "category": "ethereum",
+          "time": "2026-12-25T08:00:00Z",
+          "title": {
+            "en": "U.S. spot Ether ETFs take in $36.4 million on Christmas Eve, all through Grayscale's mini trust",
+            "zh": "美国现货以太坊ETF平安夜净流入3640万美元，全部来自灰度迷你信托"
+          },
+          "summary": {
+            "en": "U.S. spot Ether ETFs took in $36.4 million on Dec. 24, reversing two days of outflows totaling about $46.2 million, with all of it entering Grayscale's Ethereum Mini Trust while the other ten funds were flat. The four-session week netted about $16.8 million, while Solana ETFs drew about $4.1 million and XRP ETFs about $4.44 million the same day.",
+            "zh": "美国现货以太坊ETF（Spot Ether ETF）12月24日净流入3640万美元，扭转此前连续两日合计约4620万美元的流出，全部流入灰度以太坊迷你信托（Ethereum Mini Trust），其余十只基金持平。本周四日累计净流入约1680万美元；同日Solana ETF净流入约410万美元、XRP ETF约444万美元。"
+          },
+          "sources": [
+            {
+              "name": "The Fundlore",
+              "url": "https://thefundlore.com/2026/12/25/crypto-etfs-attract-326-7-million-in-christmas-eve-inflows/"
+            },
+            {
+              "name": "SatoshiNakamoto.TV",
+              "url": "https://satoshinakamoto.tv/article/bitcoin-etfs-draw-281-million-inflow-on-thursday-as-ether-and-solana-turn-positive-25dec"
+            }
+          ]
+        },
+        {
+          "id": "20261226-deribit-options-expiry",
+          "category": "bitcoin",
+          "time": "2026-12-25T08:00:00Z",
+          "title": {
+            "en": "About $11 billion of Deribit Christmas options expire with Bitcoin settling at $49,697",
+            "zh": "Deribit约110亿美元圣诞期权到期，比特币结算价49,697美元低于5万"
+          },
+          "summary": {
+            "en": "Deribit's quarterly options expired at 08:00 UTC on Dec. 25 with Bitcoin settling at $49,697.15 and ether at $1,572.20, about $11 billion in notional value but an estimated $609 million in contract value. Spot Bitcoin briefly traded above $50,000, but Deribit settles on a 30-minute average, leaving about 79% of expiring contracts worthless and every call struck at $50,000 or higher at zero.",
+            "zh": "Deribit季度期权（Options）12月25日08:00 UTC到期，比特币交割价为49,697.15美元、以太坊为1,572.20美元，名义价值合计约110亿美元，实际合约价值估计约6.09亿美元。比特币现货曾短暂升破5万美元，但Deribit按最后30分钟均价结算，约79%的到期合约最终作废，5万美元及以上行权价的看涨期权（Call）全部归零。"
+          },
+          "sources": [
+            {
+              "name": "HollingerPost",
+              "url": "https://hollingerpost.com/markets-bitcoin-touches-50000-on-christmas-but-9-7b-in-options-settle-at-49697/"
+            },
+            {
+              "name": "CryptoNews",
+              "url": "https://cryptonews.mobile/news/deribit-christmas-options-settle-below-50000"
+            }
+          ]
+        },
+        {
+          "id": "20261226-ondo-asset-management-one",
+          "category": "ethereum",
+          "time": "2026-12-25T06:12:00Z",
+          "title": {
+            "en": "Ondo signs MOU with Mizuho affiliate Asset Management One to explore tokenizing Japanese ETFs",
+            "zh": "Ondo与瑞穗旗下Asset Management One签约，探索日本ETF代币化"
+          },
+          "summary": {
+            "en": "Ondo Finance signed a memorandum of understanding with Asset Management One, the Mizuho Financial Group and Daiichi Life joint venture, to explore tokenizing its ETFs and other investment products on public blockchains for eligible investors outside the U.S. and Japan. Asset Management One manages about $500 billion across more than 500 funds, and no specific products, blockchain or launch timeline were disclosed.",
+            "zh": "Ondo Finance与瑞穗金融集团（Mizuho）及第一生命合资的Asset Management One签署谅解备忘录（MOU），探索把其ETF及其他投资产品在公链上代币化（Tokenization），面向美国与日本以外的合格投资者。Asset Management One管理资产约5000亿美元、旗下逾500只基金，双方尚未披露具体产品、所用区块链或上线时间。"
+          },
+          "sources": [
+            {
+              "name": "The Block",
+              "url": "https://www.theblock.co/news/business/2026-12-24-ondo-finance-mizuho-mou-456681"
+            },
+            {
+              "name": "Asia Fintech",
+              "url": "https://www.asiafintech.com/2026/12/25/asset-management-one-ondo-tokenised-etfs/"
+            }
+          ]
+        },
+        {
+          "id": "20261226-sec-rule-611",
+          "category": "regulation",
+          "time": "2026-12-25T00:00:00Z",
+          "title": {
+            "en": "SEC rescinds Rule 611 trade-through protection, removing a barrier for tokenized stock venues",
+            "zh": "美国SEC废除Rule 611最优价保护规则，代币化股票场所障碍移除"
+          },
+          "summary": {
+            "en": "The SEC adopted amendments on Dec. 18 rescinding Regulation NMS Rule 611, the order-protection or trade-through rule, and Rule 610(e) on locked and crossed markets, published in the Federal Register on Dec. 23 and effective June 21, 2027. The SEC acknowledged the rescission should promote competition in tokenized securities and on-chain trading, while calling that benefit incidental to its broader market-structure rationale.",
+            "zh": "美国证券交易委员会（SEC）12月18日通过修正案，废除Regulation NMS的Rule 611订单保护（Order Protection）规则及Rule 610(e)锁仓/交叉报价禁令，规则于12月23日刊登联邦公报，2027年6月21日生效。SEC承认废除将促进代币化证券（Tokenized Securities）与链上交易竞争，但称这只是更广泛市场结构改革的附带收益。"
+          },
+          "sources": [
+            {
+              "name": "Sidley Austin",
+              "url": "https://www.sidley.com/en/insights/newsupdates/2026/12/sec-rescinds-the-order-protection-rule-and-locked-crossed-markets-prohibition"
+            },
+            {
+              "name": "Asymmetric Analytics",
+              "url": "https://www.asymmetric-analytics.com/news/2026-12-25-sec-repeals-trade-through-rule-tokenized-stocks"
+            }
+          ]
+        },
+        {
+          "id": "20261226-altcoin-etf-2026",
+          "category": "solana",
+          "time": "2026-12-24T18:50:00Z",
+          "title": {
+            "en": "XRP and Solana lead 2026 altcoin ETF flows with $1.76 billion and about $1.4 billion in cumulative inflows",
+            "zh": "2026年山寨币ETF以XRP与Solana领跑，累计净流入17.6亿与约14亿美元"
+          },
+          "summary": {
+            "en": "Five U.S. spot XRP ETFs have drawn $1.76 billion in cumulative net inflows and seven Solana ETFs about $1.4 billion, leading altcoin ETFs in 2026 while Bitcoin ETFs lost $6.45 billion and Ether ETFs $1.8 billion. Both complexes held only about $0.82 billion to $0.83 billion in net assets on Dec. 23, leaving early buyers underwater after token price declines.",
+            "zh": "五只美国现货XRP ETF累计净流入17.6亿美元、七只Solana ETF约14亿美元，成为2026年山寨币ETF（Altcoin ETF）领跑者，同期比特币ETF净流出64.5亿美元、以太坊ETF净流出18亿美元。但截至12月23日两组基金净资产均约8.2亿至8.3亿美元，显示早期买入者仍承受代币价格下跌带来的账面损失。"
+          },
+          "sources": [
+            {
+              "name": "The Block",
+              "url": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117"
+            },
+            {
+              "name": "AInvest",
+              "url": "https://www.ainvest.com/news/xrp-raised-more-etf-money-than-solana-both-ended-with-about-0-point-8-billion-2612/"
+            }
+          ]
+        },
+        {
+          "id": "20261226-kamino-commodity-recall",
+          "category": "solana",
+          "time": "2026-12-24T12:00:00Z",
+          "title": {
+            "en": "Kamino recalls $19 million in commodity loans to meet kicUSDC redemption queue",
+            "zh": "Kamino召回1900万美元大宗商品贷款，应付kicUSDC赎回队列"
+          },
+          "summary": {
+            "en": "Kamino's Institutional Commodity Yield vault, kicUSDC, recalled $19 million of commodity-trading loans on Dec. 23 after redemption requests exceeded its roughly 10% USDC cash buffer, with repayment expected in mid-to-late February 2027. The vault lends USDC into physical trades such as copper and gold, both loans were reported performing and collateralized, and queued depositors keep earning yield while they wait.",
+            "zh": "Solana借贷协议Kamino的机构大宗商品收益金库（Institutional Commodity Yield，kicUSDC）因赎回请求超过约10%的USDC现金缓冲，12月23日宣布召回1900万美元商品贸易贷款，预计2027年2月中下旬偿还。该金库以USDC为铜、金等实物商品贸易融资，两笔贷款据报仍正常履约并有抵押，排队用户等待期间继续获得收益。"
+          },
+          "sources": [
+            {
+              "name": "Solana Compass",
+              "url": "https://solanacompass.com/news/kamino-recalls-19m-of-commodity-loans-to-pay-kicusdc-withdrawals-with-repayment-expected-in-february-2027"
+            },
+            {
+              "name": "Crypto Briefing",
+              "url": "https://cryptobriefing.com/kamino-recalls-19m-commodity-trading-loans/"
+            }
+          ]
+        },
+        {
+          "id": "20261226-ireland-digital-assets-group",
+          "category": "regulation",
+          "time": "2026-12-24T00:00:00Z",
+          "title": {
+            "en": "Ireland names 15-member Digital Assets Industry Group including Ripple, BlackRock and Kraken parent",
+            "zh": "爱尔兰成立数字资产行业组，Ripple、贝莱德与Kraken母公司获席位"
+          },
+          "summary": {
+            "en": "Ireland's Minister of State for Financial Services Robert Troy appointed 15 industry experts to a Digital Assets Industry Group on Dec. 23, chaired by former HSBC executive Alan Duffy, including executives from BlackRock Ireland, Ripple, Consensys and Kraken parent Payward. The advisory-only body, with no decision-making or licensing role, will advise on tokenized financial instruments, distributed ledger technology and crypto-assets, with the Central Bank of Ireland as observer.",
+            "zh": "爱尔兰金融服务国务部长Robert Troy于12月23日任命15名行业专家组成数字资产行业组（Digital Assets Industry Group），由前汇丰高管Alan Duffy任主席，成员包括贝莱德爱尔兰、Ripple、Consensys与Kraken母公司Payward的高管。该组仅提供咨询、无决策或发牌权，将就代币化金融工具、分布式账本（DLT）与加密资产向政府建言，爱尔兰央行以观察员身份参加。"
+          },
+          "sources": [
+            {
+              "name": "Blockchain Ireland",
+              "url": "https://www.blockchainireland.ie/minister-troy-announces-members-of-the-digital-assets-industry-group/"
+            },
+            {
+              "name": "AInvest",
+              "url": "https://www.ainvest.com/news/irelands-crypto-panel-is-mostly-about-fund-law-2612/"
+            }
+          ]
+        },
+        {
+          "id": "20261226-ethereum-pq-orbit",
+          "category": "ethereum",
+          "time": "2026-12-22T12:00:00Z",
+          "title": {
+            "en": "Ethereum developers select PQ-Orbit for Izar upgrade, Glamsterdam still targeted for Jan. 26, 2027",
+            "zh": "以太坊开发者选定PQ-Orbit为Izar升级核心，Glamsterdam仍定2027年1月26日"
+          },
+          "summary": {
+            "en": "Ethereum core developers on Dec. 22 selected PQ-Orbit as the headline feature of Izar, the upgrade after Hegotá, letting validators adopt post-quantum signatures without waiting for a new proof system at the cost of less stake backing finality. Glamsterdam's mainnet target remains Jan. 26, 2027 pending client releases, while Hegotá and Izar have no mainnet dates.",
+            "zh": "以太坊核心开发者12月22日选定PQ-Orbit为Hegotá之后Izar升级的核心功能，让验证者（Validator）无需等待新的证明系统即可采用后量子签名（Post-Quantum Signatures），代价是参与最终确认（Finality）投票的质押份额减少。Glamsterdam主网目标仍为2027年1月26日、取决于客户端发布，Hegotá与Izar尚无主网日期。"
+          },
+          "sources": [
+            {
+              "name": "Ethereum Institutional",
+              "url": "https://www.ethereuminstitutional.org/insights/ethereum-developers-select-pq-orbit-as-an-interim-approach-to-post-quantum/pdf"
+            },
+            {
+              "name": "Galaxy",
+              "url": "https://www.galaxy.com/insights/research/ethereum-post-quantum-pqai-upgrade-hegota-pq-orbit-pq-gasper-leansphincss-leanxmss-2027"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-25",
       "items": [
         {
@@ -3637,265 +3918,7 @@
           ]
         }
       ]
-    },
-    {
-      "date": "2026-12-12",
-      "items": [
-        {
-          "id": "20261212-goldman-bitcoin-etf-withdrawal",
-          "category": "bitcoin",
-          "time": "2026-12-11T17:51:22Z",
-          "title": {
-            "zh": "高盛撤回比特币收益ETF申请，未售出任何份额",
-            "en": "Goldman Sachs Withdraws Bitcoin Premium Income ETF Filing Before Any Shares Sold"
-          },
-          "summary": {
-            "zh": "高盛（Goldman Sachs）已请求美国证券交易委员会（SEC）撤回其比特币溢价收益ETF（Bitcoin Premium Income ETF）的注册修订文件，该基金原计划通过持有比特币的交易所交易产品（ETP）及期权获得敞口。文件称相关修订从未生效、未售出任何证券；撤回发生在高盛完成收购期权收益ETF发行商NEOS Investments之后不久，该公司已运营一只比特币收益基金。",
-            "en": "Goldman Sachs asked the SEC to withdraw registration amendments for its proposed Bitcoin Premium Income ETF, which would have gained exposure through bitcoin-holding exchange-traded products and options. The filing said the amendments never became effective and no shares were sold; the withdrawal came shortly after Goldman closed its acquisition of NEOS Investments, which already runs a bitcoin income fund."
-          },
-          "sources": [
-            {
-              "name": "The Block",
-              "url": "https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762"
-            },
-            {
-              "name": "Crypto Briefing",
-              "url": "https://cryptobriefing.com/goldman-bitcoin-etf-withdrawal/"
-            }
-          ]
-        },
-        {
-          "id": "20261212-baltimore-crypto-kiosk-lawsuit",
-          "category": "regulation",
-          "time": "2026-12-11T14:37:31Z",
-          "title": {
-            "zh": "巴尔的摩起诉两家加密自助机公司，称45%现金与诈骗有关",
-            "en": "Baltimore Sues Two Crypto Kiosk Firms, Alleging 45% of Cash Was Fraud-Linked"
-          },
-          "summary": {
-            "zh": "巴尔的摩市长与市议会于12月10日起诉Bitstop运营方ATM Ops及Express BTM，指控其违反市消费者保护条例（Consumer Protection Ordinance），未设置足够防诈骗措施。市政府称两年调查发现，Bitstop品牌机器投入现金中至少45%与诈骗有关，并寻求民事处罚、法院禁令及陪审团审判；相关指控尚未经法院认定。",
-            "en": "Baltimore's mayor and City Council sued ATM Ops, which does business as Bitstop, and Express BTM on Dec. 10, alleging unfair and deceptive practices and inadequate anti-fraud safeguards under the city's Consumer Protection Ordinance. The city says a two-year investigation linked at least 45% of cash inserted into Bitstop-branded kiosks to fraud, and it seeks civil penalties, a court order and a jury trial; the allegations have not been proven in court."
-          },
-          "sources": [
-            {
-              "name": "Decrypt",
-              "url": "https://decrypt.co/384997/baltimore-sues-two-bitcoin-atm-firms-as-crypto-kiosk-crackdown-spreads"
-            },
-            {
-              "name": "TheStreet",
-              "url": "https://www.thestreet.com/crypto/markets/major-u-s-city-sues-atm-firms-for-failing-to-stop-scams"
-            }
-          ]
-        },
-        {
-          "id": "20261212-ledger-taproot-flaw",
-          "category": "tech",
-          "time": "2026-12-11T13:14:57Z",
-          "title": {
-            "zh": "Ledger确认旧版比特币应用Taproot漏洞，敦促受影响用户转移资金",
-            "en": "Ledger Confirms Taproot Flaw in Older Bitcoin App, Urges Affected Users to Move Funds"
-          },
-          "summary": {
-            "zh": "Ledger确认，旧版比特币应用（Bitcoin app）中Taproot（bc1p）签名实现存在可被利用的途径，11月发布的2.6.0版已关闭该漏洞；曾用低于2.6.0版本从Taproot地址发送比特币的用户被敦促更新并转移资金。Galaxy Research估计约52,000个高频签名地址持有1,211 BTC潜在敞口，并发现22个地址在12月1日至10日被清空、合计约1.1 BTC；恢复短语（recovery phrase）及其他地址类型不受影响。",
-            "en": "Ledger confirmed an exploitable avenue in the Taproot (bc1p) signing implementation of older Bitcoin app versions, closed by version 2.6.0 in November, and urged anyone who sent bitcoin from a Taproot address with an older app to update and move funds. Galaxy Research estimated about 52,000 heavily signed addresses holding 1,211 BTC of potential exposure and found 22 addresses emptied Dec. 1–10 totaling about 1.1 BTC; recovery phrases and other address types are not affected."
-          },
-          "sources": [
-            {
-              "name": "Decrypt",
-              "url": "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw"
-            },
-            {
-              "name": "The Block",
-              "url": "https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711"
-            }
-          ]
-        },
-        {
-          "id": "20261212-bitcoin-etf-outflow-41m",
-          "category": "bitcoin",
-          "time": "2026-12-11T13:12:30Z",
-          "title": {
-            "zh": "美国比特币现货ETF净流出4105万美元，三日流入终结",
-            "en": "US Spot Bitcoin ETFs Post $41.05 Million Outflow, Ending Three-Day Inflow Streak"
-          },
-          "summary": {
-            "zh": "SoSoValue数据显示，美国比特币现货ETF（Spot Bitcoin ETF）12月10日净流出4,105万美元，终结此前连续三个交易日的净流入。贝莱德IBIT当日仍流入4,080万美元，但富达FBTC流出4,123万美元、灰度GBTC流出3,134万美元；同期以太坊与Solana基金则录得净流入。",
-            "en": "US spot Bitcoin ETFs recorded $41.05 million in net outflows on Dec. 10, ending a three-session inflow streak, according to SoSoValue. BlackRock's IBIT still took in $40.8 million, while Fidelity's FBTC lost $41.23 million and Grayscale's GBTC lost $31.34 million; Ether and Solana funds posted inflows the same day."
-          },
-          "sources": [
-            {
-              "name": "U.Today",
-              "url": "https://u.today/bitcoin-etfs-bleed-ethereum-solana-xrp-ride-40-billion-rwa-boom-main-crypto-news-this-morning"
-            },
-            {
-              "name": "CoinNess",
-              "url": "https://coinness.com/en/news/1178992"
-            }
-          ]
-        },
-        {
-          "id": "20261212-dormant-ethereum-wallets",
-          "category": "ethereum",
-          "time": "2026-12-11T12:06:24Z",
-          "title": {
-            "zh": "三个沉睡逾十年以太坊地址转移约9万ETH，价值约1.33亿美元",
-            "en": "Three Dormant Ethereum Addresses Move About 90,293 ETH After More Than a Decade"
-          },
-          "summary": {
-            "zh": "链上数据显示，三个长期沉睡的以太坊地址在12月10日晚至11日早转移约90,293 ETH，价值约1.33亿美元，资金进入未标注的新地址。其中两个地址2016年1月曾从同一Poloniex热钱包接收资金，第三个为以太坊2015年上线时的预挖（pre-mine）地址；所有者身份与转移原因不明，转移本身不证明已出售。",
-            "en": "Three long-dormant Ethereum addresses moved about 90,293 ETH, worth roughly $133 million, late Dec. 10 into Dec. 11, sending funds to new unlabeled addresses, onchain data show. Two had received funds from the same Poloniex hot wallet in January 2016 and the third was a pre-mine address from Ethereum's 2015 launch; the owners and reasons remain unknown, and the transfers alone do not prove a sale."
-          },
-          "sources": [
-            {
-              "name": "The Block",
-              "url": "https://www.theblock.co/news/markets/2026-12-11-three-dormant-ethereum-addresses-wake-up-to-move-133-million-in-eth-after-more-than-10-years-454704"
-            },
-            {
-              "name": "CoinTicker",
-              "url": "https://cointicker.com/dormant-ethereum-wallets-transfer-133-million-amid-broader-cryptographic-security-shift/"
-            }
-          ]
-        },
-        {
-          "id": "20261212-pancakeswap-solana-app",
-          "category": "solana",
-          "time": "2026-12-11T08:17:47Z",
-          "title": {
-            "zh": "PancakeSwap应用上线Solana支持，应用费为0%",
-            "en": "PancakeSwap App Adds Solana Support With 0% App Fee"
-          },
-          "summary": {
-            "zh": "去中心化交易所（DEX）PancakeSwap宣布，其Pancake应用现已支持Solana网络，用户可在应用内兑换Solana代币。该集成以0%应用费（app fee）推广；报道未披露使用量数据。",
-            "en": "Decentralized exchange PancakeSwap said its Pancake app now supports the Solana network, letting users swap Solana tokens inside the app. The integration is promoted with a 0% app fee; the reports did not disclose usage figures."
-          },
-          "sources": [
-            {
-              "name": "CoinNess",
-              "url": "https://coinness.com/en/news/1179019"
-            },
-            {
-              "name": "BloFin",
-              "url": "https://blofin.com/news/699856913340281794"
-            }
-          ]
-        },
-        {
-          "id": "20261212-blockchaincom-nigeria-registration",
-          "category": "regulation",
-          "time": "2026-12-11T08:00:00Z",
-          "title": {
-            "zh": "Blockchain.com获尼日利亚SEC完整交易所注册",
-            "en": "Blockchain.com Secures Full Nigerian SEC Exchange Registration"
-          },
-          "summary": {
-            "zh": "Blockchain.com宣布，其尼日利亚运营公司BC Access (Nigeria) Limited已获尼日利亚证券交易委员会（SEC）完整数字资产交易所注册，可在当地监管下提供买卖与交易服务。该注册在其8月加入SEC加速监管孵化计划（ARIP）之后获得；Blockchain.com与Luno、Quidax成为首批获完整注册的加密交易所。",
-            "en": "Blockchain.com said its Nigerian operating company, BC Access (Nigeria) Limited, received full registration as a digital assets exchange from Nigeria's Securities and Exchange Commission, allowing regulated buying, selling and trading locally. The registration followed its August admission to the SEC's Accelerated Regulatory Incubation Programme; Blockchain.com joins Luno and Quidax among the first fully registered crypto exchanges in Nigeria."
-          },
-          "sources": [
-            {
-              "name": "Cointelegraph",
-              "url": "https://cointelegraph.com/news/blockchaincom-secures-nigerian-sec-registration"
-            },
-            {
-              "name": "PR Newswire",
-              "url": "https://www.prnewswire.com/news-releases/blockchaincom-secures-full-nigerian-sec-registration-302964090.html"
-            }
-          ]
-        },
-        {
-          "id": "20261212-zcash-nu8-testnet",
-          "category": "tech",
-          "time": "2026-12-11T06:52:00Z",
-          "title": {
-            "zh": "Zcash NU8在测试网上线后量子签名，主网日期未定",
-            "en": "Zcash NU8 Brings Post-Quantum Signatures to Testnet; Mainnet Date Unset"
-          },
-          "summary": {
-            "zh": "Zcash第八次网络升级NU8于12月11日在公开测试网（testnet）区块4,726,000激活，引入基于哈希的Bonsai后量子签名（post-quantum signatures），用于透明地址交易，并停止向旧Sapling隐私池新增存款。持币者须将资金转入兼容新地址才能获得保护；主网激活日期尚未确定，Cointelegraph与CoinDesk对时间表的表述存在差异。",
-            "en": "Zcash's NU8 upgrade activated on the public testnet at block 4,726,000 on Dec. 11, introducing hash-based Bonsai post-quantum signatures for transparent transactions and disabling new deposits into the older Sapling shielded pool. Holders would need to move coins to compatible new addresses for protection; no mainnet activation date has been set, and reports differ on the expected timing."
-          },
-          "sources": [
-            {
-              "name": "CoinDesk",
-              "url": "https://www.coindesk.com/tech/2026/12/11/zcash-s-quantum-resistant-payment-upgrade-goes-live-on-official-testnet"
-            },
-            {
-              "name": "Cointelegraph",
-              "url": "https://cointelegraph.com/news/zcash-post-quantum-addresses-testnet-freezes-sapling-deposits"
-            }
-          ]
-        },
-        {
-          "id": "20261212-bitcoin-below-46700-ai-selloff",
-          "category": "market",
-          "time": "2026-12-11T05:50:00Z",
-          "title": {
-            "zh": "比特币跌逾4%至46,700美元下方，AI担忧拖累亚洲科技股",
-            "en": "Bitcoin Falls More Than 4% Below $46,700 as AI Fears Hit Asian Tech Stocks"
-          },
-          "summary": {
-            "zh": "比特币周五亚洲时段跌逾4%、至46,700美元下方，延续两日跌势，此前科技股抛售从华尔街蔓延至亚洲，市场担忧人工智能（AI）繁荣与美联储进一步紧缩。SOL跌近5%至58美元附近，ETH在1,447美元附近相对抗跌；美国11月整体消费者价格小幅下降，但年通胀率仍为3.7%。",
-            "en": "Bitcoin fell more than 4% to just under $46,700 in Friday Asian trading, extending a two-day slide as a technology-stock selloff spread from Wall Street to Asia on doubts about the AI boom and further Federal Reserve tightening. SOL shed almost 5% to near $58 while ether held near $1,447; US consumer prices fell slightly in November, but annual inflation remained 3.7%."
-          },
-          "sources": [
-            {
-              "name": "CoinDesk",
-              "url": "https://www.coindesk.com/markets/2026/12/11/bitcoin-drops-nearly-5-to-usd46-700-as-ai-fears-hammer-asian-tech-stocks"
-            },
-            {
-              "name": "Analytics Insight",
-              "url": "https://www.analyticsinsight.net/news/bitcoin-drops-below-us47000-as-ai-funding-fears-deepen-crypto-sell-off"
-            }
-          ]
-        },
-        {
-          "id": "20261212-ethereum-staking-exit-queue",
-          "category": "ethereum",
-          "time": "2026-12-11T00:00:00Z",
-          "title": {
-            "zh": "以太坊质押退出队列突破150万ETH，等待逾26天",
-            "en": "Ethereum Staking Exit Queue Tops 1.5 Million ETH, Wait Exceeds 26 Days"
-          },
-          "summary": {
-            "zh": "12月11日数据显示，约151万ETH排队退出以太坊质押（staking），约为等待进入的49万ETH三倍，退出等待估计逾26天。网络当前每日每方向最多处理约57,600 ETH；退出请求不等于出售意图，队列约占全部质押ETH的3.4%。",
-            "en": "About 1.51 million ETH was queued to exit Ethereum staking on Dec. 11, roughly three times the approximately 490,000 ETH waiting to enter, with an estimated exit wait of more than 26 days. The network currently processes about 57,600 ETH per day in each direction; exit requests do not by themselves prove selling intent, and the queue is about 3.4% of all staked ETH."
-          },
-          "sources": [
-            {
-              "name": "NewsBTC",
-              "url": "https://www.newsbtc.com/altcoin-news/ethereum-staking-exit-queue/"
-            },
-            {
-              "name": "Crypto Briefing",
-              "url": "https://cryptobriefing.com/ethereum-staking-exit-queue-tops-1-5m-eth/"
-            }
-          ]
-        },
-        {
-          "id": "20261212-nasdaq-latitude-ats",
-          "category": "tech",
-          "time": "2026-12-10T23:04:47Z",
-          "title": {
-            "zh": "纳斯达克计划2027年二季度推出发行人支持的代币化股票场所Latitude",
-            "en": "Nasdaq Plans Issuer-Sponsored Tokenized Stock Venue Latitude for Q2 2027"
-          },
-          "summary": {
-            "zh": "纳斯达克12月10日宣布，子公司LeveL Markets计划运营Latitude另类交易系统（ATS），交易发行人自愿支持的Nasdaq Equity Tokens（NETs）及其他代币化股票，目标2027年第二季度上线、仍待监管批准。BNY与Kraken母公司Payward预计为首批结算对手方，目标实现当日结算（same-day settlement）；公告未点名参与发行人。",
-            "en": "Nasdaq said on Dec. 10 that subsidiary LeveL Markets plans to operate Latitude, an alternative trading system for issuer-sponsored Nasdaq Equity Tokens and other tokenized shares, targeting Q2 2027 subject to regulatory approval. BNY and Kraken parent Payward are expected to be the first settlement counterparties, aiming for same-day settlement; the announcement named no participating issuers."
-          },
-          "sources": [
-            {
-              "name": "AInvest",
-              "url": "https://www.ainvest.com/news/nasdaqs-365-day-tokenized-venue-arrives-just-as-its-own-market-goes-23-hours-2612/"
-            },
-            {
-              "name": "CryptoOnions",
-              "url": "https://cryptoonions.com/2026/12/10/nasdaqs-latitude-plan-gives-issuers-the-choice-to-trade-shares-in-token-form/"
-            }
-          ]
-        }
-      ]
     }
   ],
-  "updated": "2026-12-25"
+  "updated": "2026-12-26"
 }
