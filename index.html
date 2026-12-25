@@ -118,6 +118,31 @@ footer p{margin-bottom:8px}
   .cats{margin-bottom:16px}
   .cat{padding:6px 13px;font-size:12.5px}
 }
+
+/* keenable search */
+.ksearch{margin:6px 0 24px;padding:22px 24px;background:linear-gradient(135deg,#111524 0%,#171233 100%);border:1px solid var(--border);border-radius:14px}
+.ksearch h2{font-size:18px;margin-bottom:6px}
+.ksearch-sub{font-size:13px;color:var(--muted);margin-bottom:16px}
+.ksearch-row{display:flex;gap:10px;flex-wrap:wrap}
+.ksearch-row input[type=text]{flex:1;min-width:220px;background:#0b0e17;border:1px solid var(--border);border-radius:10px;padding:12px 16px;color:var(--text);font-size:15px}
+.ksearch-row input[type=text]:focus{outline:none;border-color:var(--accent)}
+.ksearch-row button{background:var(--accent);border:0;border-radius:10px;padding:12px 28px;font-weight:800;cursor:pointer;color:#111;font-size:15px}
+.ksearch-row button:disabled{opacity:.55;cursor:wait}
+.ksearch-adv{margin-top:14px}
+.ksearch-adv summary{cursor:pointer;color:var(--accent);font-size:13.5px;font-weight:700}
+.ksearch-params{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px;margin-top:14px}
+.ksearch-params label{display:flex;flex-direction:column;gap:5px;font-size:12.5px;color:var(--muted)}
+.ksearch-params select,.ksearch-params input,.ksearch-params textarea{background:#0b0e17;border:1px solid var(--border);border-radius:8px;padding:9px 11px;color:var(--text);font-size:13.5px;font-family:inherit}
+.ksearch-params textarea{resize:vertical;min-height:38px}
+.ksearch-check{flex-direction:row!important;align-items:center;gap:8px!important;padding-top:22px}
+.ksearch-status{font-size:13px;color:var(--muted);margin-top:14px;min-height:18px}
+.ksearch-results{margin-top:8px;display:flex;flex-direction:column;gap:12px}
+.kresult{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px 18px}
+.kresult .kmeta{font-size:12px;color:var(--muted);margin-bottom:5px;word-break:break-all}
+.kresult h3{font-size:16px;line-height:1.5;margin-bottom:6px}
+.kresult p{font-size:13.5px;color:#c3c9de;white-space:pre-wrap;word-break:break-word}
+.ksearch-note{font-size:12px;color:var(--muted);margin-top:14px;line-height:1.7}
+@media(max-width:640px){.ksearch{padding:18px 16px}.ksearch-row button{width:100%}}
 </style>
 </head>
 <body>
@@ -144,6 +169,55 @@ footer p{margin-bottom:8px}
     <div class="datelabel"><span data-i18n="today">今日要闻</span> · <b id="today-date"></b></div>
     <div class="updated"><span data-i18n="updated">更新于</span> <span id="updated-at"></span></div>
   </div>
+
+  <section class="ksearch" id="ksearch" aria-label="Keenable Search">
+    <h2 data-i18n="ks_title">🔍 Keenable 搜索引擎</h2>
+    <p class="ksearch-sub" data-i18n="ks_sub">在全网索引中搜索加密货币与宏观资讯，一次最多返回 50 条结果。</p>
+    <form class="ksearch-row" id="ks-form">
+      <input type="text" id="ks-query" data-i18n-ph="ks_ph" placeholder="例如：Bitcoin ETF 资金流向 / Solana 生态最新进展" autocomplete="off">
+      <button type="submit" id="ks-btn" data-i18n="ks_btn">搜索</button>
+    </form>
+    <details class="ksearch-adv">
+      <summary data-i18n="ks_adv">高级参数</summary>
+      <div class="ksearch-params">
+        <label><span data-i18n="ks_mode">搜索模式</span>
+          <select id="ks-mode">
+            <option value="pro" data-i18n="ks_mode_pro">深度检索 (pro)</option>
+            <option value="realtime" data-i18n="ks_mode_rt">实时突发 (realtime)</option>
+          </select></label>
+        <label><span data-i18n="ks_max">结果数量（最多 50）</span>
+          <select id="ks-max">
+            <option value="10">10</option><option value="20" selected>20</option>
+            <option value="30">30</option><option value="50">50</option>
+          </select></label>
+        <label><span data-i18n="ks_after">发布时间不早于</span>
+          <select id="ks-after">
+            <option value="" data-i18n="ks_any">不限</option>
+            <option value="1d" data-i18n="ks_1d">最近 24 小时</option>
+            <option value="7d" data-i18n="ks_7d">最近 7 天</option>
+            <option value="30d" data-i18n="ks_30d">最近 30 天</option>
+          </select></label>
+        <label><span data-i18n="ks_before">发布时间不晚于（日期）</span>
+          <input type="date" id="ks-before"></label>
+        <label><span data-i18n="ks_site">只搜某个网站</span>
+          <input type="text" id="ks-site" placeholder="coindesk.com"></label>
+        <label><span data-i18n="ks_exclude">排除网站（逗号分隔）</span>
+          <input type="text" id="ks-exclude" placeholder="pinterest.com, quora.com"></label>
+        <label><span data-i18n="ks_snippet">摘要长度</span>
+          <select id="ks-snippet">
+            <option value="300">300</option><option value="600" selected>600</option>
+            <option value="1000">1000</option><option value="2000">2000</option>
+          </select></label>
+        <label><span data-i18n="ks_objective">搜索目的（可选，提高相关性）</span>
+          <textarea id="ks-objective" maxlength="1000" data-i18n-ph="ks_obj_ph" placeholder="例如：只看主流媒体报道的资金流数据，不要价格预测"></textarea></label>
+        <label class="ksearch-check"><input type="checkbox" id="ks-nocards" checked>
+          <span data-i18n="ks_nocards">只要网页结果（不要卡片）</span></label>
+      </div>
+    </details>
+    <div class="ksearch-status" id="ks-status"></div>
+    <div class="ksearch-results" id="ks-results"></div>
+    <p class="ksearch-note" data-i18n="ks_note">搜索由 Keenable 索引提供，结果为第三方网页，未经本站核实，不构成投资建议。查询会发送至 Keenable 并按其政策记录，请勿输入个人信息。</p>
+  </section>
   <nav class="cats" id="cats" aria-label="News categories"></nav>
   <div class="grid" id="grid"></div>
 
@@ -202,12 +276,12 @@ const I18N = {
       sources_note:'资讯来源：CoinDesk、Cointelegraph、The Block、Decrypt、Bloomberg 等主流媒体，每条经 ≥2 独立来源核实。',
       disclaimer:'免责声明：本站内容仅为资讯整理，不构成投资建议。加密货币市场波动剧烈，请自行研究并咨询专业人士。',
       footer_update:'每日 08:00 JST 更新',sources:'来源',empty:'该分类今日暂无资讯。',footer_links:'🔗 友情链接：',footer_aiee:'AIEE 英文加密指南',
-      donate_title:'☕ 请作者喝杯咖啡',donate_sub:'如果 CryptoPulse 对你有帮助，欢迎用加密货币请作者喝杯咖啡，支持网站持续更新。点击下方主链切换地址，二维码扫码即付。',copy:'复制地址',copied:'已复制 ✓',toolbox:'🧰 工具箱'},
+      ks_title:'🔍 Keenable 搜索引擎',ks_sub:'在全网索引中搜索加密货币与宏观资讯，一次最多返回 50 条结果。',ks_ph:'例如：Bitcoin ETF 资金流向 / Solana 生态最新进展',ks_btn:'搜索',ks_adv:'高级参数',ks_mode:'搜索模式',ks_mode_pro:'深度检索 (pro)',ks_mode_rt:'实时突发 (realtime)',ks_max:'结果数量（最多 50）',ks_after:'发布时间不早于',ks_any:'不限',ks_1d:'最近 24 小时',ks_7d:'最近 7 天',ks_30d:'最近 30 天',ks_before:'发布时间不晚于（日期）',ks_site:'只搜某个网站',ks_exclude:'排除网站（逗号分隔）',ks_snippet:'摘要长度',ks_objective:'搜索目的（可选，提高相关性）',ks_obj_ph:'例如：只看主流媒体报道的资金流数据，不要价格预测',ks_nocards:'只要网页结果（不要卡片）',ks_note:'搜索由 Keenable 索引提供，结果为第三方网页，未经本站核实，不构成投资建议。查询会发送至 Keenable 并按其政策记录，请勿输入个人信息。',ks_searching:'搜索中…',ks_found:'找到 {n} 条结果',ks_none:'没有找到结果，换个说法或放宽参数试试。',ks_error:'搜索失败（{e}），稍后再试。',ks_published:'发布',ks_indexed:'索引',donate_title:'☕ 请作者喝杯咖啡',donate_sub:'如果 CryptoPulse 对你有帮助，欢迎用加密货币请作者喝杯咖啡，支持网站持续更新。点击下方主链切换地址，二维码扫码即付。',copy:'复制地址',copied:'已复制 ✓',toolbox:'🧰 工具箱'},
   en:{site_sub:'Daily Crypto News',tagline:'Daily verified crypto news',today:"Today's Headlines",updated:'Updated',
       sources_note:'Sources: CoinDesk, Cointelegraph, The Block, Decrypt, Bloomberg and other mainstream outlets; every story verified by ≥2 independent sources.',
       disclaimer:'Disclaimer: This site curates news for informational purposes only and is not investment advice. Crypto markets are volatile — do your own research.',
       footer_update:'Updated daily at 08:00 JST',sources:'Sources',empty:'No stories in this category today.',footer_links:'🔗 Friendly links: ',footer_aiee:'AIEE English Crypto Guides',
-      donate_title:'☕ Buy Me a Coffee',donate_sub:'If CryptoPulse is useful to you, consider tipping the author in crypto to keep the site running. Switch chains below — scan the QR to pay.',copy:'Copy address',copied:'Copied ✓',toolbox:'🧰 Toolbox'},
+      ks_title:'🔍 Keenable Search',ks_sub:'Search the web index for crypto and macro coverage, up to 50 results at a time.',ks_ph:'e.g. Bitcoin ETF flows / latest Solana ecosystem news',ks_btn:'Search',ks_adv:'Advanced parameters',ks_mode:'Search mode',ks_mode_pro:'Deep retrieval (pro)',ks_mode_rt:'Realtime (realtime)',ks_max:'Results (max 50)',ks_after:'Published after',ks_any:'Any time',ks_1d:'Last 24 hours',ks_7d:'Last 7 days',ks_30d:'Last 30 days',ks_before:'Published before (date)',ks_site:'Only this site',ks_exclude:'Exclude sites (comma-separated)',ks_snippet:'Snippet length',ks_objective:'Objective (optional, improves relevance)',ks_obj_ph:'e.g. mainstream outlets reporting flow figures, no price predictions',ks_nocards:'Web pages only (no cards)',ks_note:'Search is provided by the Keenable index. Results are third-party pages, not verified by this site, and are not investment advice. Queries are sent to Keenable and logged under its policy; do not enter personal information.',ks_searching:'Searching…',ks_found:'{n} results',ks_none:'No results. Try different wording or looser parameters.',ks_error:'Search failed ({e}). Try again later.',ks_published:'Published',ks_indexed:'Indexed',donate_title:'☕ Buy Me a Coffee',donate_sub:'If CryptoPulse is useful to you, consider tipping the author in crypto to keep the site running. Switch chains below — scan the QR to pay.',copy:'Copy address',copied:'Copied ✓',toolbox:'🧰 Toolbox'},
 };
 let LANG = localStorage.getItem('cp-lang') || 'zh';
 let DATA = null, ACTIVE_CAT = 'all';
@@ -220,6 +294,10 @@ function setLang(l){
   document.querySelectorAll('[data-i18n]').forEach(el=>{
     const k = el.getAttribute('data-i18n');
     if(I18N[l][k]) el.textContent = I18N[l][k];
+  });
+  document.querySelectorAll('[data-i18n-ph]').forEach(el=>{
+    const k = el.getAttribute('data-i18n-ph');
+    if(I18N[l][k]) el.placeholder = I18N[l][k];
   });
   renderCats(); renderGrid(); renderDonateTabs(); renderDonate(); updateDonateMeme();
 }
@@ -370,6 +448,56 @@ function fallbackCopy(t){
   try{ document.execCommand('copy'); }catch(e){}
   document.body.removeChild(ta);
 }
+
+/* ---- keenable search (keyless public endpoint; no API key in page) ---- */
+function ksEsc(t){return String(t==null?'':t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function ksDate(v){ if(!v) return ''; const d=new Date(v); return isNaN(d)?String(v).slice(0,10):d.toISOString().slice(0,10); }
+async function ksSearch(ev){
+  ev.preventDefault();
+  const t = I18N[LANG];
+  const q = document.getElementById('ks-query').value.trim();
+  const status = document.getElementById('ks-status');
+  const box = document.getElementById('ks-results');
+  const btn = document.getElementById('ks-btn');
+  if(!q){ status.textContent = t.ks_none; return; }
+  const body = {query:q,
+    mode:document.getElementById('ks-mode').value,
+    max_results:parseInt(document.getElementById('ks-max').value,10),
+    snippet_max_length:parseInt(document.getElementById('ks-snippet').value,10),
+    disable_cards:document.getElementById('ks-nocards').checked};
+  const after = document.getElementById('ks-after').value;
+  if(after) body.published_after = after;
+  const before = document.getElementById('ks-before').value;
+  if(before) body.published_before = before;
+  const site = document.getElementById('ks-site').value.trim();
+  if(site) body.site = site;
+  const excl = document.getElementById('ks-exclude').value.split(',').map(x=>x.trim()).filter(Boolean);
+  if(excl.length) body.exclude_domains = excl;
+  const obj = document.getElementById('ks-objective').value.trim();
+  if(obj) body.objective = obj;
+  btn.disabled = true; status.textContent = t.ks_searching; box.innerHTML = '';
+  try{
+    const r = await fetch('https://api.keenable.ai/v1/search/public?keenable_title=CryptoPulse-Search',{
+      method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(body)});
+    const data = await r.json().catch(()=>({}));
+    if(!r.ok) throw new Error(r.status + (data && data.error ? ' ' + (data.error.code||'') : ''));
+    const results = data.results || [];
+    status.textContent = results.length ? t.ks_found.replace('{n}', results.length) : t.ks_none;
+    box.innerHTML = results.map((x,i)=>{
+      const url = /^https?:\/\//.test(x.url||'') ? x.url : '#';
+      let host = ''; try{ host = new URL(url).hostname; }catch(e){}
+      const meta = [host,
+        x.published_at ? t.ks_published+' '+ksDate(x.published_at) : '',
+        x.acquired_at ? t.ks_indexed+' '+ksDate(x.acquired_at) : ''].filter(Boolean).join(' · ');
+      return '<article class="kresult"><div class="kmeta">'+(i+1)+'. '+ksEsc(meta)+'</div>'
+        + '<h3><a href="'+ksEsc(url)+'" target="_blank" rel="noopener noreferrer">'+ksEsc(x.title||url)+'</a></h3>'
+        + (x.snippet ? '<p>'+ksEsc(x.snippet)+'</p>' : '') + '</article>';
+    }).join('');
+  }catch(e){
+    status.textContent = t.ks_error.replace('{e}', e.message||e);
+  }finally{ btn.disabled = false; }
+}
+document.getElementById('ks-form').addEventListener('submit', ksSearch);
 </script>
 </body>
 </html>
