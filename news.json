@@ -1,6 +1,291 @@
 {
   "days": [
     {
+      "date": "2026-12-27",
+      "items": [
+        {
+          "id": "20261227-market-btc-50k",
+          "category": "market",
+          "time": "2026-12-26T21:56:00Z",
+          "title": {
+            "zh": "比特币圣诞反弹后回落至4.94万美元附近，订单簿深度较月初下降29%",
+            "en": "Bitcoin slips back near $49,400 after Christmas rebound as order-book depth falls 29%"
+          },
+          "summary": {
+            "zh": "比特币（Bitcoin）圣诞节短暂站上5万美元后，周六回落至约49,362美元，24小时跌约1%，以太坊（Ethereum）约1,576美元、Solana约60.15美元，恐惧贪婪指数（Fear & Greed Index）仍为15的极度恐惧。CoinDesk引Kaiko数据称，12月1日至22日九大交易所日均现货成交量升至约17.9万枚BTC，但市价1%范围内的可交易量下降29%至约4,300枚，假期薄流动性（Liquidity）更容易放大双向波动。",
+            "en": "Bitcoin slipped about 1% to roughly $49,362 on Saturday after briefly reclaiming $50,000 on Christmas Day, with Ether near $1,576 and Solana near $60.15 as the Fear & Greed Index stayed at 15, in extreme fear. CoinDesk, citing Kaiko, said daily spot volume across nine exchanges rose to about 179,000 BTC from Dec. 1 to 22, while bitcoin available within 1% of the market price fell 29% to about 4,300 BTC, leaving thin holiday liquidity prone to larger swings."
+          },
+          "sources": [
+            {
+              "name": "The Motley Fool",
+              "url": "https://www.fool.com/coverage/stock-market-today/2026/12/26/crypto-market-today-dec-26-crypto-markets-show-signs-of-life-as-bitcoin-holds-near-usd50-000-heading-into-2027/"
+            },
+            {
+              "name": "CoinDesk",
+              "url": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds"
+            },
+            {
+              "name": "Pike News",
+              "url": "https://pike.news/brief/2026-12-26"
+            }
+          ]
+        },
+        {
+          "id": "20261227-tech-nk-facestealer",
+          "category": "tech",
+          "time": "2026-12-26T21:30:00Z",
+          "title": {
+            "zh": "WSJ调查：朝鲜黑客曾入侵至少5名币安员工电脑，AI助推FaceStealer盗币逾4亿美元",
+            "en": "WSJ: North Korean hackers breached at least five Binance staff computers as AI-assisted FaceStealer stole over $400 million"
+          },
+          "summary": {
+            "zh": "《华尔街日报》（WSJ）调查称，朝鲜黑客近一年来入侵至少5名币安（Binance）员工、含2名高管的电脑，其中一台存有机构客户平台密钥；币安称当时已处理，未发现机构资产或用户资金受损，且无证据显示与10月另一团伙盗走约63亿美元有关。FBI将该行动称为FaceStealer（盗脸行动），称其18个月盗取逾4亿美元加密资产，团伙用Gemini、ChatGPT、Claude与Grok等AI工具筛选目标并以伪造视频通话（Social Engineering）诱导下载恶意软件。",
+            "en": "A Wall Street Journal investigation found North Korean hackers compromised computers of at least five Binance employees, including two executives, over nearly a year, with one machine holding keys to its institutional platform; Binance said it addressed the intrusions at the time, found no loss of user or institutional assets, and there is no evidence linking them to October's separate $6.3 billion theft. The FBI calls the scheme FaceStealer and links it to more than $400 million stolen over 18 months, with the crew using Gemini, ChatGPT, Claude and Grok to profile victims and lure contacts into fake video calls that delivered malware."
+          },
+          "sources": [
+            {
+              "name": "The Block",
+              "url": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+            }
+          ]
+        },
+        {
+          "id": "20261227-tech-coinbase-86m",
+          "category": "tech",
+          "time": "2026-12-26T18:12:39Z",
+          "title": {
+            "zh": "Coinbase圣诞盗币规模约8600万美元，链上痕迹显示攻击者曾两次预演",
+            "en": "Coinbase Christmas theft put at about $86 million, with onchain traces suggesting two rehearsals"
+          },
+          "summary": {
+            "zh": "The Block链上分析确认，43个钱包在圣诞节从Coinbase提走约8,140万美元USDC与约500万美元cbBTC，合计约8,600万美元，高于该公司上一季度6,170万美元营业利润（Operating Income）；Bitquery独立追踪则估算44个钱包共8,750万美元，其中98%在34分钟内流出。调查人员还发现，后来参与攻击的钱包曾在12月20日与23日分别提走约15万与40万美元，模式与圣诞节反复提取余额99%的自动脚本一致，Coinbase称客户资金未受影响、漏洞已修复。",
+            "en": "The Block's onchain analysis confirmed 43 wallets withdrew about $81.4 million in USDC and $5 million in cbBTC from Coinbase on Christmas Day, roughly $86 million in total and more than the company's $61.7 million operating income last quarter; Bitquery independently traced 44 wallets taking $87.5 million, 98% of it within 34 minutes. Investigators also found wallets later used in the theft withdrew about $150,000 on Dec. 20 and $400,000 on Dec. 23 in the same pattern as Christmas Day's automated script repeatedly taking 99% of balances, while Coinbase says customer funds were unaffected and the bug is patched."
+          },
+          "sources": [
+            {
+              "name": "The Block",
+              "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852"
+            },
+            {
+              "name": "PlainBTC",
+              "url": "https://plainbtc.com/articles/coinbase-christmas-hack-86-million-exceeds-q3-operating-income-dec-2026"
+            }
+          ]
+        },
+        {
+          "id": "20261227-regulation-uk-carf",
+          "category": "regulation",
+          "time": "2026-12-26T16:16:00Z",
+          "title": {
+            "zh": "英国CARF税务申报12月31日到期，缺失资料客户或被限制交易与提现",
+            "en": "UK CARF tax-declaration deadline falls on Dec. 31, with missing details risking trading and withdrawal limits"
+          },
+          "summary": {
+            "zh": "英国加密资产报告框架（CARF）12个月过渡期将于12月31日结束，交易所须取得2026年1月1日前既有客户的税务居民申报（Tax Residency Declaration），包括地址、税务居民国与税号。英国税务海关总署（HMRC）未要求全面冻结账户，但平台若继续处理缺失申报客户的交易可能面临每名客户最高300英镑罚款，客户故意或疏忽未申报也可能被罚最高300英镑，因此部分交易所可能限制交易、币币兑换与提现至个人钱包。",
+            "en": "The 12-month transition under Britain's Crypto-Asset Reporting Framework (CARF) ends on Dec. 31, by which exchanges must obtain tax-residency declarations, including address, country of tax residence and tax identification number, from customers who held accounts before Jan. 1, 2026. HMRC has not ordered a blanket account freeze, but providers risk fines of up to £300 per affected customer for processing transactions without valid declarations, and customers face separate £300 penalties for deliberate or careless failures, so some exchanges may restrict trading, crypto-to-crypto swaps and withdrawals to personal wallets."
+          },
+          "sources": [
+            {
+              "name": "CryptoSlate",
+              "url": "https://cryptoslate.com/uk-bitcoin-holders-could-face-trading-and-withdrawal-delays-after-dec-31/"
+            },
+            {
+              "name": "Coindoo",
+              "url": "https://coindoo.com/uk-crypto-exchanges-could-limit-withdrawals-after-dec-31/"
+            }
+          ]
+        },
+        {
+          "id": "20261227-bitcoin-etf-losing-year",
+          "category": "bitcoin",
+          "time": "2026-12-26T11:00:00Z",
+          "title": {
+            "zh": "美国比特币现货ETF走向首个净流出年，2026年累计流出约74亿美元",
+            "en": "U.S. spot Bitcoin ETFs head for first net-outflow year, with about $7.4 billion withdrawn in 2026"
+          },
+          "summary": {
+            "zh": "美国比特币现货ETF（Spot Bitcoin ETF）2026年截至12月24日净流出约74.4亿美元，走向2024年上市以来首个净流出日历年，与2025年净流入213.5亿美元形成反转；其中11月单月流出62亿美元，为历史最高。AInvest指出，基金资产规模约从1,170亿美元降至530亿美元，但所持比特币仅从约132万枚降至119万枚、约减10%，规模收缩约九成来自币价下跌而非赎回本身。",
+            "en": "U.S. spot Bitcoin ETFs recorded about $7.44 billion in net outflows in 2026 through Dec. 24, putting them on track for their first net-outflow calendar year since launching in 2024, after $21.35 billion of inflows in 2025; November alone saw a record $6.2 billion exit. AInvest noted fund assets fell from roughly $117 billion to about $53 billion while coins held dropped only about 10%, from 1.32 million to 1.19 million BTC, meaning about 91% of the shrinkage came from bitcoin's price fall rather than redemptions."
+          },
+          "sources": [
+            {
+              "name": "Bitcoin.com News",
+              "url": "https://news.bitcoin.com/bitcoin-etf/bitcoin-etfs-2026-record-outflows-first-losing-year/"
+            },
+            {
+              "name": "AInvest",
+              "url": "https://www.ainvest.com/news/bitcoin-etfs-lost-64-billion-in-2026-their-bitcoin-fell-10-percent-2612/"
+            }
+          ]
+        },
+        {
+          "id": "20261227-solana-umbra",
+          "category": "solana",
+          "time": "2026-12-26T09:32:00Z",
+          "title": {
+            "zh": "Solana隐私协议Umbra紧急关闭已退役V1池，约2万美元用户资金受影响",
+            "en": "Solana privacy protocol Umbra shuts retired V1 pool after suspicious activity, about $20,000 in user funds affected"
+          },
+          "summary": {
+            "zh": "Solana隐私层（Privacy Layer）Umbra在12月25日检测到异常活动后，紧急关闭10月已退役、运行于Arcium网络的V1隐私池（Privacy Pool），联合创始人称受影响锁仓中约2万美元属于用户、其余为团队成员个人资金，用户可联系团队申领。团队表示运行于自有后量子网络Nimbus的V2与V3未受影响，正在推进Guardian审计与Immunefi漏洞赏金（Bug Bounty），长期赏金计划预计2027年一季度启动。",
+            "en": "Umbra, a Solana privacy layer, emergency-shut its retired V1 privacy pool on the Arcium network after detecting suspicious activity on Dec. 25, with its co-founder estimating about $20,000 of the affected locked value belonged to users and the rest to team members, who can be contacted to claim funds. The team said V2 and V3, running on its own post-quantum Nimbus network, were unaffected, and that a Guardian audit and Immunefi bug bounty are in progress, with a long-term bounty expected in the first quarter of 2027."
+          },
+          "sources": [
+            {
+              "name": "Cointime",
+              "url": "https://cointime.cloud/en/post/98390.html"
+            },
+            {
+              "name": "CoinStats",
+              "url": "https://coinstats.app/news/118fcb62789c3f5fa4caac5f04a4f828db717e95df0ad5c30c19215cc3681e74_Umbra-Shuts-Down-V1-What-Happened-to-the-Funds-Left-Inside/"
+            }
+          ]
+        },
+        {
+          "id": "20261227-regulation-binance-bhutan",
+          "category": "regulation",
+          "time": "2026-12-26T07:53:57Z",
+          "title": {
+            "zh": "币安申请不丹GMC监管批准，2027年1月1日起部分用户改由Binance Asia服务",
+            "en": "Binance applies for Bhutan GMC approval as Binance Asia takes over some users from Jan. 1, 2027"
+          },
+          "summary": {
+            "zh": "币安（Binance）通过App通知称，已向不丹格勒普正念之城（Gelephu Mindfulness City, GMC）中央银行提交监管批准申请，自2027年1月1日起，收到通知用户的服务将由Binance Asia Pte. Ltd.提供，该实体同时成为数据控制者（Data Controller），使用条款与隐私通知同步更新。币安称账户与资金不受影响、产品仍可正常使用；该公司11月已获原则性批准（In-Principle Approval），但仍须满足条件并完成剩余牌照要求。",
+            "en": "Binance said in an app notice it has applied for regulatory approval from the central bank of Bhutan's Gelephu Mindfulness City (GMC), and from Jan. 1, 2027 notified users will be served by Binance Asia Pte. Ltd., which will also become their data controller under updated terms and privacy notice. Binance said accounts, funds and product access will be unaffected; it received in-principle approval in November but must still meet conditions and complete remaining licensing requirements."
+          },
+          "sources": [
+            {
+              "name": "Odaily",
+              "url": "https://www.odaily.com.cn/en/newsflash/551263"
+            },
+            {
+              "name": "crypto.news",
+              "url": "https://crypto.news/binance-asia-user-services-bhutan-approval/"
+            }
+          ]
+        },
+        {
+          "id": "20261227-bitcoin-bitdeer",
+          "category": "bitcoin",
+          "time": "2026-12-26T06:07:59Z",
+          "title": {
+            "zh": "矿企Bitdeer一周挖出并售出231.6枚BTC，继续保持零持仓",
+            "en": "Miner Bitdeer produces and sells 231.6 BTC in a week, keeping zero holdings"
+          },
+          "summary": {
+            "zh": "纳斯达克上市矿企Bitdeer周报显示，截至12月25日一周产出231.6枚比特币（Bitcoin）并同期全部售出，净增持为零，不含客户存款的自有持仓继续为零。上一周该公司同样挖出并售出257枚BTC；其2026年三季度营收为3.207亿美元，自挖与联合挖矿（Co-Mining）总产出3,855枚。",
+            "en": "Nasdaq-listed miner Bitdeer said it produced 231.6 bitcoin in the week ended Dec. 25 and sold the same amount, for zero net accumulation, keeping proprietary holdings at zero excluding customer deposits. It had likewise produced and sold 257 BTC the prior week; in the third quarter of 2026 it reported $320.7 million in revenue and 3,855 BTC of combined self-mining and co-mining output."
+          },
+          "sources": [
+            {
+              "name": "PANews",
+              "url": "https://www.panews.io/articles/01a2b0f6-9500-778c-b6e5-ed25f681156f"
+            },
+            {
+              "name": "TokenPost",
+              "url": "https://www.tokenpost.com/news/business/82458"
+            }
+          ]
+        },
+        {
+          "id": "20261227-ethereum-lido-launchnodes",
+          "category": "ethereum",
+          "time": "2026-12-26T05:50:02Z",
+          "title": {
+            "zh": "Lido运营商Launchnodes基础设施被入侵，1,164个验证者下线、约18.5万ETH迁移",
+            "en": "Lido operator Launchnodes breached, 1,164 validators offline as about 185,000 ETH migrates"
+          },
+          "summary": {
+            "zh": "以太坊流动性质押（Liquid Staking）协议Lido称，节点运营商Launchnodes基础设施遭入侵后正预防性退出其全部以太坊验证者（Validator），链上分析估计1,164个验证者自12月23日起停止证明，涉及185,305枚ETH、约2.89亿美元。Lido表示暂无验证者密钥被访问或罚没（Slashing）风险上升的迹象，stETH持有者无需操作，大部分ETH将经合并（Consolidation）转至其他运营商、预计约20天，错失奖励与罚金最终将要求运营商赔偿。",
+            "en": "Ethereum liquid-staking protocol Lido said node operator Launchnodes is precautionarily exiting all its Ethereum validators after an infrastructure compromise, with onchain analysis estimating 1,164 validators holding 185,305 ETH, about $289 million, stopped attesting on Dec. 23. Lido said there is no indication validator keys were accessed or slashing risk rose, stETH holders need not act, and most ETH will move to other operators through consolidation over about 20 days, with the operator to be asked to reimburse missed rewards and penalties."
+          },
+          "sources": [
+            {
+              "name": "Coindaro",
+              "url": "https://www.coindaro.com/lido-launchnodes-breach-validator-exit/"
+            },
+            {
+              "name": "CyberSIXT",
+              "url": "https://cybersixt.com/originals/lido-launchnodes-breach"
+            }
+          ]
+        },
+        {
+          "id": "20261227-tech-xrp-escrowburn",
+          "category": "tech",
+          "time": "2026-12-25T22:00:12Z",
+          "title": {
+            "zh": "XRP社区提案销毁Ripple托管中308亿枚XRP，价值约253亿美元",
+            "en": "XRP community proposal would burn 30.8 billion XRP in Ripple escrows, worth about $25.3 billion"
+          },
+          "summary": {
+            "zh": "开发者XRP-Member于12月24日提出EscrowBurn修正案，拟将Ripple 20个托管（Escrow）账户中97份合约锁定的308亿枚XRP在完成托管时直接销毁而非释放给Ripple，价值约253亿美元。提案尚未进入正式投票，激活需逾80%受信任验证者连续两周支持，因此赶不上2027年1月1日10亿枚XRP的下一次解锁；其代码与初审均由AI模型完成，提交时尚无协议工程师独立审查。",
+            "en": "Developer XRP-Member proposed the EscrowBurn amendment on Dec. 24, which would destroy rather than release to Ripple the 30.8 billion XRP locked across 97 contracts in Ripple's 20 escrow accounts, worth about $25.3 billion. The proposal has not entered formal voting and activation needs more than 80% of trusted validators for two consecutive weeks, so it cannot take effect before the next 1 billion XRP unlock on Jan. 1, 2027; its code and initial reviews were produced by AI models, with no protocol engineer having independently reviewed it at submission."
+          },
+          "sources": [
+            {
+              "name": "CryptoSlate",
+              "url": "https://cryptoslate.com/xrps-brutal-year-ends-with-a-proposal-to-destroy-25-billion-of-ripples-holdings/"
+            },
+            {
+              "name": "Cryptonews",
+              "url": "https://cryptonews.com/news/xrp-ledger-escrowburn-proposal/"
+            }
+          ]
+        },
+        {
+          "id": "20261227-solana-sentinel",
+          "category": "solana",
+          "time": "2026-12-25T19:24:50Z",
+          "title": {
+            "zh": "Sentinel投票通过迁往Solana，220万用户dVPN网络2027年1月迁移",
+            "en": "Sentinel votes to move to Solana, with 2.2 million-user dVPN network migrating in January 2027"
+          },
+          "summary": {
+            "zh": "去中心化VPN（dVPN）项目Sentinel的73号提案以95.93%赞成、81.49%投票率通过，将于2027年1月把节点目录、连接权限、订阅与支付从自有Cosmos链迁至Solana，项目称涉及逾220万用户。旧链将在至少提前14天通知后停链并快照，合格P2P可按1:1申领解锁的DVPN、无需跨链桥（Bridge）；审计、申领时间表及质押与交易所余额规则仍待公布。",
+            "en": "Decentralized VPN project Sentinel passed Proposal 73 with 95.93% support on 81.49% turnout to move its node registry, connection permissions, subscriptions and payments from its own Cosmos chain to Solana in January 2027, covering more than 2.2 million users. The old chain will halt after at least 14 days' notice with a balance snapshot, letting eligible P2P claim unlocked DVPN one-for-one without a bridge; the audit, claim timetable and rules for staked and exchange-held balances are still to be published."
+          },
+          "sources": [
+            {
+              "name": "Solana Compass",
+              "url": "https://solanacompass.com/news/sentinel-proposal-73-passes-with-9593-support-moving-its-dvpn-to-solana-in-january-2027"
+            },
+            {
+              "name": "The Currency Analytics",
+              "url": "https://thecurrencyanalytics.com/altcoins/solana-60-sentinel-vpn-migration-vote-316693"
+            }
+          ]
+        },
+        {
+          "id": "20261227-ethereum-exit-queue",
+          "category": "ethereum",
+          "time": "2026-12-24T17:18:14Z",
+          "title": {
+            "zh": "约160万枚ETH排队退出质押，价值约23.4亿美元、等待约25天",
+            "en": "About 1.6 million ETH queued to exit staking, worth $2.34 billion with roughly 25-day wait"
+          },
+          "summary": {
+            "zh": "CryptoQuant数据显示，约160万枚以太坊（Ethereum）正排队退出验证者质押（Staking），价值约23.4亿美元，占全部质押ETH约3.6%，高于12月初约152万枚。网络每日最多释放约57,600枚ETH，新加入队列者预计等待25至26天，现有队列预计2027年1月16日前清空；另有约153万枚处于验证者合并队列、仍保持质押，不计入退出。",
+            "en": "CryptoQuant data show about 1.6 million ether, worth roughly $2.34 billion and about 3.6% of all staked ETH, queued to leave Ethereum's validator set, up from about 1.52 million earlier in December. The network releases at most about 57,600 ETH per day, implying a 25-to-26-day wait for new entrants and full clearance of the current queue by Jan. 16, 2027; a separate 1.53 million ETH in validator consolidation remains staked and is not counted as exiting."
+          },
+          "sources": [
+            {
+              "name": "Crypto Briefing",
+              "url": "https://cryptobriefing.com/staked-eth-exit-queue-1-6m-cryptoquant/"
+            },
+            {
+              "name": "Cointime",
+              "url": "https://cointime.cloud/en/post/95585.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-26",
       "items": [
         {
@@ -3637,288 +3922,7 @@
           }
         }
       ]
-    },
-    {
-      "date": "2026-12-13",
-      "items": [
-        {
-          "id": "20261213-mining-difficulty",
-          "category": "bitcoin",
-          "time": "2026-12-12T20:52:17Z",
-          "title": {
-            "zh": "比特币挖矿难度下调7.18%，矿工收入仍处纪录低位",
-            "en": "Bitcoin Mining Difficulty Falls 7.18% as Hashprice Stays Near Record Low"
-          },
-          "summary": {
-            "zh": "比特币挖矿难度 (Mining Difficulty) 在区块979,776处下调7.18%至134.68万亿，基本抹去11月27日7.61%的上调。算力价格 (Hashprice) 约为每PH/s每日21.5至22.7美元，仍接近历史低位；这是2026年第五次7%以上下调，创单年纪录。",
-            "en": "Bitcoin mining difficulty fell 7.18% to 134.68 trillion at block 979,776, largely reversing the Nov. 27 increase of 7.61%. Hashprice remained near a record low at roughly $21.5–$22.7 per PH/s per day, and the cut was the fifth of 7% or more in 2026, an annual record."
-          },
-          "sources": [
-            {
-              "name": "Bitcoin.com News",
-              "url": "https://news.bitcoin.com/mining/bitcoins-mining-difficulty-drops-7-18-as-miners-fight-for-survival/"
-            },
-            {
-              "name": "TradingView",
-              "url": "https://www.tradingview.com/news/cryptobriefing:c90bd5d9c094b:0-bitcoin-mining-difficulty-falls-7-18-after-hashprice-low/"
-            }
-          ]
-        },
-        {
-          "id": "20261213-btc-rebound",
-          "category": "market",
-          "time": "2026-12-12T20:24:00Z",
-          "title": {
-            "zh": "比特币反弹逼近48,000美元，周线九连跌有望终结",
-            "en": "Bitcoin Rebounds Toward $48,000, Nearing End of Nine-Week Slide"
-          },
-          "summary": {
-            "zh": "比特币周六一度突破48,000美元，晚间回落至约47,816美元，24小时涨约2.8%。若周日收盘高于46,492美元，将终结九周连跌并录得10月初以来首个周涨幅；反弹主要由衍生品 (Derivatives) 买盘推动，现货比特币ETF (Spot Bitcoin ETF) 周五仍净流出1.972亿美元。",
-            "en": "Bitcoin briefly crossed $48,000 on Saturday before easing to about $47,816, up roughly 2.8% in 24 hours. A Sunday close above $46,492 would snap a nine-week losing streak and mark the first weekly gain since early October; derivatives buying drove the rebound while U.S. spot bitcoin ETFs still saw $197.2 million of Friday outflows."
-          },
-          "sources": [
-            {
-              "name": "CoinDesk",
-              "url": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide"
-            },
-            {
-              "name": "CryptoNews",
-              "url": "https://cryptonews.mobile/news/bitcoin-holds-near-48000-fear-high-etf-outflows"
-            }
-          ]
-        },
-        {
-          "id": "20261213-btc-etf-week",
-          "category": "bitcoin",
-          "time": "2026-12-12T19:01:02Z",
-          "title": {
-            "zh": "美国现货比特币ETF周净流入5.71亿美元，终结六周流出",
-            "en": "U.S. Spot Bitcoin ETFs Draw $571 Million Weekly Inflow, Snapping Six-Week Outflow Streak"
-          },
-          "summary": {
-            "zh": "美国现货比特币ETF (Spot Bitcoin ETF) 上周净流入约5.709亿美元，为10月23日当周以来首个正流入周，终结了累计流出约77.8亿美元的六周连跌。资金集中在周一至周三，周四、周五又流出合计2.383亿美元；富达FBTC全周净流入6.061亿美元，超过全部12只基金的净流入总额。",
-            "en": "U.S. spot bitcoin ETFs logged about $570.9 million in net inflows last week, their first positive week since the week ending Oct. 23, snapping a six-week outflow streak that drained about $7.78 billion. Inflows came Monday through Wednesday before $238.3 million left on Thursday and Friday; Fidelity's FBTC took in $606.1 million for the week, more than all 12 funds combined."
-          },
-          "sources": [
-            {
-              "name": "The Block",
-              "url": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042"
-            },
-            {
-              "name": "crypto.news",
-              "url": "https://crypto.news/crypto-etf-inflows-bitcoin-ethereum-december-11-2026/"
-            }
-          ]
-        },
-        {
-          "id": "20261213-babylon",
-          "category": "tech",
-          "time": "2026-12-12T18:55:00Z",
-          "title": {
-            "zh": "Babylon比特币质押存款17天暴跌92%，Kraken退出",
-            "en": "Babylon Bitcoin Staking Deposits Plunge 92% in 17 Days as Kraken Exits"
-          },
-          "summary": {
-            "zh": "Babylon的比特币质押总锁仓价值 (TVL) 自11月25日的约24.8亿美元跌至12月12日的1.94亿美元纪录低点，17天跌逾92%。质押BTC从约41,600枚降至5,400枚，其中Kraken估计撤出约33,000枚并已停用其比特币质押服务；联合创始人提出年底关闭质押、转向无托管比特币金库 (Trustless Bitcoin Vaults)，尚待治理批准。",
-            "en": "Babylon's bitcoin staking TVL fell more than 92% in 17 days, from about $2.48 billion on Nov. 25 to a record-low $194 million on Dec. 12. Staked BTC dropped from roughly 41,600 to 5,400, with Kraken estimated to have withdrawn about 33,000 BTC before discontinuing its service; a co-founder proposal to sunset staking and pivot to Trustless Bitcoin Vaults still awaits governance approval."
-          },
-          "sources": [
-            {
-              "name": "CoinDesk",
-              "url": "https://www.coindesk.com/business/2026/12/12/bitcoin-staking-pioneer-babylon-sees-deposits-plunge-92-in-17-days-as-kraken-exits"
-            },
-            {
-              "name": "CryptoNews",
-              "url": "https://cryptonews.mobile/news/babylon-bitcoin-staking-deposits-fall-kraken-exits"
-            }
-          ]
-        },
-        {
-          "id": "20261213-quantum-migration",
-          "category": "bitcoin",
-          "time": "2026-12-12T18:00:00Z",
-          "title": {
-            "zh": "逾300亿美元比特币一周内迁出量子脆弱地址",
-            "en": "Over $30 Billion in Bitcoin Moved Out of Quantum-Vulnerable Addresses in a Week"
-          },
-          "summary": {
-            "zh": "Chainalysis称，约一周内逾300亿美元比特币经61万多笔交易迁出公钥已暴露的量子脆弱地址 (Quantum-Vulnerable Addresses)，此类地址持有占比从35.9%降至33%。迁移发生在美国国家安全局12月2日呼吁转向后量子密码学 (Post-Quantum Cryptography) 之后，近10亿美元十年未动的“丢失”比特币也重新活跃。",
-            "en": "Chainalysis said more than $30 billion in bitcoin moved out of quantum-vulnerable addresses with exposed public keys in about a week across over 610,000 transactions, cutting their share of supply from 35.9% to 33%. The migration followed the NSA's Dec. 2 call to move to post-quantum cryptography, and nearly $1 billion in bitcoin unmoved for over a decade also resurfaced."
-          },
-          "sources": [
-            {
-              "name": "Chainalysis",
-              "url": "https://www.chainalysis.com/blog/quantum-vulnerable-bitcoin-addresses-december-2026/"
-            },
-            {
-              "name": "Bitcoin.com News",
-              "url": "https://news.bitcoin.com/featured/chainalysis-30b-bitcoin-quantum-vulnerable-addresses-galaxy-604k-btc/"
-            }
-          ]
-        },
-        {
-          "id": "20261213-hylo",
-          "category": "solana",
-          "time": "2026-12-12T17:16:00Z",
-          "title": {
-            "zh": "Solana协议Hylo遭闪电贷攻击，12秒损失近990万美元存款",
-            "en": "Solana Protocol Hylo Loses Nearly $9.9 Million in Deposits in 12-Second Flash-Loan Exploit"
-          },
-          "summary": {
-            "zh": "攻击者利用Hylo对其流动性质押代币 (Liquid Staking Token) hyloSOL两种估值汇率之间约13%的价差，通过11笔闪电贷 (Flash Loan) 交易在12秒内销毁约986万枚hyUSD，净获利约519万美元。Hylo在13分钟后暂停协议，hyUSD一度跌至0.58美元，并提出若48小时内返还90%资金则给予10%赏金。",
-            "en": "An attacker exploited a roughly 13% gap between two exchange rates Hylo used to value its hyloSOL liquid staking token, destroying about 9.86 million hyUSD through 11 flash-loan transactions in 12 seconds and netting about $5.19 million. Hylo paused the protocol 13 minutes later, hyUSD fell as low as $0.58, and the team offered a 10% bounty for return of 90% of the funds within 48 hours."
-          },
-          "sources": [
-            {
-              "name": "The Block",
-              "url": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033"
-            },
-            {
-              "name": "CoinDesk",
-              "url": "https://www.coindesk.com/business/2026/12/12/defi-protocol-collected-usd2-68-million-in-fees-as-a-hack-wiped-out-usd9-9-million-in-its-deposits"
-            }
-          ]
-        },
-        {
-          "id": "20261213-bamboo",
-          "category": "regulation",
-          "time": "2026-12-12T16:55:00Z",
-          "title": {
-            "zh": "澳大利亚加密应用Bamboo冻结提现，约1,850万美元客户资金受困",
-            "en": "Australian Crypto App Bamboo Freezes Withdrawals, Leaving $18.5 Million in Customer Funds in Limbo"
-          },
-          "summary": {
-            "zh": "澳大利亚微投资应用Bamboo因一家服务商破产及加密价格下跌陷入流动性困境，周五暂停交易与提现并进入自愿托管 (Voluntary Administration)。约10,579名客户持有合计约1,850万美元投资，因Bamboo保留代购资产的所有权，客户属无担保债权人 (Unsecured Creditors)，回收金额尚不确定，首次债权人会议定于12月22日。",
-            "en": "Australian micro-investing app Bamboo suspended trading and withdrawals and entered voluntary administration on Friday after a service provider's insolvency and falling crypto prices created liquidity constraints. Its roughly 10,579 customers hold about $18.5 million in investments and rank as unsecured creditors because Bamboo retained ownership of assets bought on their behalf; recovery is uncertain and a first creditors' meeting is set for Dec. 22."
-          },
-          "sources": [
-            {
-              "name": "CoinDesk",
-              "url": "https://www.coindesk.com/business/2026/12/12/australian-crypto-app-bamboo-freezes-withdrawals-leaving-usd18-5-million-of-customer-funds-in-limbo"
-            },
-            {
-              "name": "Crypto Briefing",
-              "url": "https://cryptobriefing.com/bamboo-crypto-app-administration-withdrawals-frozen/"
-            }
-          ]
-        },
-        {
-          "id": "20261213-lightning",
-          "category": "tech",
-          "time": "2026-12-12T14:30:29Z",
-          "title": {
-            "zh": "Eclair与LDK修复闪电网络漏洞，待结算支付曾面临被盗风险",
-            "en": "Eclair and LDK Patch Lightning Flaws That Put Pending Payments at Risk of Theft"
-          },
-          "summary": {
-            "zh": "ACINQ的Eclair 0.14.9与闪电网络开发工具包 (Lightning Development Kit, LDK) 0.2.9本周修复了可让恶意通道对手方窃取待结算支付资金的漏洞。Eclair运营者可在不关闭通道的情况下升级，使用LDK的应用则需发布包含补丁的新版本；两份公告均未报告已确认的攻击或损失金额。",
-            "en": "ACINQ's Eclair 0.14.9 and Lightning Development Kit (LDK) 0.2.9 this week fixed flaws that could let a malicious channel peer steal funds tied to pending Lightning payments. Eclair operators can upgrade without closing channels, while apps using LDK must ship a patched build; neither notice reported a confirmed attack or loss amount."
-          },
-          "sources": [
-            {
-              "name": "CryptoSlate",
-              "url": "https://cryptoslate.com/two-bitcoin-lightning-updates-fix-flaws-that-could-put-pending-payments-at-risk-of-theft/"
-            },
-            {
-              "name": "Economy Radar",
-              "url": "https://economyradar.com/en/news/bitcoin-lightning-eclair-ldk-pending-payment-patches"
-            }
-          ]
-        },
-        {
-          "id": "20261213-eth-etf-week",
-          "category": "ethereum",
-          "time": "2026-12-12T12:51:16Z",
-          "title": {
-            "zh": "美国现货以太坊ETF周净流出2,170万美元，流出势头大幅收窄",
-            "en": "U.S. Spot Ether ETFs Post $21.7 Million Weekly Outflow as Withdrawals Ease Sharply"
-          },
-          "summary": {
-            "zh": "美国现货以太坊ETF (Spot Ether ETF) 上周净流出约2,170万美元，较前一周的3.647亿美元流出收窄约94%。贝莱德ETHA五个交易日均录得流入、全周吸金2.427亿美元，而富达FETH全周流出1.561亿美元，基金间分化明显。",
-            "en": "U.S. spot ether ETFs recorded about $21.7 million in net outflows last week, roughly 94% smaller than the prior week's $364.7 million withdrawal. BlackRock's ETHA drew inflows in all five sessions totaling $242.7 million, while Fidelity's FETH lost $156.1 million, showing a sharp split between funds."
-          },
-          "sources": [
-            {
-              "name": "BlockBeats",
-              "url": "https://en.theblockbeats.news/flash/382528"
-            },
-            {
-              "name": "Analytics Insight",
-              "url": "https://www.analyticsinsight.net/news/crypto-etfs-draw-us527m-as-goldman-sachs-drops-bitcoin-etf-plans"
-            }
-          ]
-        },
-        {
-          "id": "20261213-metamask",
-          "category": "ethereum",
-          "time": "2026-12-12T06:33:54Z",
-          "title": {
-            "zh": "MetaMask将于2027年1月31日关闭验证者与池化质押",
-            "en": "MetaMask to End Validator and Pooled Staking on January 31, 2027"
-          },
-          "summary": {
-            "zh": "MetaMask宣布将于2027年1月31日停用其自营的验证者质押 (Validator Staking) 与池化质押 (Pooled Staking)，届时用户将无法在Portfolio或移动应用中质押、解除质押或查看余额。通过Lido与Rocket Pool的流动性质押 (Liquid Staking) 不受影响，错过期限的验证者质押用户仍可经智能合约取回资金。",
-            "en": "MetaMask will discontinue its in-house Validator Staking and Pooled Staking on Jan. 31, 2027, after which users cannot stake, unstake or view balances in Portfolio or the mobile app. Liquid staking through Lido and Rocket Pool is unaffected, and validator staking customers who miss the deadline can still retrieve funds through the smart contract."
-          },
-          "sources": [
-            {
-              "name": "Crypto Briefing",
-              "url": "https://cryptobriefing.com/metamask-shut-down-validator-pooled-staking/"
-            },
-            {
-              "name": "crypto.news",
-              "url": "https://crypto.news/metamask-staking-shutdown-ethereum-withdrawals/"
-            }
-          ]
-        },
-        {
-          "id": "20261213-sol-etf-week",
-          "category": "solana",
-          "time": "2026-12-12T06:32:14Z",
-          "title": {
-            "zh": "美国现货Solana ETF周净流出1,460万美元，周五零流量",
-            "en": "U.S. Spot Solana ETFs Post $14.6 Million Weekly Outflow, Flat on Friday"
-          },
-          "summary": {
-            "zh": "Farside追踪的七只美国现货Solana ETF (Spot Solana ETF) 上周净流出1,460万美元，周二、周三分别流出1,200万与940万美元，周四小幅回流后周五零流量。自上市以来累计净流入仍约13.84亿美元。",
-            "en": "The seven U.S. spot Solana ETFs tracked by Farside recorded $14.6 million in weekly net withdrawals, with $12 million leaving on Tuesday and $9.4 million on Wednesday, a small Thursday inflow, and zero flows on Friday. Cumulative net inflows since launch stand at about $1.384 billion."
-          },
-          "sources": [
-            {
-              "name": "Coinovel",
-              "url": "https://coinovel.com/index.php/2026/12/12/fidelitys-bitcoin-fund-draws-606-1-million-as-us-crypto-etfs-net-527-million/"
-            },
-            {
-              "name": "Pluang",
-              "url": "https://pluang.com/en/news-feed/etf-solana-catat-arus-bersih-nol-usai-inflow-10-desember"
-            }
-          ]
-        },
-        {
-          "id": "20261213-coinbase-staking",
-          "category": "regulation",
-          "time": "2026-12-11T06:00:20Z",
-          "title": {
-            "zh": "华盛顿州法官裁定Coinbase质押不构成证券，400万美元罚款被撤销",
-            "en": "Washington Judge Rules Coinbase Staking Is Not a Security, Sets Aside $4 Million Fine"
-          },
-          "summary": {
-            "zh": "华盛顿州行政法法官裁定Coinbase的质押服务 (Staking Service) 不构成该州法律下的证券发行，撤销州金融监管部门2023年提出的指控，包括停止令请求与400万美元罚款。该初步命令尚未生效为最终裁决，任何一方可在20天内请求部门主管复审。",
-            "en": "A Washington administrative law judge ruled that Coinbase's staking service does not constitute the offer of a security under state law, setting aside the state regulator's 2023 charges including a cease-and-desist request and a $4 million fine. The initial order is not yet final, and either party has 20 days to petition the department director for review."
-          },
-          "sources": [
-            {
-              "name": "The Block",
-              "url": "https://www.theblock.co/news/business/2026-12-11-washington-coinbase-staking-case-454684"
-            },
-            {
-              "name": "Unchained",
-              "url": "https://unchainedcrypto.com/federal-staking-rule-sinks-washingtons-4-million-case-against-coinbase/"
-            }
-          ]
-        }
-      ]
     }
   ],
-  "updated": "2026-12-26"
+  "updated": "2026-12-27"
 }
