@@ -1,6 +1,287 @@
 {
  "days": [
   {
+   "date": "2026-12-30",
+   "items": [
+    {
+     "id": "20261230-market-majors-pullback",
+     "category": "market",
+     "time": "2026-12-29T22:00:00Z",
+     "title": {
+      "zh": "主要币种周二回落，比特币守在 4.8 万美元附近",
+      "en": "Majors pull back Tuesday as bitcoin holds near $48,000"
+     },
+     "summary": {
+      "zh": "12 月 29 日主要加密货币回吐部分反弹，InflowScan 记比特币 (BTC) 跌 1.8% 至 48,145 美元、以太币 (ETH) 跌 2.2% 至约 1,540 美元、Solana (SOL) 跌 1.2% 至 59.38 美元。Pike News 以 21:00 UTC 为截点的读数方向一致，比特币约 47,936 美元、以太币约 1,535 美元、Solana 约 59.01 美元，恐惧与贪婪指数 (Fear & Greed Index) 为 12，处于极度恐惧区间。",
+      "en": "Major cryptocurrencies gave back part of their rebound on Dec. 29, with InflowScan putting bitcoin down 1.8% at $48,145, ether down 2.2% near $1,540 and solana down 1.2% at $59.38. Pike News readings to 21:00 UTC pointed the same way, with bitcoin near $47,936, ether near $1,535, solana near $59.01 and the Fear & Greed Index at 12."
+     },
+     "sources": [
+      {
+       "name": "InflowScan",
+       "url": "https://inflowscan.com/brief/eod/2026-12-29-btc-closes-48-145-1-8-eth-1-540-2-2-xrp-leads-declines-at-3"
+      },
+      {
+       "name": "Pike News",
+       "url": "https://pike.news/brief/2026-12-29"
+      }
+     ]
+    },
+    {
+     "id": "20261230-market-21shares-closures",
+     "category": "market",
+     "time": "2026-12-29T21:07:00Z",
+     "title": {
+      "zh": "21shares 将关闭三只美国上市加密 ETF，2 月 4 日清算",
+      "en": "21shares to close three US-listed crypto ETFs, liquidating Feb. 4"
+     },
+     "summary": {
+      "zh": "21shares 12 月 29 日宣布关闭并清算三只美国上市基金：以太坊质押 ETF (Ethereum Staking ETF, TETH)、Solana 质押 ETF (Solana Staking ETF, TSOL) 与狗狗币 ETF (Dogecoin ETF, TDOG)，理由是例行产品线审查。三只基金预计 2027 年 1 月 28 日收盘后停止交易，2 月 4 日按资产净值 (NAV) 以现金自动赎回；OnchainBeat 估算三者合计资产约 1,610 万美元。",
+      "en": "21shares said on Dec. 29 it will close and liquidate three US-listed funds — the Ethereum Staking ETF (TETH), Solana Staking ETF (TSOL) and Dogecoin ETF (TDOG) — after a routine review of its US product suite. Trading is expected to end at the close on Jan. 28, 2027, with remaining holders redeemed in cash at net asset value on Feb. 4; OnchainBeat put the three funds at about $16.1 million combined."
+     },
+     "sources": [
+      {
+       "name": "GlobeNewswire",
+       "url": "https://www.globenewswire.com/news-release/2026/12/29/3428234/0/en/21shares-announces-closure-and-liquidation-of-three-u-s-etfs.html"
+      },
+      {
+       "name": "OnchainBeat",
+       "url": "https://onchainbeat.com/news/2026/12/21shares-to-close-its-ethereum-solana-and-dogecoin-etfs/"
+      }
+     ]
+    },
+    {
+     "id": "20261230-solana-save-shutdown",
+     "category": "solana",
+     "time": "2026-12-29T18:00:19Z",
+     "title": {
+      "zh": "Solana 借贷协议 Save 宣布关闭，借款须在 1 月 12 日前偿还",
+      "en": "Solana lender Save to shut down; loans due back by Jan. 12"
+     },
+     "summary": {
+      "zh": "Solana 借贷协议 (Lending Protocol) Save（原 Solend）12 月 29 日宣布运营五年多后关闭，已暂停存款与新增借款，理由是人工智能 (AI) 让发现和利用漏洞更快、更便宜。未偿贷款须在 2027 年 1 月 12 日前偿还，届时仍开放的借款仓位将被关闭；用户可经网站提款至 3 月 1 日，此后只能链上 (Onchain) 提款。此前一天 Save 三个资金池遭攻击，损失约 1 万美元。",
+      "en": "Save, the Solana lending protocol formerly known as Solend, said on Dec. 29 it is shutting down after more than five years, having paused deposits and new borrowing, citing AI making vulnerabilities faster and cheaper to find and exploit. Loans must be repaid before Jan. 12, 2027, when remaining borrow positions will be closed; withdrawals run through its website until Mar. 1 and onchain thereafter. A day earlier, three Save pools were exploited for about $10,000."
+     },
+     "sources": [
+      {
+       "name": "CryptoBriefing",
+       "url": "https://cryptobriefing.com/solana-lending-ai-security-risks-shutdown/"
+      },
+      {
+       "name": "SOLANA·HUB",
+       "url": "https://solanahub.de/en/news/save-solend-abwicklung/"
+      }
+     ]
+    },
+    {
+     "id": "20261230-tech-zcash-hinoki",
+     "category": "tech",
+     "time": "2026-12-29T15:36:00Z",
+     "title": {
+      "zh": "Zcash 公布 Hinoki 升级，目标 1 月为隐私支付换上抗量子证明",
+      "en": "Zcash unveils Hinoki, targeting January for quantum-resistant private-payment proofs"
+     },
+     "summary": {
+      "zh": "Zcash 开发者 12 月 29 日公布 Hinoki，计划随 NU9 升级在 1 月上线，为持有约 440 万枚 ZEC、约占流通量 26% 的 Ironwood 隐私池 (Shielded Pool) 换上基于哈希 (Hash-based) 的抗量子零知识证明 (zk-SNARK)。开发团队称现有资金无需迁移即可继续花费，测试中 Apple M3 Pro 生成支付证明的中位时间约 306 毫秒。相关代码与电路审计已启动，NU9 尚无确切激活日期。",
+      "en": "Zcash developers unveiled Hinoki on Dec. 29, planned for the NU9 upgrade in January, to give the Ironwood shielded pool — holding about 4.4 million ZEC, roughly 26% of circulation — hash-based, quantum-resistant zk-SNARK proofs. The team says existing funds remain spendable without migration, and tests put median proof generation at about 306 milliseconds on an Apple M3 Pro. Audits of the code and circuits have begun, with no fixed NU9 activation date yet."
+     },
+     "sources": [
+      {
+       "name": "CoinDesk",
+       "url": "https://www.coindesk.com/tech/2026/12/29/zcash-unveils-hinoki-upgrade-to-further-protect-private-payments-from-quantum-computers"
+      },
+      {
+       "name": "CoinLaw",
+       "url": "https://coinlaw.io/zcash-hinoki-upgrade-post-quantum-proofs/"
+      }
+     ]
+    },
+    {
+     "id": "20261230-bitcoin-kazakhstan-reserve",
+     "category": "bitcoin",
+     "time": "2026-12-29T14:54:00Z",
+     "title": {
+      "zh": "哈萨克斯坦首个战略挖矿项目开始向国家加密储备输送比特币",
+      "en": "Kazakhstan's first strategic mining project starts sending bitcoin to state reserve"
+     },
+     "summary": {
+      "zh": "哈萨克斯坦副总理 12 月 29 日表示，首个战略挖矿 (Strategic Mining) 项目已经启动，部分本地挖出的比特币正进入国家加密储备 (State Crypto Reserve)，但未披露数量。自愿加入的矿企可获得最长 10 年、价格封顶的电力合同，代价是上交扣除电力与输电成本后剩余数字资产的 10%。官员 9 月曾称储备获拨 7 亿美元、已投资约 2 亿美元，主要经由加密对冲基金。",
+      "en": "Kazakhstan's deputy prime minister said on Dec. 29 that its first strategic mining project has launched, with part of the locally mined bitcoin going into the state crypto reserve, without disclosing the amount. Miners that voluntarily join can secure electricity contracts of up to 10 years at capped prices in exchange for 10% of the digital assets left after electricity and transmission costs. Officials said in September that $700 million had been allocated to the reserve and about $200 million invested, mostly through crypto hedge funds."
+     },
+     "sources": [
+      {
+       "name": "CoinDesk",
+       "url": "https://www.coindesk.com/markets/2026/12/29/kazakhstan-starts-adding-locally-mined-bitcoin-to-state-crypto-reserve"
+      },
+      {
+       "name": "Daily Crypto Briefs",
+       "url": "https://dailycryptobriefs.com/news/kazakhstan-mined-bitcoin-state-reserve/"
+      }
+     ]
+    },
+    {
+     "id": "20261230-market-usdt-dominance",
+     "category": "market",
+     "time": "2026-12-29T12:32:21Z",
+     "title": {
+      "zh": "USDT 市占率连续 27 天高于 9%，创历史最长纪录",
+      "en": "USDT dominance holds above 9% for a record 27th day"
+     },
+     "summary": {
+      "zh": "CoinDesk 数据显示，USDT 占加密市场总市值的比例 (Dominance) 截至 12 月 29 日已连续 27 天高于 9%，为有记录以来最长；OnchainBeat 以 CoinMarketCap 数据独立计算，12 月 28 日收盘为 9.52%，连续第 26 个收盘高于该水平。与此同时 USDT 流通量降至约 1,691 亿美元，30 天约降 2.5%，显示占比上升主要源于整体市场收缩快于 USDT 本身。",
+      "en": "USDT's share of total crypto market capitalization held above 9% for a record 27 straight days through Dec. 29, according to CoinDesk data. OnchainBeat, calculating independently from CoinMarketCap data, put the share at 9.52% at the Dec. 28 close, the 26th consecutive close above that level. USDT supply meanwhile fell to about $169.1 billion, down roughly 2.5% in 30 days, so the rising share mainly reflects the wider market shrinking faster than USDT itself."
+     },
+     "sources": [
+      {
+       "name": "CoinDesk",
+       "url": "https://www.coindesk.com/markets/2026/12/29/usdt-s-share-of-the-crypto-market-hits-a-record-streak-and-that-s-a-bad-sign-for-bitcoin"
+      },
+      {
+       "name": "OnchainBeat",
+       "url": "https://onchainbeat.com/news/2026/12/usdt-s-share-of-crypto-holds-above-9-for-record-stretch/"
+      }
+     ]
+    },
+    {
+     "id": "20261230-solana-network-health",
+     "category": "solana",
+     "time": "2026-12-29T11:35:00Z",
+     "title": {
+      "zh": "Solana 基金会年度报告：2026 年稳定币转账超 6 万亿美元",
+      "en": "Solana Foundation: stablecoin transfers topped $6 trillion in 2026"
+     },
+     "summary": {
+      "zh": "Solana 基金会 (Solana Foundation) 12 月 28 日发布 2026 年网络健康报告 (Network Health Report)，称全年稳定币转账超过 6 万亿美元、代币化真实世界资产 (Tokenized RWA) 突破 50 亿美元，网络自 2024 年 2 月以来保持 100% 在线率 (Uptime)。报告为基金会自有统计，另称 8 月非投票交易 (Non-vote Transactions) 达 52 亿笔、单日纪录 2.171 亿笔，应用全年收入约 13 亿美元。",
+      "en": "The Solana Foundation published its 2026 Network Health Report on Dec. 28, saying stablecoin transfers topped $6 trillion for the year, tokenized real-world assets passed $5 billion, and the network has run at 100% uptime since February 2024. The figures are the foundation's own; it also counted 5.2 billion non-vote transactions in August, a single-day record of 217.1 million, and about $1.3 billion in app revenue for 2026."
+     },
+     "sources": [
+      {
+       "name": "Solana Foundation",
+       "url": "https://solana.com/news/solana-2026-year-in-review-and-network-health-report-summary"
+      },
+      {
+       "name": "Finwire",
+       "url": "https://finwire.io/news/crypto-news/solana-stablecoin-transfers-top-6-trillion-in-2026-as-uptime-hits-100"
+      }
+     ]
+    },
+    {
+     "id": "20261230-regulation-clarity-stalled",
+     "category": "regulation",
+     "time": "2026-12-29T08:00:00Z",
+     "title": {
+      "zh": "CLARITY 法案停滞将随本届国会失效，稳定币规则先行落地",
+      "en": "CLARITY Act to expire with this Congress as stablecoin rules move first"
+     },
+     "summary": {
+      "zh": "截至 12 月 29 日，美国国会仍未就证券交易委员会 (SEC) 与商品期货交易委员会 (CFTC) 如何划分加密市场监管达成一致，CLARITY 法案 9 月在参议院推进投票中以 49 比 50 受阻、未达 60 票门槛，将随本届国会结束而失效。与之相对，《GENIUS 法案》(GENIUS Act) 已成法律并将于 2027 年 1 月 18 日生效，货币监理署 (OCC) 与联邦存款保险公司 (FDIC) 已先后发布最终规则。新一届国会 1 月 3 日就任后，市场结构立法须重新提出。",
+      "en": "As of Dec. 29, Congress had not settled how the SEC and CFTC should divide US crypto market oversight, and the CLARITY Act — blocked in a 49-50 Senate procedural vote in September, short of the 60 needed — will expire when the current Congress ends. By contrast, the GENIUS Act is already law and takes effect Jan. 18, 2027, with the OCC and FDIC having issued final stablecoin rules. Market-structure legislation would have to start again when the new Congress convenes on Jan. 3."
+     },
+     "sources": [
+      {
+       "name": "Crypto Lived",
+       "url": "https://cryptolived.com/2026/12/29/senate-stalls-on-crypto-market-oversight-as-regulators-finalize-stablecoin-rules/"
+      },
+      {
+       "name": "Block Beacon Chain",
+       "url": "https://blockbeaconchain.com/2026/12/29/clarity-act-remains-stalled-as-us-regulators-set-rules-for-tokenized-stocks-and-stablecoins/"
+      }
+     ]
+    },
+    {
+     "id": "20261230-ethereum-orb-devnet",
+     "category": "ethereum",
+     "time": "2026-12-29T00:59:48Z",
+     "title": {
+      "zh": "以太坊 orb-devnet-1 上线，45,216 个模拟验证者测试抗量子签名",
+      "en": "Ethereum orb-devnet-1 launches with 45,216 simulated validators testing post-quantum signatures"
+     },
+     "summary": {
+      "zh": "以太坊开发者 12 月 28 日 14:01 UTC 启动测试网 (Devnet) orb-devnet-1，以 8 个共识客户端 (Consensus Clients)、51 个节点和 45,216 个验证者、2,280 万枚模拟质押 ETH，测试 PQ Orbit 设计与抗量子签名 leanXMSS。质押为模拟数值，不涉及真实资金，主网 (Mainnet) 不受影响；该轮重点是跨客户端性能数据，为计划中的 Izar 升级做准备，Izar 尚无确切日期。",
+      "en": "Ethereum developers launched the orb-devnet-1 test network at about 14:01 UTC on Dec. 28, running eight consensus clients across 51 nodes with 45,216 validators and 22.8 million ETH staked in simulation to test the PQ Orbit design and quantum-resistant leanXMSS signatures. The stake is simulated, no real funds are at risk and mainnet is unchanged; the round focuses on cross-client performance data ahead of the planned Izar upgrade, which has no fixed date."
+     },
+     "sources": [
+      {
+       "name": "CryptoBriefing",
+       "url": "https://cryptobriefing.com/ethereum-orb-devnet-1-post-quantum-testnet/"
+      },
+      {
+       "name": "MaxBit",
+       "url": "https://maxbit.cc/news/ethereum-orb-devnet-1-post-quantum-validators"
+      }
+     ]
+    },
+    {
+     "id": "20261230-regulation-korea-quantum",
+     "category": "regulation",
+     "time": "2026-12-28T21:30:00Z",
+     "title": {
+      "zh": "韩国计划 2027 年下半年把量子风险纳入加密上币审查",
+      "en": "South Korea plans quantum-risk checks in crypto listing reviews from H2 2027"
+     },
+     "summary": {
+      "zh": "韩国金融服务委员会 (FSC) 12 月 28 日公布后量子密码 (Post-Quantum Cryptography, PQC) 转型计划，拟自 2027 年下半年起在交易所上币审查 (Listing Review) 中评估项目私钥 (Private Key) 防护与抗量子迁移路线图，并披露相关安全信息。措施先经数字资产交易所联盟 (DAXA) 修订自律准则推行，尚非法律；钱包公钥暴露 (Public-key Exposure) 指引计划 2027 年二季度修订，服务商自四季度起逐步采用 PQC。",
+      "en": "South Korea's Financial Services Commission released a post-quantum cryptography transition plan on Dec. 28 that would add private-key safeguards and quantum-migration roadmaps to exchange listing reviews from the second half of 2027, with the security information disclosed to investors. The checks would come first through self-regulation, via revised DAXA listing guidelines, rather than law; wallet guidance to limit public-key exposure is planned for Q2 2027, with providers adopting PQC from Q4."
+     },
+     "sources": [
+      {
+       "name": "Cointelegraph",
+       "url": "https://cointelegraph.com/news/south-korea-quantum-risk-checks-crypto-listings-2027"
+      },
+      {
+       "name": "CoinMarketCap",
+       "url": "https://coinmarketcap.com/academy/article/south-korea-quantum-risk-crypto-listing-reviews"
+      }
+     ]
+    },
+    {
+     "id": "20261230-ethereum-ethena-usat",
+     "category": "ethereum",
+     "time": "2026-12-28T20:45:00Z",
+     "title": {
+      "zh": "Ethena 将 USAT 纳入 USDe 储备资产，风险审查建议先限 1 亿美元",
+      "en": "Ethena adds USAT to USDe backing; risk review advises $100 million cap"
+     },
+     "summary": {
+      "zh": "Ethena 12 月 28 日表示，由 Anchorage Digital Bank 发行的美元稳定币 USAT 现可用于铸造、赎回并作为合成美元 (Synthetic Dollar) USDe 的储备资产 (Backing Asset)。其风险委员会成员 Kairos Research 的审查支持纳入，但建议初期持有不超过 1 亿美元，理由是 USAT 在各交易场所接近 1 美元可售规模仅约 600 万至 700 万美元、储备集中度高；该上限约占 USDe 流通量 2%、USAT 总量约 47%。",
+      "en": "Ethena said on Dec. 28 that USAT, the dollar stablecoin issued by Anchorage Digital Bank, can now be used to mint, redeem and back its synthetic dollar USDe. A review by Kairos Research for Ethena's Risk Committee supported the addition but advised holding no more than $100 million at first, citing only about $6 million to $7 million of USAT sellable near $1 across venues and concentrated reserves; the cap equals about 2% of USDe supply and roughly 47% of all USAT."
+     },
+     "sources": [
+      {
+       "name": "Unchained",
+       "url": "https://unchainedcrypto.com/ethena-adds-tethers-usat-to-the-assets-backing-its-5-billion-stablecoin/"
+      },
+      {
+       "name": "OnchainBeat",
+       "url": "https://onchainbeat.com/news/2026/12/ethena-adds-usat-as-usde-backing-review-advises-100m-cap/"
+      }
+     ]
+    },
+    {
+     "id": "20261230-bitcoin-strive-buy",
+     "category": "bitcoin",
+     "time": "2026-12-28T15:58:28Z",
+     "title": {
+      "zh": "Strive 再买 94 枚比特币，持仓升至 44,444 枚",
+      "en": "Strive buys 94 more bitcoin, lifting holdings to 44,444 BTC"
+     },
+     "summary": {
+      "zh": "Strive 12 月 28 日提交的 8-K 文件显示，公司 12 月 19 日至 24 日以平均约 48,344 美元买入 94 枚比特币，总持仓升至 44,444 枚，仍为第二大上市公司比特币持有者。同期公司经市价发行 (At-the-Market Offering) 售股筹得约 2,673 万美元，现金及等价物增至约 4.39 亿美元。最大持有者 Strategy 同期未买入比特币。",
+      "en": "Strive's Dec. 28 Form 8-K showed it bought 94 bitcoin between Dec. 19 and 24 at an average of about $48,344, lifting holdings to 44,444 BTC as the second-largest public-company holder. Over a similar period it raised about $26.7 million selling common shares at the market, with cash and equivalents rising to about $439 million. Strategy, the largest holder, bought no bitcoin in the same stretch."
+     },
+     "sources": [
+      {
+       "name": "Bitcoin Magazine",
+       "url": "https://bitcoinmagazine.com/news/strive-asst-buys-94-bitcoin-at-48344"
+      },
+      {
+       "name": "The Block",
+       "url": "https://www.theblock.co/news/markets/2026-12-28-strategy-skips-bitcoin-purchases-spends-243-million-strc-buyback-strive-adds-94-btc-457923"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-12-29",
    "items": [
     {
@@ -3641,288 +3922,7 @@
      ]
     }
    ]
-  },
-  {
-   "date": "2026-12-16",
-   "items": [
-    {
-     "id": "20261216-metaplanet-coinbase",
-     "category": "bitcoin",
-     "time": "2026-12-15T22:47:14Z",
-     "title": {
-      "zh": "Metaplanet再转8,410枚BTC至Coinbase Prime，累计净存入达持仓52%，出售未确认",
-      "en": "Metaplanet Sends Another 8,410 BTC to Coinbase Prime, Net Deposits Reach 52% of Holdings, No Sale Confirmed"
-     },
-     "summary": {
-      "zh": "链上数据显示，日本比特币财库公司 (Bitcoin Treasury Company) Metaplanet于12月14日至15日向Coinbase Prime转入8,410枚BTC，价值约3.845亿美元，自12月3日以来净存入约21,900枚，占其披露持仓约41,900枚的52%。该规模约为公司12月4日披露的约15%出售指引（约6,600枚）的3.3倍，但公司尚未确认任何出售，此前类似转移曾被描述为托管安排 (Custody Arrangement) 且币最终返回。",
-      "en": "On-chain data show Metaplanet moved 8,410 BTC worth about $384.5 million to Coinbase Prime on Dec. 14-15, lifting net deposits since Dec. 3 to about 21,900 BTC, or 52% of its disclosed 41,900 BTC holdings. That is roughly 3.3 times the roughly 15% sale guideline (about 6,600 BTC) in its Dec. 4 disclosure, but no sale has been confirmed and similar earlier transfers were described as custody moves that later returned."
-     },
-     "sources": [
-      {
-       "name": "COINOTAG",
-       "url": "https://en.coinotag.com/metaplanet-bitcoin-btc-coinbase-prime-sales-unconfirmed"
-      },
-      {
-       "name": "Coinovel",
-       "url": "https://coinovel.com/index.php/2026/12/15/metaplanet-sends-8410-btc-to-coinbase-prime-but-no-sale-is-confirmed/"
-      }
-     ]
-    },
-    {
-     "id": "20261216-glamsterdam-hoodi",
-     "category": "ethereum",
-     "time": "2026-12-15T22:30:00Z",
-     "title": {
-      "zh": "以太坊Glamsterdam升级在Hoodi测试网上线，主网日期仍未定",
-      "en": "Ethereum's Glamsterdam Upgrade Goes Live on Hoodi Testnet, Mainnet Date Still Undecided"
-     },
-     "summary": {
-      "zh": "以太坊 (Ethereum) Glamsterdam升级于12月15日19:12 UTC在Hoodi测试网 (Testnet) 激活，这是主网 (Mainnet) 前最后一个公开测试网，区块Gas上限 (Gas Limit) 同步升至2亿。升级核心为协议内提议者-构建者分离 (Enshrined Proposer-Builder Separation) 与区块级访问列表 (Block-Level Access Lists)，并重定价新建状态成本；以太坊基金会表示主网激活日期尚未决定，首批纪元出现较多漏块与投票参与率下降，后续表现仍待观察。",
-      "en": "Ethereum's Glamsterdam upgrade activated on the Hoodi testnet at 19:12 UTC on Dec. 15, the last public testnet before mainnet, with the block gas limit rising to 200 million at the same epoch. Its headline features are enshrined proposer-builder separation and block-level access lists, plus repriced state-creation costs; the Ethereum Foundation says the mainnet date is not yet decided, and early epochs showed more missed proposals and lower voting participation."
-     },
-     "sources": [
-      {
-       "name": "CoinMarketCap",
-       "url": "https://coinmarketcap.com/academy/article/ethereum-glamsterdam-live-hoodi-testnet"
-      },
-      {
-       "name": "CryptoNews",
-       "url": "https://cryptonews.mobile/news/ethereum-glamsterdam-hoodi-testnet-activation"
-      }
-     ]
-    },
-    {
-     "id": "20261216-etf-outflows",
-     "category": "bitcoin",
-     "time": "2026-12-15T18:55:48Z",
-     "title": {
-      "zh": "美国比特币现货ETF三日净流出5.27亿美元，12月累计流出约10.9亿美元",
-      "en": "U.S. Spot Bitcoin ETFs Post $527 Million in Outflows Over Three Sessions, December Total Near $1.09 Billion"
-     },
-     "summary": {
-      "zh": "据Farside Investors数据，美国比特币现货ETF (Spot Bitcoin ETF) 在截至12月14日的三个交易日净流出5.27亿美元，其中12月14日单日流出约2.89亿美元，逆转了12月8日至9日5.953亿美元的净流入。单日流出以贝莱德IBIT约1.539亿美元与富达FBTC约1.1536亿美元为主，12月累计净流出约10.9亿美元。",
-      "en": "U.S. spot Bitcoin ETFs recorded $527 million in net outflows over the three trading sessions through Dec. 14, according to Farside Investors, including about $289 million on Dec. 14 alone, reversing $595.3 million of inflows on Dec. 8-9. BlackRock's IBIT (about $153.9 million) and Fidelity's FBTC (about $115.36 million) led the single-day outflows, bringing December's net outflows to roughly $1.09 billion."
-     },
-     "sources": [
-      {
-       "name": "CoinSleuth",
-       "url": "https://coinsleuth.net/2026/12/15/bitcoin-slips-back-to-45175-as-u-s-spot-etfs-post-527-million-in-outflows/"
-      },
-      {
-       "name": "MyXmr",
-       "url": "https://myxmr.com/en/news/bitcoin-etf-exodus-deepens-289m"
-      }
-     ]
-    },
-    {
-     "id": "20261216-cfx-solana-ledger",
-     "category": "solana",
-     "time": "2026-12-15T18:25:46Z",
-     "title": {
-      "zh": "CFX跨银行美元支付网络在Solana记账约30亿美元，资金仍存于受监管银行",
-      "en": "CFX Multi-Bank Dollar Payments Network Records About $3 Billion on Solana While Funds Stay in Regulated Banks"
-     },
-     "summary": {
-      "zh": "Solana披露，CFX的跨银行美元支付网络将客户资金账本 (Ledger) 记录在Solana链上、由Utila管理授权，美元本身仍存于美国受监管合作银行。自2025年1月以来该网络处理银行存取款逾10亿美元、链上记账约30亿美元，客户资金逾1亿美元；2026年初一家合作银行被关闭时，网络运行与客户活动未受中断。",
-      "en": "Solana said CFX's multi-bank U.S. dollar payments network keeps its customer-funds ledger on Solana, governed by Utila, while the dollars themselves remain at regulated U.S. partner banks. Since January 2025 the network has processed over $1 billion in bank deposits and withdrawals and about $3 billion in on-chain ledgering, with over $100 million in customer funds placed, and it kept operating without interruption when a partner bank closed in early 2026."
-     },
-     "sources": [
-      {
-       "name": "Solana",
-       "url": "https://solana.com/news/cfx-utila-tokenized-deposits"
-      },
-      {
-       "name": "Traders Union",
-       "url": "https://tradersunion.com/news/cryptocurrency-news/show/4718350-cfx-multi-bank-payments-network/"
-      }
-     ]
-    },
-    {
-     "id": "20261216-realized-losses",
-     "category": "bitcoin",
-     "time": "2026-12-15T16:54:43Z",
-     "title": {
-      "zh": "比特币七日平均已实现亏损达每日51.5亿美元，为2016年以来最高",
-      "en": "Bitcoin Seven-Day Average Realized Losses Hit Record $5.15 Billion a Day, Highest Since 2016"
-     },
-     "summary": {
-      "zh": "CEX.IO报告显示，截至12月9日的七日平均已实现亏损 (Realized Losses) 达每日51.5亿美元，为CryptoQuant自2016年有数据以来最高；12月7日至13日一周投资者实现亏损257亿美元，而实现利润仅70亿美元。近99%的已实现亏损来自近两年内购入的币，长期持有者以平均低于买入价约25%的价格卖出，为2023年初以来最深。",
-      "en": "Bitcoin's seven-day average of realized losses reached $5.15 billion a day for the week ending Dec. 9, the highest in CryptoQuant data going back to 2016, according to CEX.IO. Investors realized $25.7 billion in losses during Dec. 7-13 against just $7 billion in profits, with close to 99% of losses from coins acquired within the last two years and long-term holders selling at an average of about 25% below purchase price, the deepest since early 2023."
-     },
-     "sources": [
-      {
-       "name": "Anadolu Agency",
-       "url": "https://www.aa.com.tr/en/economy/bitcoins-average-daily-realized-losses-hit-record-515b-highest-since-2016/4160369"
-      },
-      {
-       "name": "Crypto Briefing",
-       "url": "https://cryptobriefing.com/bitcoin-realized-losses-record-5-15-billion/"
-      }
-     ]
-    },
-    {
-     "id": "20261216-solana-hacks",
-     "category": "solana",
-     "time": "2026-12-15T16:09:06Z",
-     "title": {
-      "zh": "Solana生态十天内五起攻击损失约650万美元，Hylo闪电贷漏洞占大头",
-      "en": "Five Solana Project Hacks Cost About $6.5 Million in Ten Days, Hylo Flash-Loan Exploit Largest"
-     },
-     "summary": {
-      "zh": "Protos统计，过去十天Solana生态五起攻击合计损失约650万美元，其中12月11日Hylo的闪电贷 (Flash Loan) 漏洞使986万枚hyUSD脱锚，攻击者获利约519万美元，该漏洞曾在7月审计中被评为低风险。其余包括GMX约42万美元净损失、12月14日Omnipair约16.5万美元与Lavarage约25万美元，以及12月7日Latitude服务器入侵致56个账户被盗约12.3万美元。",
-      "en": "Five attacks on Solana projects over ten days totaled around $6.5 million in losses, Protos reported, led by the Dec. 11 Hylo flash-loan exploit that depegged 9.86 million hyUSD and netted the attacker about $5.19 million from a flaw an auditor had rated low risk in July. Other incidents included about $420,000 in net GMX losses, Omnipair ($165,000) and Lavarage ($250,000) on Dec. 14, and 56 accounts drained of about $123,000 after the Dec. 7 Latitude server breach."
-     },
-     "sources": [
-      {
-       "name": "Protos",
-       "url": "https://protos.com/solana-hacking-spree-sees-over-6m-stolen-during-past-ten-days/"
-      },
-      {
-       "name": "Gate News",
-       "url": "https://www.Gate.io/news/detail/five-solana-protocol-hacks-cause-65m-in-losses-in-10-days-hylos-519m-26298627"
-      }
-     ]
-    },
-    {
-     "id": "20261216-coinbase-perps",
-     "category": "market",
-     "time": "2026-12-15T13:45:58Z",
-     "title": {
-      "zh": "Coinbase将于12月16日上线天然气、TQQQ/SQQQ及7只美股永续合约（美国境外）",
-      "en": "Coinbase to Open Natural Gas, TQQQ/SQQQ and Seven Stock Perpetuals on Dec. 16 Outside the U.S."
-     },
-     "summary": {
-      "zh": "Coinbase宣布将于12月16日12:00 UTC起上线天然气、三倍做多/做空纳斯达克100的TQQQ与SQQQ，以及AXTI、COHR、CRWD、IREN、NET、PANW、QCOM七只美股的永续合约 (Perpetual Futures)，在Coinbase、Coinbase Advanced与Deribit面向符合资格地区交易者。该批合约以USDC结算、无到期日，仅面向美国境外用户，与12月14日美国境内受CFTC监管的股票永续产品不同。",
-      "en": "Coinbase said perpetual futures on natural gas, the triple-leveraged Nasdaq-100 ETFs TQQQ and SQQQ, and seven U.S. stocks (AXTI, COHR, CRWD, IREN, NET, PANW, QCOM) go live on Dec. 16 on or after 12:00 UTC on Coinbase, Coinbase Advanced and Deribit in eligible jurisdictions. The USDC-settled, no-expiry contracts are offered only outside the United States, unlike the CFTC-regulated U.S. stock perpetuals launched Dec. 14."
-     },
-     "sources": [
-      {
-       "name": "Crypto Bulletin",
-       "url": "https://cryptobulletin.info/coinbase-natural-gas-tqqq-stock-perps-dec-16/"
-      },
-      {
-       "name": "Cointime",
-       "url": "https://cointime.cloud/en/post/71298.html"
-      }
-     ]
-    },
-    {
-     "id": "20261216-bittensor-pq",
-     "category": "tech",
-     "time": "2026-12-15T13:03:00Z",
-     "title": {
-      "zh": "Bittensor将于12月17日切换共识密钥至后量子密码，冻结开关引发中心化争议",
-      "en": "Bittensor to Switch Consensus Keys to Post-Quantum Cryptography on Dec. 17 as Freeze Switch Raises Centralization Questions"
-     },
-     "summary": {
-      "zh": "Bittensor计划于12月17日22:00 UTC将出块与最终性共识密钥 (Consensus Keys) 切换至后量子密码 (Post-Quantum Cryptography)，节点运营者须提前升级至v501，TAO持有者无需操作，个人钱包仍默认使用旧签名。12月10日升级同时引入由最高权限root控制的旧账户支出冻结开关 (Freeze Switch) 与密钥替换恢复路径，其治理集中度与未经审计的恢复代码引发讨论，冻结目前未启用且无激活日期。",
-      "en": "Bittensor plans to switch its block-production and finality consensus keys to post-quantum cryptography at 22:00 UTC on Dec. 17, requiring node operators to run v501 beforehand while TAO holders need take no action and wallets keep legacy signatures by default. The Dec. 10 upgrade also added a root-controlled freeze switch for legacy accounts and a key-replacement recovery path, raising centralization questions over governance control and unaudited recovery code; the freeze is not active and has no activation date."
-     },
-     "sources": [
-      {
-       "name": "CryptoNews.net",
-       "url": "https://cryptonews.net/news/altcoins/33901761/"
-      },
-      {
-       "name": "Bitrue",
-       "url": "https://www.bitrue.com/blog/bittensor-tao-quantum-resistant-upgrade"
-      }
-     ]
-    },
-    {
-     "id": "20261216-velocity-winddown",
-     "category": "solana",
-     "time": "2026-12-15T10:15:00Z",
-     "title": {
-      "zh": "Drift重建的Solana永续交易所Velocity宣布关闭，12月31日下线",
-      "en": "Velocity, Drift's Rebuilt Solana Perpetuals Exchange, to Shut Down Dec. 31"
-     },
-     "summary": {
-      "zh": "Drift在4月遭约2.85亿美元攻击后重建的Solana永续合约交易所 (Perpetuals Exchange) Velocity宣布有序关闭：12月16日14:00 UTC起进入只减仓模式 (Reduce-Only)，应用12月31日00:00 UTC下线，剩余仓位与余额于2027年1月1日至7日结算返还。团队称交易量长期低于维持运营所需，近1.5亿美元的合作伙伴恢复包因收入未达标而未部署；Drift基金会与DFX恢复池继续运作。",
-      "en": "Velocity, the Solana perpetuals exchange Drift rebuilt after April's roughly $285 million exploit, announced an orderly wind-down: reduce-only mode from 14:00 UTC on Dec. 16, the app offline at 00:00 UTC on Dec. 31, and remaining positions and balances settled back to wallets between Jan. 1 and 7, 2027. The team said trading stayed below what the venue needs to sustain itself and the up-to-nearly-$150 million partner recovery package was never deployed because revenue fell short; the Drift Foundation and DFX recovery pool continue."
-     },
-     "sources": [
-      {
-       "name": "Unchained",
-       "url": "https://unchainedcrypto.com/drifts-relaunched-exchange-velocity-is-shutting-down-on-dec-31/"
-      },
-      {
-       "name": "Bankless",
-       "url": "https://www.bankless.com/read/news/velocity-winds-down-solana-perps-exchange-once-known-as-drift"
-      }
-     ]
-    },
-    {
-     "id": "20261216-market-slide",
-     "category": "market",
-     "time": "2026-12-15T06:53:00Z",
-     "title": {
-      "zh": "比特币跌破4.4万美元，美元指数站上106、中国数据疲弱加剧抛售",
-      "en": "Bitcoin Falls Below $44,000 as Dollar Index Tops 106 and Weak China Data Weigh on Risk Assets"
-     },
-     "summary": {
-      "zh": "比特币12月15日一度跌至约43,700美元，自UTC午夜跌逾4%，较12月9日近51,000美元高点明显回落；美元指数 (Dollar Index, DXY) 自2025年3月以来首次站上106，本季涨幅4.43%，中国11月工业产出与零售销售均逊于预期。以太坊同日跌至约1,376美元，比特币30天跌幅约30.8%，较2025年10月纪录高点低约64%。",
-      "en": "Bitcoin fell to about $43,700 on Dec. 15, down more than 4% since midnight UTC and well below its near-$51,000 high on Dec. 9, as the Dollar Index topped 106 for the first time since March 2025 with a 4.43% quarter-to-date gain and China's November industrial output and retail sales missed forecasts. Ether slid to about $1,376 the same day, while bitcoin's 30-day decline reached about 30.8%, roughly 64% below its October 2025 record."
-     },
-     "sources": [
-      {
-       "name": "CoinDesk",
-       "url": "https://www.coindesk.com/markets/2026/12/15/bitcoin-slips-below-usd45-000-as-the-dollar-wrecking-ball-rally-continues-china-adds-to-bad-news"
-      },
-      {
-       "name": "The Economic Times",
-       "url": "https://economictimes.indiatimes.com/world/business/btc-price-crash-bitcoin-has-fallen-more-than-30-in-a-single-month-how-that-compares-to-past-crypto-crashes-and-what-followed-them/articleshow/136756800.cms"
-      }
-     ]
-    },
-    {
-     "id": "20261216-cftc-roundtable",
-     "category": "regulation",
-     "time": "2026-12-15T00:13:39Z",
-     "title": {
-      "zh": "美国CFTC举行24/7衍生品交易圆桌会，讨论资产代币化与保证金制度",
-      "en": "U.S. CFTC Holds Industry Roundtable on 24/7 Derivatives Trading, Tokenization and Margin Rules"
-     },
-     "summary": {
-      "zh": "美国商品期货交易委员会 (CFTC) 于美东时间12月15日下午举行行业圆桌会，讨论衍生品市场转向24/7全天候交易的可行性，议题包括隔夜与周末交易、资产代币化 (Asset Tokenization)、保证金制度 (Margin Rules)、基础设施与人员配置。主席Michael S. Selig表示将结合不同市场与资产类别特点推进创新并征求行业意见；该会议为听取意见性质，未宣布新规则。",
-      "en": "The U.S. Commodity Futures Trading Commission held an industry roundtable on the afternoon of Dec. 15 Eastern Time on the feasibility of moving derivatives markets to 24/7 trading, covering overnight and weekend trading, asset tokenization, margin rules, infrastructure and staffing readiness. Chair Michael S. Selig said the agency would advance innovation accounting for different markets and asset classes and sought industry input; the session was for discussion and announced no new rule."
-     },
-     "sources": [
-      {
-       "name": "ChainCatcher",
-       "url": "https://www.chaincatcher.com/en/article/2312936"
-      },
-      {
-       "name": "Gate News",
-       "url": "https://www.gate.com/news/detail/cftc-to-hold-industry-roundtable-on-247-derivatives-trading-and-asset-26279054"
-      }
-     ]
-    },
-    {
-     "id": "20261216-etherscan-breach",
-     "category": "ethereum",
-     "time": "2026-12-14T06:17:00Z",
-     "title": {
-      "zh": "Etherscan披露部分服务器遭微软IIS漏洞入侵，范围仍在调查",
-      "en": "Etherscan Discloses Some Servers Breached via Microsoft IIS Flaws, Scope Still Under Investigation"
-     },
-     "summary": {
-      "zh": "以太坊区块浏览器 (Block Explorer) Etherscan于12月14日披露，攻击者利用微软ASP.NET与IIS的两个漏洞NemesIIS与IIS2Bleed入侵了其部分服务器，公司已打补丁、轮换密钥与凭据并加固基础设施。Etherscan不托管用户资金，但受影响服务器数量、入侵时间及账户数据或API密钥是否被触及仍未公布，公司提醒用户警惕钓鱼 (Phishing) 邮件与假冒网站。",
-      "en": "Ethereum block explorer Etherscan disclosed on Dec. 14 that attackers exploited two Microsoft ASP.NET and IIS flaws, NemesIIS and IIS2Bleed, on some of its servers, and said it has applied patches, rotated keys and credentials and hardened its infrastructure. Etherscan does not custody user funds, but the number of servers affected, when the intrusion began and whether account data or API keys were accessed remain undisclosed, and users were warned about phishing emails and impersonation sites."
-     },
-     "sources": [
-      {
-       "name": "Coindaro",
-       "url": "https://www.coindaro.com/etherscan-server-breach-microsoft-flaws/"
-      },
-      {
-       "name": "ShadowMap",
-       "url": "https://shadowmap.com/threat-intel/etherscan-breach-aspnet-iis-flaws/"
-      }
-     ]
-    }
-   ]
   }
  ],
- "updated": "2026-12-29"
+ "updated": "2026-12-30"
 }
