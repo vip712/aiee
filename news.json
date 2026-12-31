@@ -1,6 +1,287 @@
 {
  "days": [
   {
+   "date": "2027-01-01",
+   "items": [
+    {
+     "category": "ethereum",
+     "id": "20270101-ethereum-etf-inflow",
+     "sources": [
+      {
+       "name": "The Cryptonomist",
+       "url": "https://en.cryptonomist.ch/2026/12/31/ethereum-etf-outflows/"
+      },
+      {
+       "name": "The Crossover",
+       "url": "https://thecrossover.io/p/investors-took-42-million-from-blackrock-s-staking-ether-fund"
+      }
+     ],
+     "summary": {
+      "en": "US spot ether ETFs took in $21.9 million on Dec. 30, ending two sessions of outflows, as BlackRock's ETHA drew $56.4 million while its staking fund ETHB shed $41.8 million, its largest one-day withdrawal. From Dec. 1 to 30 the group still lost a net $199 million, far less than November's $1.49 billion.",
+      "zh": "美国以太坊现货ETF (Spot Ether ETF) 12月30日净流入2,190万美元，结束连续两个交易日净流出；贝莱德ETHA流入5,640万美元，其质押型基金 (Staking ETF) ETHB则流出4,180万美元，为该基金上市以来最大单日流出。12月1日至30日该组基金累计仍净流出1.99亿美元，远低于11月的14.9亿美元。"
+     },
+     "time": "2026-12-31T19:39:00Z",
+     "title": {
+      "en": "Ether spot ETFs return to $21.9M inflow as BlackRock funds diverge",
+      "zh": "以太坊现货ETF转净流入2,190万美元，贝莱德两只基金方向相反"
+     }
+    },
+    {
+     "category": "solana",
+     "id": "20270101-solana-ten-red-months",
+     "sources": [
+      {
+       "name": "Coindoo",
+       "url": "https://coindoo.com/solana-faces-record-ten-losing-months-in-rough-2026-run/"
+      },
+      {
+       "name": "TradingNEWS",
+       "url": "https://www.tradingnews.com/news/solana-sol-usd-climbs-to-62-49-etfs-add-5-4m-66-89-usd-target-hinges-on-65"
+      }
+     ],
+     "summary": {
+      "en": "Solana traded near $59.30 on the evening of Dec. 31, down about 18% in December and roughly half for 2026, with ten losing months, the most in its history. US spot Solana ETFs meanwhile took in $5.41 million on Dec. 30, all of it into Bitwise's BSOL.",
+      "zh": "Solana (SOL) 12月31日晚间约报59.30美元，12月跌幅约18%，全年十个月收跌，为其历史上最多；全年跌幅约50%。与此同时，美国Solana现货ETF (Spot Solana ETF) 12月30日净流入541万美元，全部进入Bitwise的BSOL。"
+     },
+     "time": "2026-12-31T19:19:00Z",
+     "title": {
+      "en": "Solana ends 2026 down about half with a record ten losing months",
+      "zh": "Solana全年约腰斩，2026年十个月收跌创纪录"
+     }
+    },
+    {
+     "category": "ethereum",
+     "id": "20270101-ethereum-lido-stvaults",
+     "sources": [
+      {
+       "name": "OnchainBeat",
+       "url": "https://onchainbeat.com/news/2026/12/lido-contributors-propose-closing-stvaults-before-izar/"
+      },
+      {
+       "name": "Lido Research",
+       "url": "https://research.lido.fi/t/wind-down-stvaults/12360"
+      }
+     ],
+     "summary": {
+      "en": "Lido contributors propose winding down stVaults, which hold about 16,140 ETH, before Ethereum's Izar upgrade because vault contracts cannot register post-quantum keys from the withdrawal address as required. Operators are urged to request validator exits by Jan. 6, 2027 rather than wait for the DAO vote starting Jan. 4; Izar's date is unconfirmed and the timeline assumes Jan. 31.",
+      "zh": "Lido贡献者提议在以太坊Izar升级前关闭持有约16,140枚ETH的stVaults，因金库合约无法按新规从提款地址注册后量子密钥 (Post-Quantum Key)。贡献者建议节点运营商在2027年1月6日前申请验证者退出 (Validator Exit)，不要等待1月4日开始的DAO投票；Izar日期尚未确认，时间表暂按1月31日假设。"
+     },
+     "time": "2026-12-31T18:34:00Z",
+     "title": {
+      "en": "Lido moves to wind down stVaults ahead of Izar, urges exits by Jan. 6",
+      "zh": "Lido拟关闭stVaults，敦促验证者1月6日前申请退出"
+     }
+    },
+    {
+     "category": "market",
+     "id": "20270101-market-btc-year-end",
+     "sources": [
+      {
+       "name": "Bitcoin Insider",
+       "url": "https://www.bitcoininsider.org/article/bitcoin-ends-2026-near-49000-down-44-percent-january-high-97964-december-low-40788-first-annual-etf-outflow-record-hacks-new-years-eve-review"
+      },
+      {
+       "name": "LaunchKudos",
+       "url": "https://launchkudos.com/news/bitcoin-2026-first-back-to-back-losing-years"
+      }
+     ],
+     "summary": {
+      "en": "Bitcoin touched $51,657 on Dec. 31 before slipping back near $49,000, ending 2026 down about 42% to 44% depending on the data source, its worst year since 2022 and its first back-to-back annual losses. US spot bitcoin ETFs lost a net $7.34 billion for the year, their first annual outflow since launching in 2024.",
+      "zh": "比特币 (Bitcoin) 12月31日盘中一度升至51,657美元，随后回落至49,000美元附近；按不同数据源计算，全年跌幅约42%至44%，为2022年以来最差年份，也是首次连续两个日历年收跌。美国比特币现货ETF (Spot Bitcoin ETF) 全年净流出约73.4亿美元，为2024年上市以来首个净流出年份。"
+     },
+     "time": "2026-12-31T18:28:00Z",
+     "title": {
+      "en": "Bitcoin ends 2026 down about 42-44%, a first back-to-back losing run",
+      "zh": "比特币2026年跌约42%至44%，首次连续两年收跌"
+     }
+    },
+    {
+     "category": "tech",
+     "id": "20270101-tech-cryptocom-scylladb",
+     "sources": [
+      {
+       "name": "Cyber Security News",
+       "url": "https://cybersecuritynews.com/crypto-com-scylladb-hack/"
+      },
+      {
+       "name": "crypto.news",
+       "url": "https://crypto.news/crypto-com-scylladb-transaction-data-security-incident/"
+      }
+     ],
+     "summary": {
+      "en": "Crypto.com said on Dec. 31 that a security incident at database provider ScyllaDB may have affected Exchange customers' transaction data, that it has contacted all potentially affected customers, and that customer funds were never at risk. It did not disclose how many were notified, which records were involved, or whether an attacker actually accessed them; the ScyllaDB intrusion ran from Dec. 16 to 19.",
+      "zh": "Crypto.com于12月31日表示，第三方数据库供应商ScyllaDB的安全事件可能影响其Exchange平台客户的交易数据 (Transaction Data)，已联系所有可能受影响客户，并称客户资金安全、从未面临风险。该公司未披露受通知人数、涉及记录范围，也未确认攻击者是否实际读取了这些记录；ScyllaDB的入侵发生在12月16日至19日。"
+     },
+     "time": "2026-12-31T12:11:00Z",
+     "title": {
+      "en": "Crypto.com says vendor breach may have exposed Exchange trade data, funds safe",
+      "zh": "Crypto.com称供应商入侵或波及交易所交易数据，资金未受威胁"
+     }
+    },
+    {
+     "category": "tech",
+     "id": "20270101-tech-certik-december-losses",
+     "sources": [
+      {
+       "name": "OnchainBeat",
+       "url": "https://onchainbeat.com/news/2026/12/december-crypto-hack-losses-reach-at-least-179-6m/"
+      },
+      {
+       "name": "Crypto Briefing",
+       "url": "https://cryptobriefing.com/certik-december-2026-crypto-exploit-losses/"
+      }
+     ],
+     "summary": {
+      "en": "CertiK counted about $179.6 million in crypto exploit and phishing losses in December 2026, down about 34% from November's $272.5 million across 79 incidents, with only about $6 million frozen or returned. Coinbase accounted for nearly half at $87.5 million from a fake Solana deposit flaw, and said no customer assets were affected.",
+      "zh": "安全公司CertiK统计，2026年12月加密漏洞利用与钓鱼攻击 (Exploit and Phishing) 损失约1.796亿美元，较11月的2.725亿美元下降约34%，共79起事件，仅约600万美元被冻结或追回。其中Coinbase因Solana假存款漏洞损失约8,750万美元，占当月总额近一半，公司称客户资产未受影响。"
+     },
+     "time": "2026-12-31T12:09:00Z",
+     "title": {
+      "en": "CertiK: December crypto exploit and phishing losses reach $179.6M",
+      "zh": "CertiK：12月加密攻击与钓鱼损失1.796亿美元，Coinbase占近半"
+     }
+    },
+    {
+     "category": "regulation",
+     "id": "20270101-regulation-clarity-expires",
+     "sources": [
+      {
+       "name": "BigGo Finance",
+       "url": "https://finance.biggo.com/news/7f8ddfa2-67ee-410a-9000-732ed433e09d"
+      },
+      {
+       "name": "Mempool Brief",
+       "url": "https://mempoolbrief.com/articles/clarity-act-dies-with-119th-congress-at-noon-sunday"
+      }
+     ],
+     "summary": {
+      "en": "The US crypto market-structure bill, the CLARITY Act (H.R. 3633), will lapse when the 119th Congress ends on Jan. 3, 2027 after stalling in the Senate, so sponsors would need to reintroduce it. The SEC's temporary tokenized-stock order, its December broker-dealer crypto custody proposal and the CFTC's related inquiry carry over.",
+      "zh": "美国加密市场结构法案《CLARITY法案》 (CLARITY Act, H.R. 3633) 未能通过参议院程序投票，将随第119届国会于2027年1月3日结束而失效，支持者须在新国会重新提案。SEC的代币化股票临时命令、12月提出的经纪商加密托管规则 (Broker-Dealer Custody Proposal) 及CFTC的相关征求意见则继续有效或推进。"
+     },
+     "time": "2026-12-31T09:35:00Z",
+     "title": {
+      "en": "CLARITY Act set to lapse as Congress ends Jan. 3",
+      "zh": "CLARITY法案将随本届国会1月3日结束而失效"
+     }
+    },
+    {
+     "category": "bitcoin",
+     "id": "20270101-bitcoin-etf-inflow",
+     "sources": [
+      {
+       "name": "Cointelegraph",
+       "url": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026"
+      },
+      {
+       "name": "TradingNEWS",
+       "url": "https://www.tradingnews.com/news/ibit-etf-price-gaps-up-5-5-percent-to-28-81-31-12-usd-target-opens-above-28-90"
+      }
+     ],
+     "summary": {
+      "en": "US spot bitcoin ETFs took in about $53 million on Dec. 30, led by Fidelity's FBTC at $56.7 million while BlackRock's IBIT was the only fund with outflows at $8.7 million, lifting the week to $188 million. The group still faces about $7.34 billion of net outflows for 2026, its first annual outflow since the 2024 launch, though December's $1.5 billion was far below November's $6.2 billion.",
+      "zh": "美国比特币现货ETF (Spot Bitcoin ETF) 12月30日净流入约5,300万美元，富达FBTC流入5,670万美元，贝莱德IBIT为唯一净流出基金，流出870万美元；当周累计净流入1.88亿美元。但2026年全年该组基金仍净流出约73.4亿美元，料为2024年上市以来首个净流出年份，12月流出15亿美元已较11月的62亿美元大幅放缓。"
+     },
+     "time": "2026-12-31T08:38:00Z",
+     "title": {
+      "en": "Bitcoin spot ETFs add $53M late in 2026 but face first annual outflow",
+      "zh": "比特币现货ETF年末净流入5,300万美元，全年仍净流出73.4亿美元"
+     }
+    },
+    {
+     "category": "bitcoin",
+     "id": "20270101-bitcoin-waystone-compromise",
+     "sources": [
+      {
+       "name": "KuCoin",
+       "url": "https://www.kucoin.com/news/flash/bitcoin-quantum-resistance-upgrade-reaches-consensus-on-waystone-and-hashstone-proposals"
+      },
+      {
+       "name": "Cointime",
+       "url": "https://cointime.cloud/en/post/110072.html"
+      }
+     ],
+     "summary": {
+      "en": "Bitcoin's rival post-quantum upgrade proposals, Waystone and Hashstone, have converged after Waystone agreed that new addresses may keep using the existing secp256k1 signature alone, with stronger signatures a strong recommendation for wallets, and eight developers released three draft specifications. The documents remain drafts outside Bitcoin Core with no mainnet activation date, and no existing Bitcoin signature algorithm has been broken.",
+      "zh": "比特币抗量子升级 (Post-Quantum Upgrade) 两派方案Waystone与Hashstone达成妥协：新地址可继续单独使用现有secp256k1签名，新签名改为对钱包的“强烈建议”，八名开发者并发布三份规则草案。相关文件仍为草案，尚未进入Bitcoin Core，也无主网激活日期；现有比特币签名算法未被攻破。"
+     },
+     "time": "2026-12-31T08:05:00Z",
+     "title": {
+      "en": "Bitcoin post-quantum upgrade reaches compromise as Waystone yields",
+      "zh": "比特币抗量子升级达成妥协：Waystone允许保留旧签名选项"
+     }
+    },
+    {
+     "category": "market",
+     "id": "20270101-market-btc-51k-rally",
+     "sources": [
+      {
+       "name": "CoinDesk",
+       "url": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show"
+      },
+      {
+       "name": "Coindoo",
+       "url": "https://coindoo.com/btc-and-eth-jump-nearly-5-as-a-quantum-fix-deal-gets-closer/"
+      }
+     ],
+     "summary": {
+      "en": "Bitcoin rose above $51,000 early on Dec. 31, up about 6% in 24 hours, while ether reached $1,645, its highest since Dec. 3, and privacy coins Zcash and Dash also gained. The rally came despite hawkish Federal Reserve minutes signaling possible further rate hikes in 2027, with short covering amplifying the move.",
+      "zh": "12月31日凌晨比特币 (Bitcoin) 一度升破51,000美元，24小时涨约6%，以太坊 (Ethereum) 升至1,645美元，为12月3日以来最高，隐私币Zcash与Dash亦走强。反弹发生在美联储12月会议纪要显示偏鹰、暗示2027年可能进一步加息的背景下，空头回补放大了涨幅。"
+     },
+     "time": "2026-12-31T04:39:00Z",
+     "title": {
+      "en": "Bitcoin jumps above $51,000 as ether reaches $1,645 in year-end rally",
+      "zh": "比特币年末一度突破51,000美元，以太坊升至1,645美元"
+     }
+    },
+    {
+     "category": "regulation",
+     "id": "20270101-regulation-us-pqc-algorithms",
+     "sources": [
+      {
+       "name": "The Bull Signal",
+       "url": "https://thebullsignal.com/news/five-us-agencies-name-the-algorithms-to-retire-and-blockchain-signatures-are-on-the-list/"
+      },
+      {
+       "name": "CoinSleuth",
+       "url": "https://coinsleuth.net/2026/12/31/u-s-post-quantum-advisory-puts-ethereum-validator-signatures-on-its-immediate-priority-list/"
+      }
+     ],
+     "summary": {
+      "en": "Five US agencies on Dec. 30 named the cryptographic algorithms organizations should move away from first, putting pairing-based cryptography, used by Ethereum validators' BLS signatures, in the immediate-mitigation group, while Ed25519, used by Solana wallets, falls in the rapid-transition elliptic-curve category. The statement names no blockchain, sets no blockchain deadline, and maintains that there is no immediate widespread threat.",
+      "zh": "美国五家机构12月30日联合声明首次点名应优先迁移的密码算法 (Cryptographic Algorithms)，将配对型密码学列为须立即缓解，以太坊验证者使用的BLS签名属此类；Solana钱包使用的Ed25519则列入应快速迁移的椭圆曲线类别。声明未点名任何区块链，也未设针对区块链的期限，并维持此前“无迫近广泛威胁”的评估。"
+     },
+     "time": "2026-12-31T02:04:00Z",
+     "title": {
+      "en": "Five US agencies name algorithms to retire, covering Ethereum and Solana signatures",
+      "zh": "美国五机构点名须加速淘汰的加密算法，涉及以太坊与Solana签名"
+     }
+    },
+    {
+     "category": "solana",
+     "id": "20270101-solana-afterglow",
+     "sources": [
+      {
+       "name": "Blueshift Research",
+       "url": "https://labs.blueshift.gg/research/afterglow-post-quantum-finality-in-2026"
+      },
+      {
+       "name": "crypto.news",
+       "url": "https://cryptonews.net/news/altcoins/33972408/"
+      }
+     ],
+     "summary": {
+      "en": "Solana development team Blueshift released the open-source Afterglow tool on Dec. 31, letting validators opt in with a lightweight sidecar to submit Falcon-512 post-quantum checkpoints every 64 slots, about 13 seconds, updating an on-chain finality proof once signers exceed 60% of stake. The tool is experimental and unaudited, positioned as a stopgap before the Quantumglow upgrade targeted for late Q1 2027.",
+      "zh": "Solana开发团队Blueshift于12月31日发布开源工具Afterglow，验证者可自愿运行轻量侧车程序 (Sidecar)，每64个插槽约13秒提交一次Falcon-512后量子签名检查点 (Post-Quantum Checkpoint)，签名权重超过60%质押时更新链上终局性证明。该工具为实验性且未经审计，定位为2027年一季度末Quantumglow升级前的过渡方案。"
+     },
+     "time": "2026-12-31T00:00:00Z",
+     "title": {
+      "en": "Blueshift releases Afterglow post-quantum checkpoints for Solana finality",
+      "zh": "Blueshift发布Afterglow，为Solana终局性加后量子检查点"
+     }
+    }
+   ]
+  },
+  {
    "date": "2026-12-31",
    "items": [
     {
@@ -3618,288 +3899,7 @@
      ]
     }
    ]
-  },
-  {
-   "date": "2026-12-18",
-   "items": [
-    {
-     "category": "market",
-     "id": "20261218-market-rebound",
-     "sources": [
-      {
-       "name": "CoinDesk",
-       "url": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally"
-      },
-      {
-       "name": "The Motley Fool",
-       "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/crypto-market-today-dec-17-crypto-rebounds-as-sec-clarifies-defi-lending-rules/"
-      }
-     ],
-     "summary": {
-      "en": "Bitcoin reclaimed $45,000 and briefly topped $46,000 on Thursday, with Ether up about 10% and Solana and XRP up roughly 6% alongside a Nasdaq tech rally. The ECB raised rates by 25 basis points while the Bank of England held, and spot ETF outflows continued despite the rebound.",
-      "zh": "比特币（Bitcoin）周四收复4.5万美元并一度突破4.6万美元，以太币（Ether）涨约一成，Solana与XRP亦涨约6%，与纳斯达克科技股反弹同步。欧洲央行加息25个基点（basis points）而英格兰银行维持利率不变，宏观背景仍偏紧，现货ETF资金流出亦未止。"
-     },
-     "time": "2026-12-17T22:44:00Z",
-     "title": {
-      "en": "Crypto rebounds with tech stocks as Bitcoin reclaims $45,000",
-      "zh": "加密市场随科技股反弹，比特币重返4.5万美元上方"
-     }
-    },
-    {
-     "category": "regulation",
-     "id": "20261218-block-cashapp-aml",
-     "sources": [
-      {
-       "name": "U.S. Department of Justice",
-       "url": "https://www.justice.gov/usao-sdny/pr/cash-app-operator-block-charged-violating-bank-secrecy-act"
-      },
-      {
-       "name": "Reuters",
-       "url": "https://www.reuters.com/legal/government/payments-firm-block-agrees-964-million-us-settlement-over-cash-app-2026-12-17/"
-      }
-     ],
-     "summary": {
-      "en": "The U.S. Department of Justice charged Block with willfully failing to maintain an effective anti-money laundering program from November 2019 to March 2023, allowing billions of dollars in suspicious and criminal Cash App transactions. Block accepted responsibility, agreed to $964 million in penalty and forfeiture (about $764 million net after credits), and entered a three-year deferred prosecution agreement.",
-      "zh": "美国司法部指控Block在2019年11月至2023年3月间故意未能维持有效的反洗钱（anti-money laundering, AML）计划，Cash App被用于数十亿美元可疑及犯罪交易。Block接受责任并同意支付逾9.64亿美元罚金与没收（forfeiture），扣除2亿美元抵免后预计净付约7.64亿美元，并进入为期三年的延期起诉协议（deferred prosecution agreement）。"
-     },
-     "time": "2026-12-17T21:00:00Z",
-     "title": {
-      "en": "Block reaches $964 million DOJ settlement over Cash App AML failures",
-      "zh": "Block因Cash App反洗钱失效与美国司法部达成9.64亿美元和解"
-     }
-    },
-    {
-     "category": "bitcoin",
-     "id": "20261218-btc-etf-outflows",
-     "sources": [
-      {
-       "name": "Cointelegraph",
-       "url": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates"
-      },
-      {
-       "name": "AInvest",
-       "url": "https://www.ainvest.com/news/bitcoins-1-point-06-billion-etf-outflow-is-real-the-exodus-is-not-2612/"
-      }
-     ],
-     "summary": {
-      "en": "U.S. spot Bitcoin ETFs saw about $281.6 million in net outflows on Wednesday, the fifth straight session of withdrawals, bringing the five-day total to roughly $1.06 billion and more than offsetting $809 million of earlier inflows. The outflows were concentrated in FBTC and IBIT, and most of the drop in fund assets reflected Bitcoin's price decline rather than redemptions alone.",
-      "zh": "美国比特币现货ETF（spot Bitcoin ETF）周三净流出约2.816亿美元，为连续第五个交易日流出，五日累计约10.6亿美元，已抵消此前三日的8.09亿美元流入。分析指出流出高度集中于FBTC与IBIT两只最大基金，且基金资产缩水大部分源于币价下跌而非赎回（redemptions）本身。"
-     },
-     "time": "2026-12-17T19:42:00Z",
-     "title": {
-      "en": "U.S. spot Bitcoin ETFs post five straight days of outflows totaling about $1.06 billion",
-      "zh": "美国比特币现货ETF连续五日净流出，累计约10.6亿美元"
-     }
-    },
-    {
-     "category": "tech",
-     "id": "20261218-base-post-quantum",
-     "sources": [
-      {
-       "name": "CoinDesk",
-       "url": "https://www.coindesk.com/tech/2026/12/17/coinbase-s-base-enlists-aave-uniswap-and-31-others-to-prepare-for-quantum-threats"
-      },
-      {
-       "name": "Cointelegraph",
-       "url": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap"
-      }
-     ],
-     "summary": {
-      "en": "Ethereum Layer 2 Base announced a post-quantum working group with 33 founding members, including Coinbase, Ledger, Aave, Uniswap and Fireblocks, targeting quantum-resistant accounts in Q1 2027. The group starts in January with an end-of-month integration review, followed by testnet testing, while users need not move funds or switch wallets for now.",
-      "zh": "以太坊二层网络（Layer 2）Base宣布成立由33个创始成员组成的后量子（post-quantum）工作组，成员包括Coinbase、Ledger、Aave、Uniswap与Fireblocks，目标2027年一季度推出抗量子账户。工作组1月启动并在一月底前审查各方集成（integrations），随后在测试网验证，用户现阶段无需迁移资金或更换钱包。"
-     },
-     "time": "2026-12-17T18:00:00Z",
-     "title": {
-      "en": "Base forms 33-member post-quantum working group targeting Q1 2027 quantum-resistant accounts",
-      "zh": "Base组建33方后量子工作组，目标2027年一季度抗量子账户"
-     }
-    },
-    {
-     "category": "ethereum",
-     "id": "20261218-ethereum-sp-risk",
-     "sources": [
-      {
-       "name": "The Block",
-       "url": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-earns-top-score-sp-global-blockchain-risk-report-base-ranks-last-455943"
-      },
-      {
-       "name": "Cointelegraph",
-       "url": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base"
-      }
-     ],
-     "summary": {
-      "en": "S&P Global Ratings gave Ethereum a score of 1 on a 1-to-6 scale (1 being lowest risk) in its December 16 blockchain risk report, with Solana and Arbitrum at 2 and Base at 3. Ethereum was the only chain rated low risk across all 12 categories, credited for decentralized validators and economic security, while Base was flagged for centralized dependencies and a 33-minute June outage.",
-      "zh": "标普全球评级（S&P Global Ratings）在12月16日的区块链风险报告中给以太坊1分（1至6分制，1为最低风险），Solana与Arbitrum各2分，Base为3分。以太坊是唯一在全部12个类别均属低风险的链，报告肯定其去中心化验证者（validators）与经济安全模型，同时点名Base的中心化依赖与6月33分钟停机事件。"
-     },
-     "time": "2026-12-17T16:28:00Z",
-     "title": {
-      "en": "S&P blockchain risk assessment gives Ethereum top score of 1, Base ranks last",
-      "zh": "标普区块链风险评估：以太坊获最佳1分，Base垫底"
-     }
-    },
-    {
-     "category": "regulation",
-     "id": "20261218-eu-kucoin-sanctions",
-     "sources": [
-      {
-       "name": "CoinDesk",
-       "url": "https://www.coindesk.com/policy/2026/12/17/eu-cuts-off-kyrgyzstan-s-entire-crypto-sector-in-latest-russia-sanctions-package"
-      },
-      {
-       "name": "The Block",
-       "url": "https://www.theblock.co/news/regulation/2026-12-17-kucoin-global-challenge-eu-transaction-ban-russia-sanctions-urges-users-withdraw-funds-455938"
-      }
-     ],
-     "summary": {
-      "en": "The EU adopted its 22nd Russia sanctions package on Thursday, activating for the first time a mechanism to cut off an entire country's crypto sector in Kyrgyzstan and imposing transaction bans on platforms including KuCoin Global. KuCoin stressed the measure is not an asset freeze, said its Austrian EU entity is unaffected, vowed a court challenge, and urged affected users to withdraw funds before January 7, 2027.",
-      "zh": "欧盟周四通过第22轮对俄制裁（sanctions）方案，首次启用切断一国整个加密行业的机制针对吉尔吉斯斯坦，并对包括KuCoin Global在内的多家平台实施交易禁令（transaction ban）。KuCoin强调该措施并非资产冻结（asset freeze），其奥地利欧洲实体不受影响，并表示将向欧盟法院挑战，要求受影响用户在2027年1月7日前提取资金。"
-     },
-     "time": "2026-12-17T16:09:00Z",
-     "title": {
-      "en": "EU's 22nd Russia sanctions package imposes transaction ban on KuCoin Global, exchange vows challenge",
-      "zh": "欧盟第22轮对俄制裁纳入KuCoin Global交易禁令，交易所称将挑战"
-     }
-    },
-    {
-     "category": "bitcoin",
-     "id": "20261218-cleanspark-btc-sale",
-     "sources": [
-      {
-       "name": "Bitcoin Magazine",
-       "url": "https://bitcoinmagazine.com/news/cleanspark-clsk-sells-7442-bitcoin"
-      },
-      {
-       "name": "The Block",
-       "url": "https://www.theblock.co/news/business/2026-12-17-cleanspark-ercot-585-mw-sells-7442-btc-455953"
-      }
-     ],
-     "summary": {
-      "en": "Bitcoin miner CleanSpark said it has sold about 7,442 BTC since September 30 for roughly $372 million in gross proceeds to fund Texas data center development, retaining about 7,543 BTC as of December 15. Substantially all remaining coins carry put protection around $45,000 via puts and costless collars, and ERCOT granted final classifications for 585 MW of power capacity.",
-      "zh": "比特币矿企CleanSpark披露自9月30日以来已出售约7,442枚比特币（BTC），总收入（gross proceeds）约3.72亿美元，用于得州数据中心开发，截至12月15日仍持有约7,543枚。公司称剩余持仓绝大部分已通过看跌期权（put options）与零成本领口（costless collars）获得约4.5万美元价位的下行保护，并取得ERCOT对585兆瓦电力的最终分类。"
-     },
-     "time": "2026-12-17T16:01:00Z",
-     "title": {
-      "en": "CleanSpark sells 7,442 Bitcoin since September for about $372 million to fund data centers",
-      "zh": "CleanSpark自9月底出售7,442枚比特币，套现约3.72亿美元建数据中心"
-     }
-    },
-    {
-     "category": "tech",
-     "id": "20261218-chainalysis-theft-record",
-     "sources": [
-      {
-       "name": "Reuters",
-       "url": "https://www.reuters.com/legal/government/crypto-thefts-double-10-billion-2026-after-record-binance-heist-researchers-say-2026-12-17/"
-      },
-      {
-       "name": "Cointelegraph",
-       "url": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis"
-      }
-     ],
-     "summary": {
-      "en": "Chainalysis reported crypto theft doubled to a record $10 billion in 2026 across more than 350 attacks on crypto services, nearly triple 2025, with October's roughly $6.3–6.4 billion Binance heist accounting for about 65%. Suspected North Korea-linked hackers were behind 86% of known theft value, nearly $8 billion, and AI is lowering barriers to attacks and speeding up flaw discovery.",
-      "zh": "Chainalysis年度报告称2026年加密盗窃（crypto theft）翻倍至创纪录的100亿美元，针对加密服务的攻击逾350起、接近2025年的三倍，其中10月Binance约63至64亿美元的史上最大盗窃占约65%。疑似朝鲜国家关联黑客在已知盗窃金额中占86%、近80亿美元，报告并指出人工智能（AI）降低了攻击门槛、加速漏洞发现。"
-     },
-     "time": "2026-12-17T14:00:00Z",
-     "title": {
-      "en": "Chainalysis: crypto theft hits record $10 billion in 2026, North Korea-linked hackers account for 86%",
-      "zh": "Chainalysis：2026年加密盗窃创纪录达100亿美元，朝鲜关联黑客占86%"
-     }
-    },
-    {
-     "category": "ethereum",
-     "id": "20261218-drake-ecc-warning",
-     "sources": [
-      {
-       "name": "The Block",
-       "url": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926"
-      },
-      {
-       "name": "Cointelegraph",
-       "url": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days"
-      }
-     ],
-     "summary": {
-      "en": "Ethereum researcher Justin Drake said at a December 16 webinar that seven Ethereum Foundation researchers have identified an undisclosed 'much more devastating' attack on elliptic curve cryptography and are assessing consequences before responsible disclosure. He urged large institutions holding over $1 billion in client funds with exposed public keys to move assets relatively soon and again told Tornado Cash users to exit within days; no paper or proof has been published, so the claim remains unverified.",
-      "zh": "以太坊研究员Justin Drake在12月16日研讨会上称，七名以太坊基金会研究员发现了一种对椭圆曲线密码学（elliptic curve cryptography）「更具破坏性」的未公开攻击，团队正评估后果以便负责任披露。他敦促持有逾10亿美元客户资金且公钥（public keys）已暴露的大型机构「相对尽快」迁移资产，并再次呼吁Tornado Cash用户在数日内退出；该说法尚无论文或证明公开，未经独立验证。"
-     },
-     "time": "2026-12-17T13:31:00Z",
-     "title": {
-      "en": "Justin Drake says Ethereum Foundation found a 'much more devastating' elliptic-curve attack, urges institutions to move exposed-key funds",
-      "zh": "Justin Drake称以太坊基金会发现更具破坏性的椭圆曲线攻击，敦促机构迁移暴露公钥资金"
-     }
-    },
-    {
-     "category": "solana",
-     "id": "20261218-payward-xpo",
-     "sources": [
-      {
-       "name": "CoinDesk",
-       "url": "https://www.coindesk.com/tokenization/2026/12/16/kraken-parent-wants-to-help-private-companies-raise-money-through-tokenization-without-going-public"
-      },
-      {
-       "name": "The Block",
-       "url": "https://www.theblock.co/news/business/2026-12-17-kraken-payward-xpo-tokenized-private-company-shares-455937"
-      }
-     ],
-     "summary": {
-      "en": "Kraken parent Payward launched xPO, a platform for private companies to raise capital through share-backed tokens without going public, with the first three offerings planned for January 2027 targeting over $1 billion combined. Tokens will initially be issued on Solana, Ethereum, Ink and X Layer, giving holders economic exposure only, with no direct ownership or voting rights and no redemption while the company stays private.",
-      "zh": "Kraken母公司Payward推出xPO平台，让私营公司以股份支持的代币（tokens）融资而不必上市，首批三家公司计划2027年1月发行、目标合计募资逾10亿美元。代币将率先在Solana、以太坊、Ink与X Layer发行，持有人仅享有经济敞口（economic exposure），不具直接所有权或投票权（voting rights），私营期间亦不可赎回。"
-     },
-     "time": "2026-12-17T13:00:00Z",
-     "title": {
-      "en": "Kraken parent Payward launches xPO for tokenized private shares, initially on Solana and other chains",
-      "zh": "Kraken母公司Payward推出xPO，代币化私营公司股份将在Solana等多链发行"
-     }
-    },
-    {
-     "category": "solana",
-     "id": "20261218-solana-pq-finality",
-     "sources": [
-      {
-       "name": "The Block",
-       "url": "https://www.theblock.co/news/defi/2026-12-17-solana-anatoly-yakovenko-q1-post-quantum-finality-pretty-easy-455887"
-      },
-      {
-       "name": "Cointelegraph",
-       "url": "https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality"
-      }
-     ],
-     "summary": {
-      "en": "Solana co-founder Anatoly Yakovenko said the network should achieve post-quantum finality and safety by Q1 2027, with proposal SIMD-0772 adding validator votes using the ML-DSA-44 quantum-resistant signature scheme. Finalized blocks would stay irreversible even if elliptic-curve cryptography breaks, but live block production would still depend on existing cryptography until a broader upgrade targeted for end-2027.",
-      "zh": "Solana联合创始人Anatoly Yakovenko表示，网络应在2027年一季度实现后量子密码学（post-quantum cryptography）最终性与安全性，提案SIMD-0772将让验证者额外以ML-DSA-44抗量子签名投票。已最终确认的区块（finalized blocks）即使椭圆曲线密码被攻破亦不可逆，但实时出块的活性（liveness）仍依赖现有密码学，全面升级目标为2027年底。"
-     },
-     "time": "2026-12-17T11:39:00Z",
-     "title": {
-      "en": "Solana co-founder says Q1 2027 post-quantum finality is 'pretty easy' to ship",
-      "zh": "Solana联合创始人：2027年一季度实现后量子最终性「相当容易」"
-     }
-    },
-    {
-     "category": "regulation",
-     "id": "20261218-sec-defi-lending",
-     "sources": [
-      {
-       "name": "Cointelegraph",
-       "url": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration"
-      },
-      {
-       "name": "Coindaro",
-       "url": "https://www.coindaro.com/sec-defi-lending-pools-staff-statement/"
-      }
-     ],
-     "summary": {
-      "en": "The SEC's Division of Corporation Finance said on December 16 that permissionless lending of non-security crypto assets through smart contracts does not involve securities offerings where no person can materially affect lender returns. The view excludes pools whose administrators can change rates, collateral terms or redirect funds, carries no legal force as a staff statement, and leaves governance votes and timelocks unresolved.",
-      "zh": "美国证券交易委员会（SEC）公司融资部12月16日发表工作人员声明称，通过智能合约（smart contracts）无许可借贷非证券类加密资产，若无人能实质影响出借人收益（returns），则不涉及证券发行、无需注册。该观点不涵盖管理员可改利率、抵押要求或转移资金的池子，且声明仅为工作人员意见、无法律效力（no legal force），治理投票与时间锁（timelocks）问题仍未定论。"
-     },
-     "time": "2026-12-16T20:53:00Z",
-     "title": {
-      "en": "SEC staff statement: certain permissionless DeFi lending pools do not involve securities offerings",
-      "zh": "SEC工作人员声明：部分无许可DeFi借贷池不涉及证券发行"
-     }
-    }
-   ]
   }
  ],
- "updated": "2026-12-31"
+ "updated": "2027-01-01"
 }
